@@ -194269,6 +194269,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 24BB0234,"CAG.;STA. ANA CS BARANGAY CENTRO, STA. ANA. CAGAYAN",Cagayan 1st DEO,Region II,,,0201523000,Santa Ana,Cagayan,text,high,
 24BB0236,"STA. TERESITA, CAGAYAN",Cagayan 1st DEO,Region II,,,0201525000,Santa Teresita,Cagayan,text,high,
 24BB0237,"GONZAGA, CAGAYAN",Cagayan 1st DEO,Region II,,,0201514000,Gonzaga,Cagayan,text,high,
+24BB0238,"BUGUEY, CAGAYAN",Cagayan 1st DEO,Region II,,,0201508000,Buguey,Cagayan,text,high,
 24BC0003,ORGANIZATIONAL OUTCOME 2: PROTECT LIVES AND PROPERTIES AGAINST MAJOR FLOODS- FLOOD MANAGEMENT PROGRAM- CONSTRUCTION/REHA,Cagayan 2nd DEO,Region II,17.9722578,121.6142256,0201513000,Gattaran,Cagayan,geo,medium,0201513000
 24BC0004,"ABULUG, CAGA",Cagayan 2nd DEO,Region II,18.4094306,121.437275,0201501000,Abulug,Cagayan,text+geo,high,0201501000
 24BC0007,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - ASSET PRESERVATION PROGRAM - REHABILITATION/RE,Cagayan 2nd DEO,Region II,17.7394917,121.5061694,0201520000,Piat,Cagayan,geo,medium,0201520000
@@ -200596,6 +200597,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 24DD0313,"ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILITIES, CONSTRUCT",Batangas 4th DEO,Region IV-A,,,,,,,,
 24DD0314,"ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILITIES, CONSTRUCT",Batangas 4th DEO,Region IV-A,13.9554734,121.1161876,0401018000,Mataasnakahoy,Batangas,geo,medium,0401018000
 24DD0315,"ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILITIES, CONSTRUCT",Batangas 4th DEO,Region IV-A,13.979909,121.137194,0401014000,City of Lipa,Batangas,geo,medium,0401014000
+24DD0316,REPAIR/ REHABILITATION OF SCHOOL BUILDINGS IN BATANGAS 4TH,Batangas 4th DEO,Region IV-A,,,,,,,,
 24DE0001,"REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS, BATANGAS-QUEZON RD - K0134+898 - K0135",Batangas 2nd DEO,Region IV-A,13.7938022,121.0849225,0401005000,Batangas City,Batangas,geo,medium,0401005000
 24DE0002,"K0105+074 - K0105+144,",Batangas 2nd DEO,Region IV-A,13.7411575,121.1792894,0401032000,Taysan,Batangas,geo,medium,0401032000
 24DE0003,"RETROFITTING/STRENGTHENING OF PERMANENT BRIDGES, TAKAD BR. (B03037LZ) ALONG BATANGAS-TABANGAO-LOBO RD",Batangas 2nd DEO,Region IV-A,13.7349778,121.0734333,0401005000,Batangas City,Batangas,geo,medium,0401005000
@@ -206057,6 +206059,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 24FN0100,"IRIGA CITY, PROVINCE OF CAMARINES SUR",Camarines Sur 5th DEO,Region V,13.46683,123.4149217,0501716000,City of Iriga,Camarines Sur,text+geo,high,0501716000
 24FN0101,"NABUA, CAMARINES SUR",Camarines Sur 5th DEO,Region V,13.4052381,123.3723076,0501723000,Nabua,Camarines Sur,text+geo,high,0501723000
 24FN0102,"NABUA, CAMARINES SUR",Camarines Sur 5th DEO,Region V,13.397455,123.3513115,0501723000,Nabua,Camarines Sur,text+geo,high,0501723000
+24FN0103,CLUSTER 1 : REPAIR AND REHABILITATION OF CLASSROOM SCHOOL BUILDINGS,Camarines Sur 5th DEO,Region V,,,,,,,,
+24FN0104,CLUSTER 2 : REPAIR AND REHABILITATION OF CLASSROOM SCHOOL BUILDINGS,Camarines Sur 5th DEO,Region V,,,,,,,,
+24FN0105,CLUSTER 3 : REPAIR AND REHABILITATION OF CLASSROOM SCHOOL BUILDINGS,Camarines Sur 5th DEO,Region V,,,,,,,,
+24FN0106,CLUSTER 4 : REPAIR AND REHABILITATION OF CLASSROOM SCHOOL BUILDINGS,Camarines Sur 5th DEO,Region V,,,,,,,,
 24FO0006,CONVERGENCE AND SPECIAL SUPPORT PROGRAM-CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO DECLARED TOURISM DESTINATION,Albay 3rd DEO,Region V,13.0298831,123.6281817,0500505000,Jovellar,Albay,geo,medium,0500505000
 24FO0007,"AND LANDSLIDE - SECONDARY ROADS, ALBAY WEST COAST RD - K0548+809 - K0548+944",Albay 3rd DEO,Region V,13.0397143,123.3907319,0500513000,Pio Duran,Albay,geo,medium,0500513000
 24FO0009,"AND LANDSLIDE - SECONDARY ROADS, ALBAY WEST COAST RD - K0549+035 - K0549+126",Albay 3rd DEO,Region V,13.0397143,123.3907319,0500513000,Pio Duran,Albay,geo,medium,0500513000
@@ -219118,6 +219124,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 24O00238,"III, AND IV",National Capital Region,National Capital Region,,,,,,,,
 24O00239,CONSTRUCTION OF THREE (3) STOREY DOLE ANNEX BUILDING WITH BASEMENT,National Capital Region,National Capital Region,,,,,,,,
 24O00240,"CONSTRUCTION OF NATIONAL TOBACCO ADMINISTRATION BUILDING, QUEZON CITY (PHASE 3)",National Capital Region,National Capital Region,,,1381300000,Quezon City,Metro Manila,text,high,
+24O00241,MANILA BAY REHABILITATION PROGRAM: COMPLETION OF GEO-ENGINEERING STRUCTURES FOR MANILA BAYWALK OUTFALLS AND PUMPING STAT,National Capital Region,National Capital Region,,,,,,,,
 24O00242,"REHABILITATION OF NORTH NAVOTAS PUMPING STATION AND NAVOTAS NAVIGATION GATE (PHASE 3), NAVOTAS CITY",National Capital Region,National Capital Region,,,1380900000,City of Navotas,Metro Manila,text,high,
 24O00243,MERALCO ENERGIZATION FOR THE OPERATIONALIZATION OF MANILA BAYWALK OUTFALLS,National Capital Region,National Capital Region,,,,,,,,
 24O00244,"PASIG RIVER ESPLANADE FROM AYALA BRIDGE TO JONES BRIDGE ALONG PASIG RIVER, MANILA (PHASE III)",National Capital Region,National Capital Region,,,1380600000,City of Manila,Metro Manila,text,high,
@@ -223521,8 +223528,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25AB0214,"CITY OF BATAC, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102805000,City of Batac,Ilocos Norte,text,high,
 25AB0215,"CITY OF BATAC, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102805000,City of Batac,Ilocos Norte,text,high,
 25AB0216,"PAOAY, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102816000,Paoay,Ilocos Norte,text,high,
+25AB0217,"SAN NICOLAS, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102820000,San Nicolas,Ilocos Norte,text,high,
 25AB0218,"(EVACUATION CENTER) NUEVA ERA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,high,
 25AB0219,"DINGRAS, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102809000,Dingras,Ilocos Norte,text,high,
+25AB0220,"NUEVA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,,,,,,
 25AC0002,PREVENTIVE MAINTENANCE - PRIMARY ROADS MANILA NORTH RD - K0413+134 - K0414+869,Ilocos Sur 1st DEO,Region I,17.6361867,120.4073178,0102928000,Santo Domingo,Ilocos Sur,geo,medium,0102928000
 25AC0003,PREVENTIVE MAINTENANCE - PRIMARY ROADS MANILA NORTH RD - K0423+640 - K0425+331,Ilocos Sur 1st DEO,Region I,17.7308228,120.4544672,0102920000,San Juan,Ilocos Sur,geo,medium,0102920000
 25AC0004,PREVENTIVE MAINTENANCE - PRIMARY ROADS MANILA NORTH RD - K0435+000 - K0436+693,Ilocos Sur 1st DEO,Region I,17.8141886,120.4551892,0102905000,Cabugao,Ilocos Sur,geo,medium,0102905000
@@ -225885,6 +225894,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25BG0263,"CABATUAN, ISABELA",Isabela 3rd DEO,Region II,,,0203107000,Cabatuan,Isabela,text,high,
 25BG0264,"PALANAN, ISABELA",Isabela 3rd DEO,Region II,,,0203121000,Palanan,Isabela,text,high,
 25BG0265,"SAN MATEO, ISABELA",Isabela 3rd DEO,Region II,,,0203132000,San Mateo,Isabela,text,high,
+25BG0266,CONVERGENCE AND SPECIAL SUPPORT PROGRAM - BASIC INFRASTRUCTURE PROGRAM (BIP) - MULTI-PURPOSE BUILDINGS/ FACILITIES TO SU,Isabela 3rd DEO,Region II,,,0203121000,Palanan,Isabela,text,high,
 25BG0267,"PALANAN, ISABELA",Isabela 3rd DEO,Region II,,,0203121000,Palanan,Isabela,text,high,
 25BG0268,"SAN MARIANO, ISABELA",Isabela 3rd DEO,Region II,,,0203131000,San Mariano,Isabela,text,high,
 25BG0269,"PALANAN, ISABELA",Isabela 3rd DEO,Region II,,,0203121000,Palanan,Isabela,text,high,
@@ -227418,8 +227428,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25CC0581,"BARANGAY POBLACION, PANDI BULACAN (PHASE II)",Bulacan 1st DEO,Region III,,,0301415000,Pandi,Bulacan,text,high,
 25CC0585,"GUIGUINTO, BULACAN",Bulacan 1st DEO,Region III,,,0301408000,Guiguinto,Bulacan,text,high,
 25CC0587,"GUIGUINTO, BULACAN",Bulacan 1st DEO,Region III,,,0301408000,Guiguinto,Bulacan,text,high,
+25CC0590,"PANDI, BULACAN",Bulacan 1st DEO,Region III,,,0301415000,Pandi,Bulacan,text,high,
 25CC0593,"BALIUAG, BULACAN",Bulacan 1st DEO,Region III,,,,,,,,
 25CC0596,"BOCAUE, BULACAN",Bulacan 1st DEO,Region III,,,0301404000,Bocaue,Bulacan,text,high,
+25CC0607,"HAGONOY, BULACAN",Bulacan 1st DEO,Region III,,,0301409000,Hagonoy,Bulacan,text,high,
 25CD0001,"MEYCAUAYAN CITY, BULACAN",Bulacan 2nd DEO,Region III,14.762638,120.996942,0301412000,City of Meycauayan,Bulacan,text+geo,high,0301412000
 25CD0002,"MEYCAUAYAN CITY, BULACAN",Bulacan 2nd DEO,Region III,14.749511,120.96444,0301412000,City of Meycauayan,Bulacan,text+geo,high,0301412000
 25CD0003,"MEYCAUAYAN CITY, BULACAN",Bulacan 2nd DEO,Region III,14.749827,120.963497,0301412000,City of Meycauayan,Bulacan,text+geo,high,0301412000
@@ -228521,6 +228533,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25CH0091,"PORAC, PAMPANGA",Pampanga 2nd DEO,Region III,,,0305415000,Porac,Pampanga,text,high,
 25CH0092,"PORAC, PAMPANGA",Pampanga 2nd DEO,Region III,,,0305415000,Porac,Pampanga,text,high,
 25CH0093,"PORAC, PAMPANGA",Pampanga 2nd DEO,Region III,,,0305415000,Porac,Pampanga,text,high,
+25CH0094,"RETROFITTING/STRENGTHENING OF PERMANENT BRIDGES, MANCATIAN BR. (B01484LZ) ALONG ANGELES-PORAC-FLORIDABLANCA-DINALUPIHAN ",Pampanga 2nd DEO,Region III,,,,,,,,
 25CI0001,"ANGELES CITY, PAMPANGA",Pampanga 3rd DEO,Region III,15.1534911,120.6287981,0330100000,City of Angeles,Pampanga,text+geo,high,0330100000
 25CI0002,"MAGALANG, PAMPANGA",Pampanga 3rd DEO,Region III,15.2580611,120.6913833,0305411000,Magalang,Pampanga,text+geo,high,0305411000
 25CI0003,"MAGALANG, PAMPANGA",Pampanga 3rd DEO,Region III,15.25295,120.7399167,0305411000,Magalang,Pampanga,text-geo-conflict,medium,0305403000
@@ -229250,9 +229263,13 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25CL0264,"BOTOLAN, ZAMBALES",Zambales 1st DEO,Region III,,,0307101000,Botolan,Zambales,text,high,
 25CL0265,"MASINLOC, ZAMBALES",Zambales 1st DEO,Region III,,,0307106000,Masinloc,Zambales,text,high,
 25CL0266,"CANDELARIA DISTRICT HOSPITAL, ZAMBALES",Zambales 1st DEO,Region III,,,,,,,,
+25CL0270,"STA. CRUZ, ZAMBALES",Zambales 1st DEO,Region III,,,0307113000,Santa Cruz,Zambales,text,high,
 25CL0271,"BOTOLAN, ZAMBALES",Zambales 1st DEO,Region III,,,0307101000,Botolan,Zambales,text,high,
 25CL0272,"SANTA CRUZ, ZAMBALES",Zambales 1st DEO,Region III,,,0307113000,Santa Cruz,Zambales,text,high,
 25CL0273,"SANTA CRUZ, ZAMBALES",Zambales 1st DEO,Region III,,,0307113000,Santa Cruz,Zambales,text,high,
+25CL0274,"SAN NARCISO, ZAMBALES",Zambales 1st DEO,Region III,,,0307112000,San Narciso,Zambales,text,high,
+25CL0275,"SAN FELIPE, ZAMBALES",Zambales 1st DEO,Region III,,,0307110000,San Felipe,Zambales,text,high,
+25CL0276,"PALAUIG, ZAMBALES",Zambales 1st DEO,Region III,,,0307108000,Palauig,Zambales,text,high,
 25CM0001,"SUBIC, ZAMBALES",Zambales 2nd DEO,Region III,14.8727783,120.2352599,0307114000,Subic,Zambales,text+geo,high,0307114000
 25CM0002,"SAN MARCELINO, ZAMBALES",Zambales 2nd DEO,Region III,14.8389245,120.2842095,0307111000,San Marcelino,Zambales,text-geo-conflict,medium,0331400000
 25CM0003,"SUBIC, ZAMBALES",Zambales 2nd DEO,Region III,14.8903492,120.2379169,0307114000,Subic,Zambales,text+geo,high,0307114000
@@ -229897,6 +229914,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25CP0270,"SAN ILDEFONSO, BULACAN",Bulacan 3rd DEO,Region III,,,0301419000,San Ildefonso,Bulacan,text,high,
 25CP0271,"SAN MIGUEL, BULACAN",Bulacan 3rd DEO,Region III,,,0301421000,San Miguel,Bulacan,text,high,
 25CP0272,"TIBAGAN ELEMENTARY SCHOOL, SAN MIGUEL BULACAN",Bulacan 3rd DEO,Region III,,,0301421000,San Miguel,Bulacan,text,high,
+25CP0273,"SAN MIGUEL, BULACAN",Bulacan 3rd DEO,Region III,,,0301421000,San Miguel,Bulacan,text,high,
+25CP0274,"SAN MIGUEL, BULACAN",Bulacan 3rd DEO,Region III,,,0301421000,San Miguel,Bulacan,text,high,
 25CP0275,"SAN MIGUEL, BULACAN",Bulacan 3rd DEO,Region III,,,0301421000,San Miguel,Bulacan,text,high,
 25D00001,"PACKAGE B, BATANGAS",Region IV-A,Region IV-A,14.0159881,120.6573333,0401013000,Lian,Batangas,geo,medium,0401013000
 25D00002,"RIZAL, PACKAGE 3",Region IV-A,Region IV-A,,,,,,,,
@@ -229986,6 +230005,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25D00088,"SAN MATEO, RIZAL",Region IV-A,Region IV-A,14.6985889,121.1202806,0405811000,San Mateo,Rizal,text+geo,high,0405811000
 25D00089,PREVENTIVE MAINTENANCE - PRIMARY ROADS MAHARLIKA HIGHWAY (MANILA SOUTH ROAD) - K0029 + 601 - K0030 + 276,Region IV-A,Region IV-A,,,,,,,,
 25D00090,"PACKAGE R, BATANGAS",Region IV-A,Region IV-A,,,,,,,,
+25D00091,"CABUYAO, LAGUNA",Region IV-A,Region IV-A,,,0403404000,City of Cabuyao,Laguna,text,high,
 25D00092,"PACKAGE A, QUEZON",Region IV-A,Region IV-A,,,,,,,,
 25D00094,"PACKAGE G, QUEZON",Region IV-A,Region IV-A,,,,,,,,
 25D00095,"BIÑAN SECTION, LAGUNA",Region IV-A,Region IV-A,14.274078,121.044989,0403403000,City of Biñan,Laguna,geo,medium,0403403000
@@ -230206,6 +230226,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25D00349,"CONSTRUCTION OF EVACUATION CENTERS - PANUKULAN, QUEZON (PHASE 2)",Region IV-A,Region IV-A,,,0405631000,Panukulan,Quezon,text,high,
 25D00350,"STA. CRUZ, LAGUNA",Region IV-A,Region IV-A,,,0403426000,Santa Cruz,Laguna,text,high,
 25D00351,"NAGCARLAN, LAGUNA",Region IV-A,Region IV-A,,,0403417000,Nagcarlan,Laguna,text,high,
+25D00352,"LOS BAÑOS, LAGUNA",Region IV-A,Region IV-A,,,0403411000,Los Baños,Laguna,text,high,
 25DB0001,ORGANIZATIONAL OUTCOME 1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM-ASSET PRESERVATION PROGRAM-PREVENTIVE MAINTENAN,Batangas 1st DEO,Region IV-A,13.9103917,120.8848278,0401012000,Lemery,Batangas,geo,medium,0401012000
 25DB0002,ORGANIZATIONAL OUTCOME 1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM-ASSET PRESERVATION PROGRAM-PREVENTIVE MAINTENAN,Batangas 1st DEO,Region IV-A,14.1232556,120.6182861,0401019000,Nasugbu,Batangas,geo,medium,0401019000
 25DB0003,ORGANIZATIONAL OUTCOME 1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM-ASSET PRESERVATION PROGRAM-PREVENTIVE MAINTENAN,Batangas 1st DEO,Region IV-A,14.1024644,120.6281747,0401019000,Nasugbu,Batangas,geo,medium,0401019000
@@ -230951,6 +230972,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25DD0410,"CONSTRUCTION/ REHABILITATION OF FLOOD MITIGATION FACILITIES WITHIN MAJOR RIVER BASINS AND PRINCIPAL RIVERS, CONSTRUCTION",Batangas 4th DEO,Region IV-A,,,,,,,,
 25DD0411,"FERNANDO AIRBASE,",Batangas 4th DEO,Region IV-A,,,,,,,,
 25DD0412,"LIPA CITY, BATANGAS",Batangas 4th DEO,Region IV-A,,,0401014000,City of Lipa,Batangas,text,high,
+25DD0413,"LIPA CITY, BATANGAS",Batangas 4th DEO,Region IV-A,,,0401014000,City of Lipa,Batangas,text,high,
 25DE0001,"SPECIAL ROAD FUND - MOTOR VEHICLE USER'S CHARGE (MVUC) AS PER R.A. 11239, INSTALLATION/APPLICATION OF ROAD SAFETY FACILI",Batangas 2nd DEO,Region IV-A,13.7039036,120.914535,0401016000,Mabini,Batangas,geo,medium,0401016000
 25DE0002,"PREVENTIVE MAINTENANCE-SECONDARY ROAD, PALICO-BALAYAN-BATANGAS RD - K0148+709 - K0149+208",Batangas 2nd DEO,Region IV-A,13.7878825,121.0209433,0401026000,San Pascual,Batangas,geo,medium,0401026000
 25DE0003,"PREVENTIVE MAINTENANCE-SECONDARY ROAD, BATANGAS-TABANGAO-LOBO RD - K0111+ 610 - K0112 + 352",Batangas 2nd DEO,Region IV-A,13.7198028,121.0740667,0401005000,Batangas City,Batangas,geo,medium,0401005000
@@ -231910,6 +231932,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25DJ0173,"LUCENA CITY GENERAL HOSPITAL, QUEZON",Quezon 2nd DEO,Region IV-A,,,,,,,,
 25DJ0174,"LUCENA CITY, QUEZON",Quezon 2nd DEO,Region IV-A,,,0431200000,City of Lucena,Quezon,text,high,
 25DJ0175,"LUCENA CITY, QUEZON",Quezon 2nd DEO,Region IV-A,,,0431200000,City of Lucena,Quezon,text,high,
+25DJ0176,"OSPITAL NG SAN ANTONIO, QUEZON",Quezon 2nd DEO,Region IV-A,,,0405641000,San Antonio,Quezon,text,high,
+25DJ0177,"DOLORES, QUEZON",Quezon 2nd DEO,Region IV-A,,,0405615000,Dolores,Quezon,text,high,
+25DJ0178,SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG) - SIPAG - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROA,Quezon 2nd DEO,Region IV-A,,,,,,,,
+25DJ0179,"CANDELARIA, QUEZON",Quezon 2nd DEO,Region IV-A,,,0405608000,Candelaria,Quezon,text,high,
+25DJ0180,"DOLORES, QUEZON",Quezon 2nd DEO,Region IV-A,,,0405615000,Dolores,Quezon,text,high,
 25DK0001,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - BRIDGE PROGRAM - RETROFITTING/ STRENGTHENING O,Quezon 1st DEO,Region IV-A,14.157965,121.7050133,0405627000,Mauban,Quezon,geo,medium,0405627000
 25DK0002,"BURDEOS, QUEZON",Quezon 1st DEO,Region IV-A,14.83951,121.964552,0405606000,Burdeos,Quezon,text+geo,high,0405606000
 25DK0003,"POLILLO, QUEZON",Quezon 1st DEO,Region IV-A,14.684835,121.9052431,0405636000,Polillo,Quezon,text+geo,high,0405636000
@@ -232653,6 +232680,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25DN0151,"BARANGAY MAYAMOT, ANTIPOLO CITY (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
 25DN0153,"ANTIPOLO CITY, RIZAL (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
 25DN0155,"BINANGONAN, RIZAL (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405804000,Binangonan,Rizal,text,high,
+25DN0156,"ANTIPOLO CITY, RIZAL (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
+25DN0157,"ANTIPOLO CITY, RIZAL (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
+25DN0158,"BARANGAY MUNTINDILAW, BARANGAY DELA PAZ AND BARANGAY MAMBUGAN ANTIPOLO CITY (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,,,,,,
+25DN0159,"BARANGAY STA. CRUZ AND BARANGAY DELA PAZ, ANTIPOLO CITY (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
+25DN0160,"ANTIPOLO CITY, RIZAL (SECOND DISTRICT)",Rizal 1st DEO,Region IV-A,,,0405802000,City of Antipolo,Rizal,text,high,
 25DN0179,"CAINTA - KAYTICLING - ANTIPOLO - TERESA - MORONG ROAD (S01598LZ), AND L. WOOD STREET RIZAL (FIRST DISTRICT)",Rizal 1st DEO,Region IV-A,,,,,,,,
 25DO0001,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTE,Rizal 2nd DEO,Region IV-A,14.4528444,121.3709028,0405810000,Pililla,Rizal,geo,medium,0405810000
 25DO0002,'CONVERGENCE AND SPECIAL SUPPORT PROGRAM - SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG) - ACCESSROADS AN,Rizal 2nd DEO,Region IV-A,14.6957808,121.1575781,0405811000,San Mateo,Rizal,geo,medium,0405811000
@@ -232767,6 +232799,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25DO0130,"RODRIGUEZ (MONTALBAN), RIZAL",Rizal 2nd DEO,Region IV-A,,,0405808000,Rodriguez,Rizal,text,high,
 25DO0131,"BARANGAY ROSARIO, PASIG CITY",Rizal 2nd DEO,Region IV-A,,,,,,,,
 25DO0132,"PILILLA, RIZAL",Rizal 2nd DEO,Region IV-A,,,0405810000,Pililla,Rizal,text,high,
+25DO0133,"SAN MATEO, RIZAL",Rizal 2nd DEO,Region IV-A,,,0405811000,San Mateo,Rizal,text,high,
+25DO0134,"TANAY, RIZAL",Rizal 2nd DEO,Region IV-A,,,0405812000,Tanay,Rizal,text,high,
 25DP0001,"NAGCARLAN, LAGUNA",Laguna 3rd DEO,Region IV-A,14.121321,121.4019202,0403417000,Nagcarlan,Laguna,text+geo,high,0403417000
 25DP0002,"SAN PABLO CITY, LAGUNA",Laguna 3rd DEO,Region IV-A,14.0907685,121.3289463,0403424000,City of San Pablo,Laguna,text+geo,high,0403424000
 25DP0003,ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTENANCE - PRIMARY ROADS - CALAMBA-STA CRUZ-FAMY JCT RD - K0070 + 450 - K0071,Laguna 3rd DEO,Region IV-A,14.1597769,121.3071508,0403406000,Calauan,Laguna,geo,medium,0403406000
@@ -234503,6 +234537,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25F00452,"TALISAY, CAMARINES NORTE",Region V,Region V,14.1401197,122.9260247,0501611000,Talisay,Camarines Norte,text+geo,high,0501611000
 25F00453,"VINZONS, CAMARINES NORTE",Region V,Region V,14.1407419,122.8769519,0501612000,Vinzons,Camarines Norte,text+geo,high,0501612000
 25F00454,"DAET, CAMARINES NO",Region V,Region V,14.1046397,122.9557528,0501603000,Daet,Camarines Norte,text+geo,high,0501603000
+25F00468,"BASUD, CAMARINES NORTE (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0501601000,Basud,Camarines Norte,text,high,
+25F00471,"MERCEDES, CAMARINES NORTE (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
 25F00477,"VINZONS, CAMARINES NORTE",Region V,Region V,,,0501612000,Vinzons,Camarines Norte,text,high,
 25F00484,"VINZONS, CAMARIN",Region V,Region V,14.2232247,122.8686824,0501612000,Vinzons,Camarines Norte,text+geo,high,0501612000
 25F00485,"VINZONS, CAM. NORTE",Region V,Region V,,,0501612000,Vinzons,Camarines Norte,text,medium,
@@ -234546,12 +234582,16 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25F00570,"JOSE PANGANIBAN, CAMARINES NORTE (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0501605000,Jose Panganiban,Camarines Norte,text,high,
 25F00571,"RAGAY, CAMARINES SUR (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0501730000,Ragay,Camarines Sur,text,high,
 25F00572,"RAGAY, CAMARINES SUR (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0501730000,Ragay,Camarines Sur,text,high,
+25F00574,"CAMALIG, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500502000,Camalig,Albay,text,high,
 25F00575,"BASUD, CAMARINES NORTE",Region V,Region V,,,0501601000,Basud,Camarines Norte,text,high,
 25F00576,"BASUD, CAMARINES NORTE",Region V,Region V,,,0501601000,Basud,Camarines Norte,text,high,
 25F00577,"SAN LORENZO RUIZ (IMELDA), CAMARINES NORTE",Region V,Region V,,,0501604000,San Lorenzo Ruiz,Camarines Norte,text,high,
 25F00578,"SAN LORENZO RUIZ (IMELDA), CAMARINES NORTE",Region V,Region V,,,0501604000,San Lorenzo Ruiz,Camarines Norte,text,high,
 25F00580,"CAMALIG, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,13.2019917,123.7477867,0500502000,Camalig,Albay,text-geo-conflict,medium,0500506000
 25F00581,"CAMALIG, ALBAY (2ND LD)",Region V,Region V,13.1486608,123.7316089,0500502000,Camalig,Albay,text-geo-conflict,medium,0500506000
+25F00582,"DARAGA, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500503000,Daraga,Albay,text,high,
+25F00583,"RAPU-RAPU, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500515000,Rapu-Rapu,Albay,text,high,
+25F00584,"RAPU-RAPU, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500515000,Rapu-Rapu,Albay,text,high,
 25F00586,"LEGAZPI CITY, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500506000,City of Legazpi,Albay,text,high,
 25F00587,"LEGAZPI CITY, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500506000,City of Legazpi,Albay,text,high,
 25F00588,"RAPU-RAPU, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500515000,Rapu-Rapu,Albay,text,high,
@@ -234580,12 +234620,19 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25F00612,"BAAO AND NABUA, CAM SUR",Region V,Region V,,,,,,,,
 25F00613,"CASIGURAN, SORSOGON (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0506205000,Casiguran,Sorsogon,text,high,
 25F00614,"SORSOGON CITY, SORSOGON (1ST LD)",Region V,Region V,,,0506216000,City of Sorsogon,Sorsogon,text,high,
+25F00615,"SORSOGON CITY, SORSOGON (1ST LD)",Region V,Region V,,,0506216000,City of Sorsogon,Sorsogon,text,high,
+25F00619,"BRGY. CAGBALOGO, VINZONS CAMANNES NORTE",Region V,Region V,,,,,,,,
 25F00621,"SORSOGON CITY, SORSOGON (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0506216000,City of Sorsogon,Sorsogon,text,high,
 25F00623,"RAPU-RAPU, ALBAY (2ND LD)",Region V,Region V,,,0500515000,Rapu-Rapu,Albay,text,high,
 25F00624,"RAPU-RAPU, ALBAY (2ND LD)",Region V,Region V,,,0500515000,Rapu-Rapu,Albay,text,high,
+25F00627,"DARAGA, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500503000,Daraga,Albay,text,high,
 25F00628,"CASIGURAN, SORSOGON (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0506205000,Casiguran,Sorsogon,text,high,
 25F00629,"CAMALIG, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500502000,Camalig,Albay,text,high,
 25F00630,"LEGAZPI CITY, ALBAY (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0500506000,City of Legazpi,Albay,text,high,
+25F00631,"MERCEDES, CAMARINES NORTE (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
+25F00632,"NATIONAL BUILDING PROGRAM - CONSTRUCTION OF ELECTRIC VEHICLE CHARGING STATIONS, REGIONWIDE",Region V,Region V,,,,,,,,
+25F00635,"DARAGA, ALBAY (2ND LD)",Region V,Region V,,,0500503000,Daraga,Albay,text,high,
+25F00636,"NAGA CITY, CAM SUR (3RD LD)",Region V,Region V,,,0501724000,City of Naga,Camarines Sur,text,high,
 25FA0001,"CONSTRUCTION OF BY-PASS & DIVERSION ROADS: LEGAZPI-STO. DOMINGO-TABACO TRAMO ROAD, ALBAY",Albay 1st DEO,Region V,,,,,,,,
 25FA0002,"TABACO CITY, ALBAY",Albay 1st DEO,Region V,13.3475843,123.7066907,0500517000,City of Tabaco,Albay,text+geo,high,0500517000
 25FA0003,"TABACO CITY, ALBAY",Albay 1st DEO,Region V,13.3563389,123.7126,0500517000,City of Tabaco,Albay,text+geo,high,0500517000
@@ -235180,6 +235227,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25FG0125,"GARCHITORENA, CAMARINES SUR",Camarines Sur 4th DEO,Region V,,,0501714000,Garchitorena,Camarines Sur,text,high,
 25FG0126,"CARAMOAN, CAMARINES SUR",Camarines Sur 4th DEO,Region V,,,0501711000,Caramoan,Camarines Sur,text,high,
 25FG0127,"TIGAON, CAMARINES SUR",Camarines Sur 4th DEO,Region V,,,0501736000,Tigaon,Camarines Sur,text,high,
+25FG0128,"CONCRETING OF BRGY. BALAYNAN TO SAN ISIDRO WEST FMR GOA, CAMARINES SUR",Camarines Sur 4th DEO,Region V,,,0501715000,Goa,Camarines Sur,text,high,
 25FH0004,"BATO, CATANDUANES",Catanduanes DEO,Region V,,,0502003000,Bato,Catanduanes,text,high,
 25FH0005,"BATO, CATANDUANES",Catanduanes DEO,Region V,13.5961008,124.2735347,0502003000,Bato,Catanduanes,text+geo,high,0502003000
 25FH0007,"BATO, CATANDUANES.",Catanduanes DEO,Region V,13.5960147,124.2750644,0502003000,Bato,Catanduanes,text+geo,high,0502003000
@@ -236098,6 +236146,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25FO0106,"PANTAO DISTRICT HOSPITAL, ALBAY",Albay 3rd DEO,Region V,,,,,,,,
 25FO0108,CONVERGENCE AND SPECIAL SUPPORT PROGRAM - RAIN WATER COLLECTOR SYSTEM - RAINWATER COLLECTORS IN PUBLIC FACILITIES,Albay 3rd DEO,Region V,,,,,,,,
 25FO0109,"PANTAO DISTRICT HOSPITAL, ALBAY (RE-BID)",Albay 3rd DEO,Region V,,,,,,,,
+25FO0110,"POLANGUI, ALBAY",Albay 3rd DEO,Region V,,,0500514000,Polangui,Albay,text,high,
 25G00001,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES - ILOG BR. (B00217NR) ALONG BACOLOD SOUTH RD (KABANKALAN-HINOBAAN SECTI,Negros Island Region,Negros Island Region,10.0091244,122.8020731,1804513000,Ilog,Negros Occidental,geo,medium,1804513000
 25G00002,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES - MALOGO BR. (B00151NR) ALONG BACOLOD NORTH RD,Negros Island Region,Negros Island Region,10.8928083,123.0394806,1804531000,City of Victorias,Negros Occidental,geo,medium,1804531000
 25G00003,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES- ILOILO CITY FLYOVER (B00466PN) ALONG ILOILO CITY FLYOVER,Region VI,Region VI,10.6998583,122.5545683,0631000000,City of Iloilo,Iloilo,geo,medium,0631000000
@@ -236193,6 +236242,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25G00120,"JORDAN, GUIMARAS",Region VI,Region VI,,,0607902000,Jordan,Guimaras,text,high,
 25G00121,"DR. CATALINO GALLEGO NAVA PROVINCIAL HOSPITAL, GUIMARAS",Region VI,Region VI,,,,,,,,
 25G00122,"MADALAG DISTRICT HOSPITAL, AKLAN",Region VI,Region VI,,,,,,,,
+25G00123,"CONSTRUCTION OF BORACAY CIRCUMFERENTIAL ROAD, AKLAN",Region VI,Region VI,,,,,,,,
 25GA0001,AKLAN EAST RD - K0281+000 - K0283+085,Aklan DEO,Region VI,11.6696583,122.3553139,0600407000,Kalibo,Aklan,geo,medium,0600407000
 25GA0002,"AKLAN WEST RD (KALIBO-NABAS) - K0234 + (-525) - K0234 + (-375), K0265 + 596 - K0266 + 000",Aklan DEO,Region VI,11.7189939,122.2814182,0600411000,Makato,Aklan,geo,medium,0600411000
 25GA0003,AKLAN EAST ROAD-K0310+335-K0310+406,Aklan DEO,Region VI,11.545575,122.4394917,0600401000,Altavas,Aklan,geo,medium,0600401000
@@ -236332,6 +236382,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25GA0159,"KALIBO, AKLAN",Aklan DEO,Region VI,,,0600407000,Kalibo,Aklan,text,high,
 25GA0160,AKLAN WEST ROAD (KALIBO-NABAS) - K0244+450-K0244+517,Aklan DEO,Region VI,,,,,,,,
 25GA0163,"K0236+104-K0236+191, K0236+435-K0236+457.5 AND REPAINTING OF ONDOY BRIDGE",Aklan DEO,Region VI,,,,,,,,
+25GA0167,"K0235 + 331 - K0235 + 578, K0236 + 589 - K0237 + 312",Aklan DEO,Region VI,,,,,,,,
 25GA0168,"NUMANCIA, AKLAN",Aklan DEO,Region VI,,,0600416000,Numancia,Aklan,text,high,
 25GA0169,"MADALAG, AKLAN",Aklan DEO,Region VI,,,0600410000,Madalag,Aklan,text,high,
 25GA0170,"K0247+664-K0248+338, K0248+368-K0248+800",Aklan DEO,Region VI,,,,,,,,
@@ -236534,6 +236585,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25GD0095,"PANAY, CAPIZ",Capiz 1st DEO,Region VI,,,0601909000,Panay,Capiz,text,high,
 25GD0096,"MAAYON, CAPIZ",Capiz 1st DEO,Region VI,,,0601907000,Ma-Ayon,Capiz,text,high,
 25GD0097,"PANITAN, CAPIZ",Capiz 1st DEO,Region VI,,,0601910000,Panitan,Capiz,text,high,
+25GD0098,"ROXAS CITY, CAPIZ",Capiz 1st DEO,Region VI,,,0601914000,City of Roxas,Capiz,text,high,
 25GE0001,"SAN LORENZO, GUIMARAS",Guimaras DEO,Region VI,10.5662505,122.6246116,0607904000,San Lorenzo,Guimaras,text-geo-conflict,medium,0607905000
 25GE0002,"JORDAN, GUIMARAS",Guimaras DEO,Region VI,10.645316,122.604684,0607902000,Jordan,Guimaras,text+geo,high,0607902000
 25GE0003,"SAN LORENZO, GUIMARAS",Guimaras DEO,Region VI,10.6424402,122.6947871,0607904000,San Lorenzo,Guimaras,text+geo,high,0607904000
@@ -236598,6 +236650,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25GE0076,"SIBUNAG, GUIMARAS",Guimaras DEO,Region VI,,,0607905000,Sibunag,Guimaras,text,high,
 25GE0077,"JORDAN, GUIMARAS",Guimaras DEO,Region VI,,,0607902000,Jordan,Guimaras,text,high,
 25GE0078,"SIBUNAG, GUIMARAS",Guimaras DEO,Region VI,,,0607905000,Sibunag,Guimaras,text,high,
+25GE0079,"NUEVA VALENCIA, GUIMARAS",Guimaras DEO,Region VI,,,0607903000,Nueva Valencia,Guimaras,text,high,
+25GE0080,"SIBUNAG, GUIMARAS",Guimaras DEO,Region VI,,,0607905000,Sibunag,Guimaras,text,high,
+25GE0081,"JORDAN, GUIMARAS",Guimaras DEO,Region VI,,,0607902000,Jordan,Guimaras,text,high,
+25GE0082,"SIBUNAG, GUIMARAS",Guimaras DEO,Region VI,,,0607905000,Sibunag,Guimaras,text,high,
 25GF0001,"IGBARAS, ILOILO",Iloilo 1st DEO,Region VI,10.7972267,122.2298117,0603021000,Igbaras,Iloilo,text+geo,high,0603021000
 25GF0002,"TUBUNGAN, ILOILO",Iloilo 1st DEO,Region VI,10.751842,122.3210886,0603046000,Tubungan,Iloilo,text+geo,high,0603046000
 25GF0003,CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO DECLARED TOURISM DESTINATIONS - TUBUNGAN-IGTUBLE-SAN REMEGIO ROAD LE,Iloilo 1st DEO,Region VI,10.830794,122.206269,0603021000,Igbaras,Iloilo,geo,medium,0603021000
@@ -237175,6 +237231,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25GI0097,"NEW LUCENA, ILOILO",Iloilo 4th DEO,Region VI,,,0603032000,New Lucena,Iloilo,text,high,
 25GI0098,"ALIMODIAN, ILOILO",Iloilo 4th DEO,Region VI,,,0603002000,Alimodian,Iloilo,text,high,
 25GI0099,"PAVIA, ILOILO",Iloilo 4th DEO,Region VI,,,0603036000,Pavia,Iloilo,text,high,
+25GI0100,"ZARRAGA, ILOILO",Iloilo 4th DEO,Region VI,,,0603047000,Zarraga,Iloilo,text,high,
 25GI0101,"ZARRAGA, ILOILO",Iloilo 4th DEO,Region VI,,,0603047000,Zarraga,Iloilo,text,high,
 25GI0102,"ALIMODIAN, ILOILO",Iloilo 4th DEO,Region VI,,,0603002000,Alimodian,Iloilo,text,high,
 25GI0103,"SAN MIGUEL, ILOILO",Iloilo 4th DEO,Region VI,,,0603041000,San Miguel,Iloilo,text,high,
@@ -238050,6 +238107,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25H00178,"BALAMBAN, CEBU",Region VII,Region VII,,,0702208000,Balamban,Cebu,text,high,
 25H00179,"CARCAR CITY, CEBU",Region VII,Region VII,,,0702214000,City of Carcar,Cebu,text,high,
 25H00180,"RONDA, CEBU",Region VII,Region VII,,,0702239000,Ronda,Cebu,text,high,
+25H00181,"BALAMBAN, CEBU (PHASE 1)",Region VII,Region VII,,,0702208000,Balamban,Cebu,text,high,
 25HA0001,"PREVENTIVE MAINTENANCE - SECONDARY ROADS - JCT (TER) DAUIS-PANGLAO RD - K0013 + 533 - K0014 + 000, K0016 + 000 - K0017 +",Bohol 1st DEO,Region VII,9.5926859,123.7824102,0701233000,Panglao,Bohol,geo,medium,0701233000
 25HA0002,"PREVENTIVE MAINTENANCE - TERTIARY ROADS - TAGBILARAN CITY-CORELLA-SIKATUNA-LOBOC RD - K0011 + 017 - K0012 + 000, K0012 +",Bohol 1st DEO,Region VII,9.6886388,123.9282782,0701215000,Corella,Bohol,geo,medium,0701215000
 25HA0003,PREVENTIVE MAINTENANCE - TERTIARY ROADS - BALILIHAN-HANOPOL-BATUAN RD - K0028 + 438 - K0029 + 574,Bohol 1st DEO,Region VII,9.6624148,123.8711125,0701242000,City of Tagbilaran,Bohol,geo,medium,0701242000
@@ -239232,6 +239290,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25HI0127,"SAN FRANCISCO, CEBU",Cebu 5th DEO,Region VII,,,0702242000,San Francisco,Cebu,text,high,
 25HI0128,"CATMON, CEBU",Cebu 5th DEO,Region VII,,,0702216000,Catmon,Cebu,text,high,
 25HI0129,"LILOAN, CEBU",Cebu 5th DEO,Region VII,,,0702227000,Liloan,Cebu,text,high,
+25HI0130,"DANAO CITY, CEBU",Cebu 5th DEO,Region VII,,,0702223000,Danao City,Cebu,text,high,
 25HJ0001,"AYUNGON, NEGROS ORIENTAL",Negros Oriental 1st DEO,Negros Island Region,9.8192005,123.1416851,1804602000,Ayungon,Negros Oriental,text+geo,high,1804602000
 25HJ0002,"BINDOY, NEGROS ORIENTAL",Negros Oriental 1st DEO,Negros Island Region,9.7320611,123.1520472,1804607000,Bindoy,Negros Oriental,text+geo,high,1804607000
 25HJ0003,"GUIHULNGAN CITY, NEGROS ORIENTAL",Negros Oriental 1st DEO,Negros Island Region,10.2791797,123.3273613,1804611000,City of Guihulngan,Negros Oriental,text+geo,high,1804611000
@@ -240999,6 +241058,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25IF0114,"PALOMPON, LEYTE",Leyte 4th DEO,Region VIII,11.1266094,124.4276761,0803740000,Palompon,Leyte,text+geo,high,0803740000
 25IF0117,"ORMOC CITY, LEYTE",Leyte 4th DEO,Region VIII,,,0803738000,Ormoc City,Leyte,text,high,
 25IF0118,"ORMOC CITY, LEYTE",Leyte 4th DEO,Region VIII,,,0803738000,Ormoc City,Leyte,text,high,
+25IF0119,41X - REPLACEMENT OF 85 BLOCKS DAMAGED CONCRETE PAVEMENT ALONG LIBUNGAO - MATAG-OB - PALOMPON ROAD,Leyte 4th DEO,Region VIII,,,,,,,,
+25IF0120,"SLOPE COLLAPSE, AND LANDSLIDE - WITHIN LEYTE 4TH DISTRICT ENGINEERING OFFICE",Leyte 4th DEO,Region VIII,,,,,,,,
+25IF0121,"ORMOC CITY, LEYTE",Leyte 4th DEO,Region VIII,,,0803738000,Ormoc City,Leyte,text,high,
+25IF0122,"ORMOC CITY, LEYTE",Leyte 4th DEO,Region VIII,,,0803738000,Ormoc City,Leyte,text,high,
+25IF0123,"KANANGA, LEYTE",Leyte 4th DEO,Region VIII,,,0803726000,Kananga,Leyte,text,high,
 25IG0001,"MAHAPLAG, LEYTE",Leyte 5th DEO,Region VIII,10.6165947,124.9432267,0803731000,Mahaplag,Leyte,text+geo,high,0803731000
 25IG0002,"JAVIER, LEYTE",Leyte 5th DEO,Region VIII,10.8036714,124.9533481,0803724000,Javier,Leyte,text+geo,high,0803724000
 25IG0003,"HILONGOS, LEYTE",Leyte 5th DEO,Region VIII,10.4254944,124.768325,0803719000,Hilongos,Leyte,text+geo,high,0803719000
@@ -241597,6 +241661,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25IM0090,"RESERVE COMMAND - PHILIPPINE ARMY, TACLOBAN CITY",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
 25IM0091,"TACLOBAN CITY, LEYTE",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
 25IM0092,"TACLOBAN CITY, LEYTE",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
+25IM0093,"TACLOBAN CITY, LEYTE",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
 25IN0001,"PINTUYAN, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,9.9875605,125.209753,0806411000,Pintuyan,Southern Leyte,geo,medium,0806411000
 25IN0002,"SILAGO, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,10.5653611,125.0678489,0803701000,Abuyog,Leyte,geo,medium,0803701000
 25IN0003,"HINUNANGAN, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,10.3666231,125.1675814,0806403000,Hinunangan,Southern Leyte,geo,medium,0806403000
@@ -241922,6 +241987,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25J00286,"SIRAWAI, ZAMBOANGA DEL NORTE (PHASE II)",Region IX,Region IX,,,0907220000,Sirawai,Zamboanga del Norte,text,high,
 25J00288,NATIONAL BUILDING PROGRAM - CONSTRUCTION OF ELECTRIC VEHICLE CHARGING STATIONS (EVCS),Region IX,Region IX,,,,,,,,
 25J00292,"SIOCON, ZAMBOANGA DEL NORTE",Region IX,Region IX,,,0907219000,Siocon,Zamboanga del Norte,text,high,
+25J00293,"LUUK, SULU",Region IX,Region IX,,,,,,,,
 25JA0001,NETWORK DEVELOPMENT - ROAD WIDENING - SECONDARY ROADS - ZAMBOANGA CITY BYPASS RD - (S01311MN) CHAINAGE 5283 - CHAINAGE 6,Zamboanga City 2nd DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 25JA0002,"CHAINAGE 6633- CHAINAGE 7047, CHAINAGE 7895-CHAINAGE 10817",Zamboanga City 2nd DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 25JA0004,"SIBULAO, ZAMBOANGA CITY",Zamboanga City 2nd DEO,Region IX,7.3131478,122.2415831,0931700000,City of Zamboanga,Zamboanga del Sur,text+geo,high,0931700000
@@ -243307,7 +243373,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25KB0167,"KIBAWE, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001308000,Kibawe,Bukidnon,text,high,
 25KB0169,"MARAMAG, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001315000,Maramag,Bukidnon,text,high,
 25KB0170,"KADINGILAN, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001306000,Kadingilan,Bukidnon,text,high,
+25KB0171,"MARAMAG, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001315000,Maramag,Bukidnon,text,high,
 25KB0172,"MARAMAG, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001315000,Maramag,Bukidnon,text,high,
+25KB0173,"DANGCAGAN, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001303000,Dangcagan,Bukidnon,text,high,
+25KB0174,"DAMULOG, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001302000,Damulog,Bukidnon,text,high,
 25KB0184,"QUEZON, BUKIDNON",Bukidnon 2nd DEO,Region X,,,,,,,,
 25KB0215,"KITAOTAO, BUKIDNON",Bukidnon 2nd DEO,Region X,,,1001309000,Kitaotao,Bukidnon,text,high,
 25KC0001,"MANOLO FORTICH, BUKIDNON",Bukidnon 3rd DEO,Region X,8.3885117,124.8359442,1001314000,Manolo Fortich,Bukidnon,text+geo,high,1001314000
@@ -244107,6 +244176,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25KK0088,"LAGONGLONG, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004313000,Lagonglong,Misamis Oriental,text,high,
 25KK0089,"MEDINA, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004319000,Medina,Misamis Oriental,text,high,
 25KK0090,"TALISAYAN, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004325000,Talisayan,Misamis Oriental,text,high,
+25KK0091,"TALISAYAN, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004325000,Talisayan,Misamis Oriental,text,high,
+25KK0092,"MAGSAYSAY, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004317000,Magsaysay,Misamis Oriental,text,high,
+25KK0093,"BINUANGAN, MISAMIS ORIENTAL (PHASE 2)",Misamis Oriental 1st DEO,Region X,,,1004304000,Binuangan,Misamis Oriental,text,high,
+25KK0094,"MAGSAYSAY, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004317000,Magsaysay,Misamis Oriental,text,high,
+25KK0095,"GINGOOG CITY, MISAMIS ORIENTAL",Misamis Oriental 1st DEO,Region X,,,1004308000,City of Gingoog,Misamis Oriental,text,high,
 25KL0003,"BARANGAY POBLACION, GITAGUM MISAMIS ORIENTAL",Misamis Oriental 2nd DEO,Region X,8.5756194,124.4108583,1004309000,Gitagum,Misamis Oriental,text+geo,high,1004309000
 25KL0004,"OPOL, MISAMIS ORIENTAL",Misamis Oriental 2nd DEO,Region X,8.4826806,124.518425,1004321000,Opol,Misamis Oriental,text+geo,high,1004321000
 25KL0005,"JASAAN, MISAMIS ORIENTAL",Misamis Oriental 2nd DEO,Region X,8.6676356,124.7775894,1004311000,Jasaan,Misamis Oriental,text+geo,high,1004311000
@@ -244249,6 +244323,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25KL0167,"CLAVERIA (124.982°, 8.635°)",Misamis Oriental 2nd DEO,Region X,,,,,,,,
 25KL0168,"MISAMIS ORIENTAL (8.529247°,124.778553°)",Misamis Oriental 2nd DEO,Region X,,,,,,,,
 25KL0169,"MISAMIS ORIENTAL (PHASE 3) (124.885207°, 8.611155°)",Misamis Oriental 2nd DEO,Region X,,,1004306000,Claveria,Misamis Oriental,text,medium,
+25KL0170,"OPOL NSTS OPOL, MISAMIS ORIENTAL",Misamis Oriental 2nd DEO,Region X,,,1004321000,Opol,Misamis Oriental,text,high,
 25KM0001,"K1524+055 - K1524+100, K1525+450 - K1525+672",Iligan City DEO,Region X,8.25859,124.2557567,1030900000,City of Iligan,Lanao del Norte,geo,medium,1030900000
 25KM0002,"K1520+112 - K1520+141, K1520+182 - K1520+308",Iligan City DEO,Region X,8.2844883,124.2643983,1030900000,City of Iligan,Lanao del Norte,geo,medium,1030900000
 25KM0003,REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS ALONG MISAMIS ORIENTAL-MA. CRISTINA BDRY. RD K1517+000-,Iligan City DEO,Region X,8.2843117,124.2645183,1030900000,City of Iligan,Lanao del Norte,geo,medium,1030900000
@@ -245758,6 +245833,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25MB0141,"DATU ACAD DALID ES, GENERAL SANTOS CITY",South Cotabato 1st DEO,Region XII,,,1230800000,City of General Santos,South Cotabato,text,high,
 25MB0142,CONSTRUCTION OF RAINWATER COLLECTION SYSTEM (RWCS),South Cotabato 1st DEO,Region XII,6.1775198,125.0967679,1206312000,Polomolok,South Cotabato,geo,medium,1206312000
 25MB0143,"GENERAL SANTOS CITY, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
+25MB0144,"PUROK DATAL SALVAN, BRGY. SAN JOSE GENERAL SANTOS CITY",South Cotabato 1st DEO,Region XII,,,,,,,,
 25MB0145,"POLOMOLOK, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,6.2364052,125.0546605,1206312000,Polomolok,South Cotabato,geo,medium,1206312000
 25MB0146,"GENERAL SANTOS CITY (DADIANGAS), SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
 25MB0147,"POLOMOLOK, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
@@ -245767,6 +245843,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25MB0153,"TUPI, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
 25MB0154,"POLOMOLOK, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
 25MB0155,"BARANGAY LAGAO, GENERAL SANTOS CITY",South Cotabato 1st DEO,Region XII,,,1230800000,City of General Santos,South Cotabato,text,high,
+25MB0156,"ROEL I SENADOR MEMORIAL HOSPITAL, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
+25MB0157,"TUPI, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
+25MB0158,"GENERAL SANTOS CITY (DADIANGAS), SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
 25MC0001,"KIDAPAWAN CITY, NORTH COTABATO",Cotabato 2nd DEO,Region XII,7.0066577,125.0885101,1204704000,City of Kidapawan,Cotabato,text+geo,high,1204704000
 25MC0002,"KIDAPAWAN CITY, NORTH COTABATO",Cotabato 2nd DEO,Region XII,6.9918539,125.0824354,1204704000,City of Kidapawan,Cotabato,text-geo-conflict,medium,1204707000
 25MC0003,"KIDAPAWAN CITY, NORTH COTABATO",Cotabato 2nd DEO,Region XII,6.9981223,125.0825737,1204704000,City of Kidapawan,Cotabato,text+geo,high,1204704000
@@ -247600,6 +247679,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25O00108,"CAMP BAGONG DIWA, TAGUIG (PHASE 5)",National Capital Region,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
 25O00110,"CONSTRUCTION AND SITE DEVELOPMENT OF THE UPNCPAG GRIT AUDITORIUM AND COLLABORATION HUB, QUEZON CITY",National Capital Region,National Capital Region,,,1381300000,Quezon City,Metro Manila,text,high,
 25O00113,"CONSTRUCTION OF SAN ANDRES PUMPING STATION, MANILA (PHASE 2)",National Capital Region,National Capital Region,14.5837532,121.0063617,1380600000,City of Manila,Metro Manila,text+geo,high,1380600000
+25O00114,"BRGY. NAPINDAN, TAGUIG CITY (PHASE 13)",National Capital Region,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
+25O00115,"BRGY. NAPINDAN, TAGUIG CITY (PHASE 14)",National Capital Region,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
 25O00120,COMPLETION OF GASSG BUILDING AT DSWD CENTRAL OFFICE,National Capital Region,National Capital Region,,,,,,,,
 25O00121,REPAIR AND RENOVATION OF THE PICC COMPLEX,National Capital Region,National Capital Region,,,,,,,,
 25O00124,ASSET PRESERVATION PROGRAM - REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROADS - PRIMARY ROADS - EPIFANIO D,National Capital Region,National Capital Region,14.5518778,121.0316083,1380300000,City of Makati,Metro Manila,geo,medium,1380300000
@@ -248026,6 +248107,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25OB0366,"BARANGAY LOWER BICUTAN & BARANGAY HAGONOY, TAGUIG CITY",Metro Manila 1st DEO,National Capital Region,14.4893639,121.0625306,1381500000,City of Taguig,Metro Manila,text+geo,high,1381500000
 25OB0367,"CONSTRUCTION (COMPLETION) OF MULTI-PURPOSE BUILDING AND SITE DEVELOPMENT AT LAKESHORE AT BARANGAY LOWER BICUTAN, TAGUIG ",Metro Manila 1st DEO,National Capital Region,14.4872767,121.0623083,1381500000,City of Taguig,Metro Manila,text,high,
 25OB0368,"BRGY. CENTRAL BICUTAN, TAGUIG CITY",Metro Manila 1st DEO,National Capital Region,14.4934222,121.0559694,1381500000,City of Taguig,Metro Manila,text+geo,high,1381500000
+25OB0369,"BRGY. WESTERN BICUTAN, TAGUIG CITY",Metro Manila 1st DEO,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
 25OB0370,"BRGY. LOWER BICUTAN, TAGUIG CITY",Metro Manila 1st DEO,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
 25OB0371,"BARANGAY LOWER BICUTAN, TAGUIG CITY (PHASE 1)",Metro Manila 1st DEO,National Capital Region,14.4916889,121.0636361,1381500000,City of Taguig,Metro Manila,text+geo,high,1381500000
 25OB0372,"BARANGAY LOWER BICUTAN, TAGUIG CITY (PHASE 2)",Metro Manila 1st DEO,National Capital Region,14.4916889,121.0636361,1381500000,City of Taguig,Metro Manila,text+geo,high,1381500000
@@ -248136,6 +248218,12 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25OB0485,"REHABILITATION OF SLOPE PROTECTION ALONG BULI CREEK (LEFT BANK FACING DOWNSTREAM), PASIG CITY (PACKAGE 2)",Metro Manila 1st DEO,National Capital Region,,,1381200000,City of Pasig,Metro Manila,text,high,
 25OB0486,"REHABILITATION OF SLOPE PROTECTION ALONG BULI CREEK (LEFT BANK FACING DOWNSTREAM), PASIG CITY (PACKAGE 3)",Metro Manila 1st DEO,National Capital Region,,,1381200000,City of Pasig,Metro Manila,text,high,
 25OB0487,"REHABILITATION OF SLOPE PROTECTION ALONG BULI CREEK (LEFT BANK FACING DOWNSTREAM), PASIG CITY (PACKAGE 1)",Metro Manila 1st DEO,National Capital Region,,,1381200000,City of Pasig,Metro Manila,text,high,
+25OB0488,"BARANGKA ELEMENTARY SCHOOL, MARIKINA CITY",Metro Manila 1st DEO,National Capital Region,,,1380700000,City of Marikina,Metro Manila,text,high,
+25OB0489,"INDUSTRIAL VALLEY COMPLEX NATIONAL HIGH SCHOOL, MARIKINA CITY",Metro Manila 1st DEO,National Capital Region,,,1380700000,City of Marikina,Metro Manila,text,high,
+25OB0490,"JESUS DELA PEÑA NATIONAL HIGH SCHOOL, MARIKINA CITY",Metro Manila 1st DEO,National Capital Region,,,1380700000,City of Marikina,Metro Manila,text,high,
+25OB0491,"KALUMPANG NATIONAL HIGH SCHOOL, MARIKINA CITY",Metro Manila 1st DEO,National Capital Region,,,1380700000,City of Marikina,Metro Manila,text,high,
+25OB0492,"REPAIR / REHABILITATION TAGUIG INTEGRATED SCHOOL, TAGUIG CITY",Metro Manila 1st DEO,National Capital Region,,,1381500000,City of Taguig,Metro Manila,text,high,
+25OB0493,"BARANGKA NATIONAL HIGH SCHOOL, MARIKINA CITY",Metro Manila 1st DEO,National Capital Region,,,1380700000,City of Marikina,Metro Manila,text,high,
 25OC0001,"MAKATI CITY, METRO MANILA",Metro Manila 2nd DEO,National Capital Region,,,1380300000,City of Makati,Metro Manila,text,high,
 25OC0002,"MAKATI CITY, METRO MANILA",Metro Manila 2nd DEO,National Capital Region,14.5496967,121.0158678,1380300000,City of Makati,Metro Manila,text+geo,high,1380300000
 25OC0003,"PREVENTIVE MAINTENANCE-SECONDARY ROADS ALONG SOUTH SUPER H-WAY - K0007 + 000- K0007 + 305MAKATI CITY, METRO MANILA",Metro Manila 2nd DEO,National Capital Region,14.5585061,121.0072503,1380300000,City of Makati,Metro Manila,geo,medium,1380300000
@@ -250726,6 +250814,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25R00009,"AYUNGON, NEGROS ORIENTAL",Negros Island Region,Negros Island Region,,,1804602000,Ayungon,Negros Oriental,text,high,
 25R00010,CONSTRUCTION OF ELECTRIC VEHICLE CHARGING STATIONS IN 13 VARIOUS LOCATIONS IN THE NEGROS ISLAND REGION,Negros Island Region,Negros Island Region,,,,,,,,
 25R00011,REHABILITATION/MAJOR REPAIR OF BRIDGES ALONG NATIONAL ROADS - PAGATBAN BR. (B0042NR) ALONG DUMAGUETE SOUTH RD,Negros Island Region,Negros Island Region,,,,,,,,
+25R00012,"CANLAON CITY, NEGROS ORIENTAL",Negros Island Region,Negros Island Region,,,1804608000,City of Canlaon,Negros Oriental,text,high,
 25RA0001,"SILAY CITY, NEGROS OCCIDENTAL",Negros Occidental 1st DEO,Negros Island Region,,,1804526000,City of Silay,Negros Occidental,text,high,
 25RA0002,"CADIZ CITY, NEGROS OCCIDENTAL",Negros Occidental 1st DEO,Negros Island Region,,,1804504000,City of Cadiz,Negros Occidental,text,high,
 25RA0003,"SAGAY CITY, NEGROS OCCIDENTAL",Negros Occidental 1st DEO,Negros Island Region,,,1804523000,City of Sagay,Negros Occidental,text,high,
@@ -250799,6 +250888,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25RC0020,"CITY OF KABANKALAN, NEGROS OCCIDENTAL",Negros Occidental 3rd DEO,Negros Island Region,10.0047467,122.8245367,1804515000,City of Kabankalan,Negros Occidental,text+geo,high,1804515000
 25RC0021,"CAUAYAN,NEGROS OCCIDENTAL",Negros Occidental 3rd DEO,Negros Island Region,9.9765622,122.6655565,1804507000,Cauayan,Negros Occidental,text+geo,high,1804507000
 25RC0022,"CITY OF KABANKALAN, NEGROS OCCIDENTAL",Negros Occidental 3rd DEO,Negros Island Region,9.9146969,122.857318,1804515000,City of Kabankalan,Negros Occidental,text+geo,high,1804515000
+25RC0023,"LORENZO D. ZAYCO DISTRICT HOSPITAL, NEGROS OCCIDENTAL",Negros Occidental 3rd DEO,Negros Island Region,,,,,,,,
 25RD0010,"PONTEVEDRA, NEGROS OCCIDENTAL",Negros Occidental 4th DEO,Negros Island Region,,,1804521000,Pontevedra,Negros Occidental,text,high,
 25RD0089,"LA CARLOTA CITY, NEGROS OCCIDENTAL",Negros Occidental 4th DEO,Negros Island Region,10.459444,122.931944,1804516000,City of La Carlota,Negros Occidental,text+geo,high,1804516000
 25RD0090,"LA CARLOTA CITY, NEGROS OCCIDENTAL",Negros Occidental 4th DEO,Negros Island Region,10.404444,123,1804516000,City of La Carlota,Negros Occidental,text+geo,high,1804516000
@@ -250927,6 +251017,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 25RJ0007,"SIQUIJOR PROVINCIAL HOSPITAL, SIQUIJOR",Siquijor DEO,Negros Island Region,,,,,,,,
 25RJ0008,"SIQUIJOR, SIQUIJOR",Siquijor DEO,Negros Island Region,,,,,,,,
 25RJ0009,"SIQUIJOR, SIQUIJOR",Siquijor DEO,Negros Island Region,,,,,,,,
+25RJ0010,"LAZI, SIQUIJOR",Siquijor DEO,Negros Island Region,,,1806103000,Lazi,Siquijor,text,high,
+25RJ0011,CAPITAL OUTLAY - CONVERGENCE AND SPECIAL SUPPORT PROGRAM - BASIC INFRASTRUCTURE PROGRAM (BIP) - BIP - ACCESS ROADS AND/O,Siquijor DEO,Negros Island Region,,,,,,,,
 25Z00003,"CONSTRUCTION OF PHILIPPINE INTERNATIONAL EXHIBITION CENTER (PIEC) - PACKAGE 1, PASAY HARBOR CITY",National Capital Region,National Capital Region,,,,,,,,
 25Z00011,"CONTRACT PACKAGE II-3, STA. 35+760.00 TO STA. 45+457.91)",Roads Management Cluster I (Bilateral),Central Office,,,,,,,,
 25Z00012,"REPAIR/REHABILITATION OF NAVOTAS COASTAL DIKE INCLUDING COASTAL RAMP, NAVOTAS CITY",Flood Control Management Cluster,Central Office,,,1380900000,City of Navotas,Metro Manila,text,high,
@@ -251207,6 +251299,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AB0108,"NUEVA ERA, ILOCOS NORTE 3. GODOGOD ELEMENTARY SCHOO",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,medium,
 26AB0110,"MARCOS, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102813000,Marcos,Ilocos Norte,text,high,
 26AB0111,"NUEVA ERA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,high,
+26AB0114,"NUEVA ERA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,high,
+26AB0115,"NUEVA ERA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,high,
+26AB0116,"NUEVA ERA, ILOCOS NORTE",Ilocos Norte 2nd DEO,Region I,,,0102814000,Nueva Era,Ilocos Norte,text,high,
 26AC0001,"CABUGAO, ILOCOS SUR STA. 0+894.42 - STA. 1",Ilocos Sur 1st DEO,Region I,,,0102905000,Cabugao,Ilocos Sur,text,medium,
 26AC0002,"CAOAYAN, ILOCOS SUR STA.0+421 - STA. 0+866.5",Ilocos Sur 1st DEO,Region I,,,0102907000,Caoayan,Ilocos Sur,text,medium,
 26AC0003,"ILOCOS SUR (17.613127, 120.424586)",Ilocos Sur 1st DEO,Region I,,,0102903000,Bantay,Ilocos Sur,text,medium,
@@ -251311,6 +251406,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AD0075,"TAGUDIN, ILOCOS SUR",Ilocos Sur 2nd DEO,Region I,,,0102933000,Tagudin,Ilocos Sur,text,high,
 26AD0076,"K0326+800 - K0329+110, INTERMITTENT SECTION",Ilocos Sur 2nd DEO,Region I,,,,,,,,
 26AD0077,"K0334+800 - K0341+550, INTERMITTENT SECTION",Ilocos Sur 2nd DEO,Region I,,,,,,,,
+26AD0078,"EMERGENCY REPAIR/RESTORATION OF DAMAGED CONCRETE PAVEMENT ALONG CERVANTES - MANKAYAN - ABATAN ROAD, K0384+450",Ilocos Sur 2nd DEO,Region I,,,,,,,,
 26AD0079,"STA. 0+239, STA. 0+000 - STA. 0+293",Ilocos Sur 2nd DEO,Region I,,,0102922000,Santa,Ilocos Sur,text,high,
 26AE0001,"PREVENTIVE MAINTENANCE-PRIMARY ROADS-MANILA NORTH ROAD, K0282+229-K0282+463.50 (RE-ADVERTISEMENT)",La Union 1st DEO,Region I,16.7125222,120.3449227,0103303000,Bacnotan,La Union,geo,medium,0103303000
 26AE0003,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - PRIMARY ROADS -MANILA NORTH RD- K0273+000 -K027,La Union 1st DEO,Region I,16.6499756,120.3158529,0103314000,City of San Fernando,La Union,geo,medium,0103314000
@@ -251380,6 +251476,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AF0043,"LA UNION, K0220+588",La Union 2nd DEO,Region I,,,0103312000,Pugo,La Union,text,high,
 26AF0044,"LA UNION, STA. 10+910 - STA. 11+320",La Union 2nd DEO,Region I,,,0103309000,Caba,La Union,text,high,
 26AF0045,"LA UNION, STA. 3+33 - STA. 4+180",La Union 2nd DEO,Region I,,,0103309000,Caba,La Union,text,high,
+26AF0046,"LA UNION, STA. 9+130 - 9+530",La Union 2nd DEO,Region I,,,0103309000,Caba,La Union,text,high,
 26AF0047,"TUBAO, LA UNION",La Union 2nd DEO,Region I,,,0103320000,Tubao,La Union,text,high,
 26AF0048,"LA UNION ,STA. 0+000 - STA. 0+400",La Union 2nd DEO,Region I,,,0103312000,Pugo,La Union,text,high,
 26AF0049,"CABA,LU",La Union 2nd DEO,Region I,,,0103309000,Caba,La Union,text,medium,
@@ -251495,6 +251592,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AH0008,"SAN JACINTO, PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105534000,San Jacinto,Pangasinan,text,high,
 26AH0009,"STA.0+000-STA.0+062,S",Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0010,"DAGUPAN CITY, PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105518000,City of Dagupan,Pangasinan,text,high,
+26AH0011,"DAGUPAN CITY, PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105518000,City of Dagupan,Pangasinan,text,high,
 26AH0012,"DAGUPAN CITY, PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105518000,City of Dagupan,Pangasinan,text,high,
 26AH0013,"MANGALDAN, PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105526000,Mangaldan,Pangasinan,text,high,
 26AH0014,,,,,,,,,,,
@@ -251532,9 +251630,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AH0050,"(16.042744,120.4882",Pangasinan 2nd DEO,Region I,,,0105525000,Manaoag,Pangasinan,text,high,
 26AH0053,"(16.0702,120.4058)",Pangasinan 2nd DEO,Region I,,,0105526000,Mangaldan,Pangasinan,text,high,
 26AH0065,REHAB./RECONST'N./UPGRADING OF DAMAGED PAVED ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD.-K0173+477-K01,Pangasinan 2nd DEO,Region I,,,,,,,,
+26AH0066,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD-K0179+4,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0067,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD-K0180+0,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0069,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD.-K0186+,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0070,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD.-K0189+,Pangasinan 2nd DEO,Region I,,,,,,,,
+26AH0071,CONSTRUCTION/UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC RD-K01,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0072,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC ROAD-K0192,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0073,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-PRIMARY ROADS-PANGASINAN-TARLAC ROAD-K0193,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0074,CONST'N./UPGRADING/REHAB.OF DRAINAGE ALONG NATIONAL ROADS-SECONDARY ROADS-CARMEN JCT.-BAYAMBANG-MANA,Pangasinan 2nd DEO,Region I,,,,,,,,
@@ -251580,11 +251680,13 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AH0119,"(15.78809,120.2928061)",Pangasinan 2nd DEO,Region I,,,0105527000,Mangatarem,Pangasinan,text,high,
 26AH0120,"PANGASINAN(15.981723,120.21825)",Pangasinan 2nd DEO,Region I,,,0105522000,Lingayen,Pangasinan,text,medium,
 26AH0121,"BRGY.POBLACION,LI",Pangasinan 2nd DEO,Region I,,,,,,,,
+26AH0122,"PANGASINAN(15.8538,120.3675889)",Pangasinan 2nd DEO,Region I,,,0105545000,Urbiztondo,Pangasinan,text,medium,
 26AH0126,"BINMALEY,PANGASINAN",Pangasinan 2nd DEO,Region I,,,0105513000,Binmaley,Pangasinan,text,high,
 26AH0128,"CONST'N.(COMPLETION)OF MPB(COVERED COURT GYMNASIUM)AT LUCAO ELEM.SCHOOL,BRGY.LUCAO(SHOOL ID:102150)D",Pangasinan 2nd DEO,Region I,,,,,,,,
 26AH0129,"PANG.(16.151039,120.422931)",Pangasinan 2nd DEO,Region I,,,0105533000,San Fabian,Pangasinan,text,medium,
 26AH0130,"(16.102508229,120.4660786850)",Pangasinan 2nd DEO,Region I,,,0105534000,San Jacinto,Pangasinan,text,high,
 26AH0132,"BRGY.BONUAN BINLOC,D",Pangasinan 2nd DEO,Region I,,,,,,,,
+26AH0135,"MANGATAREM,PANG",Pangasinan 2nd DEO,Region I,,,0105527000,Mangatarem,Pangasinan,text,medium,
 26AH0141,CONST'N./REHAB.OF WATER SUPPLY/SEPTAGE AND SEWERAGE/RAIN WATER COLLECTORS-RAINWATER COLLECTOR SYSTEM,Pangasinan 2nd DEO,Region I,,,,,,,,
 26AI0007,REPLACEMENT OF PERMANENT WEAK BRIDGES ABARABAR-PALAGANAS BR. (B01618LZ) ALONG BINALONAN-ASINGAN-STA. MARIA RD.,Pangasinan 3rd DEO,Region I,16.0363536,120.6114611,0105512000,Binalonan,Pangasinan,geo,medium,0105512000
 26AI0008,INSTALLATION OF ROADWAY LIGHTING STRUCTURES ALONG MANILA NORTH ROAD K071+275-K0176+700,Pangasinan 3rd DEO,Region I,,,,,,,,
@@ -251613,6 +251715,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AI0031,"PANGASINAN (16.0325, 120.5457)",Pangasinan 3rd DEO,Region I,16.0324078,120.5458587,0105548000,Laoac,Pangasinan,text+geo,high,0105548000
 26AI0032,"PANGASINAN (16.0143, 120.5753)",Pangasinan 3rd DEO,Region I,16.0155817,120.5749417,0105548000,Laoac,Pangasinan,text+geo,high,0105548000
 26AI0033,"PANGASINAN (16.1228, 120.5541)",Pangasinan 3rd DEO,Region I,,,0105530000,Pozorrubio,Pangasinan,text,medium,
+26AI0034,"PANGASINAN (49.032250, 120.794161)",Pangasinan 3rd DEO,Region I,,,0105529000,Natividad,Pangasinan,text,medium,
 26AI0035,"PANGASINAN (16.020366, 120.559834)",Pangasinan 3rd DEO,Region I,16.0214767,120.5593467,0105548000,Laoac,Pangasinan,text+geo,high,0105548000
 26AI0036,"PANGASINAN (16.1130, 120.5022)",Pangasinan 3rd DEO,Region I,16.1130782,120.5024389,0105530000,Pozorrubio,Pangasinan,text+geo,high,0105530000
 26AI0037,"PANGASINAN (15.842992, 120.521126)",Pangasinan 3rd DEO,Region I,,,0105504000,Alcala,Pangasinan,text,medium,
@@ -251627,6 +251730,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26AI0046,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - PRIMARY ROADS - PRIMARY ROADS BAKIT-BAKIT JCT.-,Pangasinan 3rd DEO,Region I,,,,,,,,
 26AI0049,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - PRIMARY ROADS PANGASINAN-NUEVA ECIJA ROAD K0185,Pangasinan 3rd DEO,Region I,,,,,,,,
 26AI0050,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - SECONDARY ROADS PANGASINAN -NUEVA VIZCAYA RD. -,Pangasinan 3rd DEO,Region I,,,,,,,,
+26AI0051,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - TERTIARY ROADS SAN NICOLAS-NATIVIDAD-SAN QUINTI,Pangasinan 3rd DEO,Region I,,,,,,,,
 26AI0052,CONSTRUCTION/UPGRADING/REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - TERTIARY ROADS SAN NICOLAS-NATIVIDAD-SAN QUINTI,Pangasinan 3rd DEO,Region I,,,,,,,,
 26AI0053,"ROAD WIDENING - PRIMARY ROADS - BAKIT-BAKIT JCT.-UMINGAN ROAD - K0183+353 - K0184+000, K0199+223 - K0199+401",Pangasinan 3rd DEO,Region I,,,,,,,,
 26AI0054,"ROAD WIDENING - SECONDARY ROADS - PANGASINAN NUEVA VIZCAYA ROAD K0183+733 - K0184+747, K0185+000 - K0186+000",Pangasinan 3rd DEO,Region I,,,,,,,,
@@ -252077,6 +252181,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26BB0100,"CAGAYAN (18.48303, 122.15524)",Cagayan 1st DEO,Region II,,,0201523000,Santa Ana,Cagayan,text,medium,
 26BB0101,"CAGAYAN (18.353056, 121.635833)",Cagayan 1st DEO,Region II,,,0201505000,Aparri,Cagayan,text,medium,
 26BB0104,"GATTARAN, CAGAYAN",Cagayan 1st DEO,Region II,,,0201513000,Gattaran,Cagayan,text,high,
+26BB0106,"CAGAYAN (18.341319N, 122.074870E)",Cagayan 1st DEO,Region II,,,0201514000,Gonzaga,Cagayan,text,medium,
+26BB0107,"CAGAYAN (18.18.268333N, 121.682917E)",Cagayan 1st DEO,Region II,,,0201510000,Camalaniugan,Cagayan,text,medium,
 26BC0001,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM-ASSET PRESERVATION PROGRAM-PREVENTIVE MAINTENANC,Cagayan 2nd DEO,Region II,18.3443172,121.4427277,0201501000,Abulug,Cagayan,geo,medium,0201501000
 26BC0002,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTE,Cagayan 2nd DEO,Region II,18.4299871,121.4768208,0201501000,Abulug,Cagayan,geo,medium,0201501000
 26BC0003,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM-ASSET PRESERVATION PROGRAM-PREVENTIVE MAINTENANC,Cagayan 2nd DEO,Region II,18.10931,121.4905222,0201517000,Lasam,Cagayan,geo,medium,0201517000
@@ -252352,6 +252458,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26BF0060,CONVERGENCE AND SPECIAL SUPPORT PROGRAM - SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG) - SIPAG - ACCESS ,Isabela 2nd DEO,Region II,,,,,,,,
 26BF0064,"K0407 + 803 K0408 + 031,",Isabela 2nd DEO,Region II,,,,,,,,
 26BF0065,"AND AURORA, ISABELA",Isabela 2nd DEO,Region II,,,0203130000,San Manuel,Isabela,text,high,
+26BF0068,"QUEZON, ISABELA",Isabela 2nd DEO,Region II,,,,,,,,
 26BG0001,"ALICIA, ISABELA",Isabela 3rd DEO,Region II,,,0203101000,Alicia,Isabela,text,high,
 26BG0002,"ALICIA, ISABELA",Isabela 3rd DEO,Region II,,,0203101000,Alicia,Isabela,text,high,
 26BG0003,"ALICIA, ISABELA",Isabela 3rd DEO,Region II,,,0203101000,Alicia,Isabela,text,high,
@@ -252433,11 +252540,14 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26BG0086,"ISABELA (17.10802778, 122.46724444)",Isabela 3rd DEO,Region II,,,0203121000,Palanan,Isabela,text,medium,
 26BG0087,"ISABELA (16.96274444, 121.99964722)",Isabela 3rd DEO,Region II,,,0203131000,San Mariano,Isabela,text,medium,
 26BG0091,"ISABELA (17.024762, 121.782228)",Isabela 3rd DEO,Region II,,,0203125000,Reina Mercedes,Isabela,text,medium,
+26BG0092,"SAN MARIANO, ISABELA",Isabela 3rd DEO,Region II,,,0203131000,San Mariano,Isabela,text,high,
 26BG0094,"BENITO SOLIVEN, ISABELA",Isabela 3rd DEO,Region II,,,0203104000,Benito Soliven,Isabela,text,high,
 26BG0095,"BENITO SOLIVEN, ISABELA (STA. 0 + 000 TO STA. 0 + 031)",Isabela 3rd DEO,Region II,,,0203104000,Benito Soliven,Isabela,text,high,
 26BG0096,"ISABELA (16.973456, 121.835342)",Isabela 3rd DEO,Region II,,,0203120000,Naguilian,Isabela,text,medium,
 26BG0097,"GAMU, ISABELA",Isabela 3rd DEO,Region II,,,0203113000,Gamu,Isabela,text,high,
 26BG0098,"GAMU, ISABELA",Isabela 3rd DEO,Region II,,,0203113000,Gamu,Isabela,text,high,
+26BG0101,CSSP - SIPAG - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILI,Isabela 3rd DEO,Region II,,,,,,,,
+26BG0102,CSSP-SIPAG- ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILITIE,Isabela 3rd DEO,Region II,,,,,,,,
 26BH0001,"SAN ISIDRO, ISAB",Isabela 4th DEO,Region II,16.7180005,121.6347776,0203129000,San Isidro,Isabela,text+geo,high,0203129000
 26BH0002,"ECHAGUE, ISABELA",Isabela 4th DEO,Region II,16.6589329,121.6878599,0203112000,Echague,Isabela,text+geo,high,0203112000
 26BH0003,"STA. 0+000 - STA. 0+646, BARANGAY VILLA REY TO BARANGAY MAGL",Isabela 4th DEO,Region II,,,,,,,,
@@ -252988,6 +253098,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26C00088,"BACOLOR, PAMPANGA",Region III,Region III,,,0305404000,Bacolor,Pampanga,text,high,
 26C00095,"INCLUDING GENDER-RESPONSIVE FACILITIES - FACILITIES FOR ELDERLIES/SENIOR CITIZEN - REGION III, PROVINCE OF PAMPANGA",Region III,Region III,,,,,,,,
 26C00097,NATIONAL BUILDING PROGRAM - BUILDINGS AND OTHER STRUCTURES - MULTIPURPOSE / FACILITIES - CONSTRUCTION OF EVACUATION CENT,Region III,Region III,,,,,,,,
+26C00098,"PAMPANGA, PROVINCE OF PAMPANGA",Region III,Region III,,,0305415000,Porac,Pampanga,text,high,
 26C00099,"PAMPANGA, PROVINCE OF PAMPANGA",Region III,Region III,,,0305407000,Guagua,Pampanga,text,high,
 26C00100,"120.669026, PROVINCE OF PAMPANGA",Region III,Region III,,,0305404000,Bacolor,Pampanga,text,high,
 26C00101,"CONSTRUCTION OF VARIOUS CLASSROOMS UNDER BASIC EDUCATION FACILITIES FUND (BEFF) BATCH 1, PROVINCE OF NUEVA ECIJA",Region III,Region III,,,,,,,,
@@ -253243,6 +253354,12 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CC0122,"BULACAN, STA. 0 + 000 - STA. 0 + 786",Bulacan 1st DEO,Region III,,,0301409000,Hagonoy,Bulacan,text,high,
 26CC0123,"BULACAN, STA. 0 + 000 - STA. 0 + 413",Bulacan 1st DEO,Region III,,,0301407000,Calumpit,Bulacan,text,high,
 26CC0126,"BULACAN, STA. 0 + 000 - STA. 0 + 508",Bulacan 1st DEO,Region III,,,0301410000,City of Malolos,Bulacan,text,high,
+26CC0129,"BULACAN, STA. 0 + 000 - STA. 0 + 190",Bulacan 1st DEO,Region III,,,0301406000,Bustos,Bulacan,text,high,
+26CC0130,"CITY OF MALOLOS, BULACAN",Bulacan 1st DEO,Region III,,,0301410000,City of Malolos,Bulacan,text,high,
+26CC0132,"BOCAUE, BULACAN",Bulacan 1st DEO,Region III,,,0301404000,Bocaue,Bulacan,text,high,
+26CC0133,"BULACAN, STA. 0 + 000 - STA. 0 + 405",Bulacan 1st DEO,Region III,,,0301410000,City of Malolos,Bulacan,text,high,
+26CC0139,"BULACAN, STA. 0 + 000 - STA. 0 + 554",Bulacan 1st DEO,Region III,,,0301403000,City of Baliwag,Bulacan,text,high,
+26CC0140,"BULACAN, STA. 0 + 000 - STA. 0 + 255",Bulacan 1st DEO,Region III,,,0301417000,Plaridel,Bulacan,text,high,
 26CD0001,"OBANDO, BULACAN STA. 00+000 - STA. 00+300",Bulacan 2nd DEO,Region III,,,0301414000,Obando,Bulacan,text,medium,
 26CD0002,ASSET PRESERVATION PROGRAM PREVENTIVE MAINTENANCE - TERTIARY ROADS EASTERN BULACAN RD - K0067+500 - K0067+915,Bulacan 2nd DEO,Region III,,,,,,,,
 26CD0003,"K0073+853 - K0074+760, K0076+520 - K0077+000",Bulacan 2nd DEO,Region III,,,,,,,,
@@ -253267,6 +253384,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CD0022,"NORZAGARAY, BULACAN",Bulacan 2nd DEO,Region III,,,0301413000,Norzagaray,Bulacan,text,high,
 26CD0023,"SANTA MARIA, BULACAN",Bulacan 2nd DEO,Region III,,,0301423000,Santa Maria,Bulacan,text,high,
 26CD0024,"NORZAGARAY, BULACAN",Bulacan 2nd DEO,Region III,,,0301413000,Norzagaray,Bulacan,text,high,
+26CD0025,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM NETWORK DEVELOPMENT PROGRAM ROAD WIDENING TERTIA,Bulacan 2nd DEO,Region III,,,,,,,,
 26CD0026,ORGANIZATIONAL OUTCOME 1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM NETWORK DEVELOPMENT PROGRAM ROAD WIDENING - TER,Bulacan 2nd DEO,Region III,,,,,,,,
 26CD0027,"BULACAN (14.803239, 121.001820)",Bulacan 2nd DEO,Region III,,,0301423000,Santa Maria,Bulacan,text,medium,
 26CD0028,"BULACAN (14.887102, 120.987",Bulacan 2nd DEO,Region III,,,0301423000,Santa Maria,Bulacan,text,medium,
@@ -253571,6 +253689,14 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CE0250,"NUEVA ECIJA, STA. 0+000 - STA. 0+",Nueva Ecija 1st DEO,Region III,,,0304901000,Aliaga,Nueva Ecija,text,high,
 26CE0251,"GUIMBA BY-PASS, NUEVA ECIJA",Nueva Ecija 1st DEO,Region III,,,,,,,,
 26CE0252,"NUEVA ECIJA, STA. 0+000 - STA. 1+120",Nueva Ecija 1st DEO,Region III,,,0304906000,Cuyapo,Nueva Ecija,text,high,
+26CE0253,"15.656777, 120.793881",Nueva Ecija 1st DEO,Region III,,,0304911000,Guimba,Nueva Ecija,text,high,
+26CE0254,"ROAD C - STA. 0+000 - STA. 0+123.40, ROAD D - STA. 0",Nueva Ecija 1st DEO,Region III,,,,,,,,
+26CE0255,"NUEVA ECIJA, STA. 0+000 - STA. 1+120",Nueva Ecija 1st DEO,Region III,,,0304901000,Aliaga,Nueva Ecija,text,high,
+26CE0256,"SANTO DOMINGO, NUEVA ECIJA STA. 0+000 - STA. 0+890",Nueva Ecija 1st DEO,Region III,,,0304929000,Santo Domingo,Nueva Ecija,text,medium,
+26CE0257,"NUEVA ECIJA, STA. 0+000 - STA. 0+573.10",Nueva Ecija 1st DEO,Region III,,,0304918000,Nampicuan,Nueva Ecija,text,high,
+26CE0258,"GUIMBA, NUEVA ECIJA",Nueva Ecija 1st DEO,Region III,,,0304911000,Guimba,Nueva Ecija,text,high,
+26CE0259,ASSET PRESERVATION PROGRAM - CONSTRUCTION/ UPGRADING/ REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS - TERTIARY ROADS -,Nueva Ecija 1st DEO,Region III,,,,,,,,
+26CE0260,CONSTRUCTION/ REHABLITATION OF WATER SUPPLY/ SEPTAGE AND SEWERAGE/ RAIN WATER COLLECTORS - RAINWATER COLLECTOR SYSTEM - ,Nueva Ecija 1st DEO,Region III,,,,,,,,
 26CF0002,"K0109+896-K0110+000, K0110+000-K0110+679",Nueva Ecija 2nd DEO,Region III,,,,,,,,
 26CF0009,ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTENANCE - SECONDARY ROADS - NUEVA ECIJA - AURORA RD - K0165+000 - K0165+432,Nueva Ecija 2nd DEO,Region III,,,,,,,,
 26CF0011,"K0108+020-K0108+179, K0118+000-K0119+988",Nueva Ecija 2nd DEO,Region III,,,,,,,,
@@ -253678,6 +253804,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CF0133,"PALAYAN CITY, NUEVA ECIJA",Nueva Ecija 2nd DEO,Region III,,,0304919000,City of Palayan,Nueva Ecija,text,high,
 26CF0134,"BONGABON, NUEVA ECIJA",Nueva Ecija 2nd DEO,Region III,,,0304902000,Bongabon,Nueva Ecija,text,high,
 26CF0136,"15.62665º, 12",Nueva Ecija 2nd DEO,Region III,,,0304902000,Bongabon,Nueva Ecija,text,high,
+26CF0139,"NUEVA ECIJA, STA. 0+000 - STA. 1+842",Nueva Ecija 2nd DEO,Region III,,,0304903000,City of Cabanatuan,Nueva Ecija,text,high,
+26CF0140,"15.56473º, 121.154398º",Nueva Ecija 2nd DEO,Region III,,,0304913000,Laur,Nueva Ecija,text,high,
+26CF0141,"15.583903º, 121.184198º",Nueva Ecija 2nd DEO,Region III,,,0304913000,Laur,Nueva Ecija,text,high,
 26CG0001,ASSET PRESERVATION PROGRAM: REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - TERTIARY ROADS - CANDABA-,Pampanga 1st DEO,Region III,,,,,,,,
 26CG0002,"SAN SIMON, PAMPANGA STA. 0 + 000 - STA",Pampanga 1st DEO,Region III,,,0305418000,San Simon,Pampanga,text,medium,
 26CG0003,"CITY OF SAN FERNANDO, PAMPANGA STA. 0",Pampanga 1st DEO,Region III,,,0305416000,City of San Fernando,Pampanga,text,high,
@@ -253716,14 +253845,17 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CG0038,"15.038089, 120.864958",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
 26CG0039,SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG): SIPAG - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD,Pampanga 1st DEO,Region III,,,,,,,,
 26CG0040,SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG): SIPAG - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD,Pampanga 1st DEO,Region III,,,,,,,,
+26CG0041,ASPHALT OVERLAY ALONG BAHAY PARE - SAN LUIS-STO DOMINGO ROAD (K0066+1062 - K0067+084),Pampanga 1st DEO,Region III,,,,,,,,
 26CG0042,"15.125966, 120.822688",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
 26CG0043,"SAN LUIS, PAMPA",Pampanga 1st DEO,Region III,,,,,,,,
 26CG0044,"SAN LUIS, PAMPA",Pampanga 1st DEO,Region III,,,,,,,,
 26CG0045,"MEXICO, PAMPANGA",Pampanga 1st DEO,Region III,,,0305413000,Mexico,Pampanga,text,high,
 26CG0046,"PAMPANGA, STA. 0+000 - STA. 0+2",Pampanga 1st DEO,Region III,,,0305417000,San Luis,Pampanga,text,high,
+26CG0047,"PAMPANGA, STA. 0+000 - STA. 0+",Pampanga 1st DEO,Region III,,,0305417000,San Luis,Pampanga,text,high,
 26CG0048,"14.898397, 120.718869",Pampanga 1st DEO,Region III,,,0305410000,Macabebe,Pampanga,text,high,
 26CG0049,"MINALIN, PAMPANGA",Pampanga 1st DEO,Region III,,,0305414000,Minalin,Pampanga,text,high,
 26CG0050,"SAN LUIS, PAMPA",Pampanga 1st DEO,Region III,,,,,,,,
+26CG0051,ASPHALT OVERLAY ON SHOULDER ALONG JOSE ABAD SANTOS AVENUE (K0086+430 - K0086+591),Pampanga 1st DEO,Region III,,,,,,,,
 26CG0052,"15.074922, 120.814945",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
 26CG0053,"14.888814, 120.705954",Pampanga 1st DEO,Region III,,,0305412000,Masantol,Pampanga,text,high,
 26CG0054,"BACOLOR, PAMPANGA",Pampanga 1st DEO,Region III,,,0305404000,Bacolor,Pampanga,text,high,
@@ -253744,8 +253876,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CG0070,"ARAYAT, PAMPANGA",Pampanga 1st DEO,Region III,,,0305403000,Arayat,Pampanga,text,high,
 26CG0071,"BARANGAY DELA PAZ NORTE, CITY OF SAN FERNANDO",Pampanga 1st DEO,Region III,,,0305416000,City of San Fernando,Pampanga,text,high,
 26CG0072,"MEXICO, PAMPANGA",Pampanga 1st DEO,Region III,,,0305413000,Mexico,Pampanga,text,high,
+26CG0073,"15.013238, 120.702755",Pampanga 1st DEO,Region III,,,0305421000,Sto. Tomas,Pampanga,text,high,
 26CG0074,"15.016468, 120.871525",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
 26CG0075,"PAMPANGA, STA. 0+000 - STA. 0+198",Pampanga 1st DEO,Region III,,,0305419000,Santa Ana,Pampanga,text,high,
+26CG0076,"PAMPANGA, STA. 0+000 - STA. 0+520",Pampanga 1st DEO,Region III,,,0305418000,San Simon,Pampanga,text,high,
 26CG0077,"MEXICO, PAMPANGA",Pampanga 1st DEO,Region III,,,0305413000,Mexico,Pampanga,text,high,
 26CG0078,"15.084543, 120.762627",Pampanga 1st DEO,Region III,,,0305419000,Santa Ana,Pampanga,text,high,
 26CG0079,"14.995541, 120.705435",Pampanga 1st DEO,Region III,,,0305421000,Sto. Tomas,Pampanga,text,high,
@@ -253754,12 +253888,17 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CG0083,"PAMPANGA, STA. 0+000 - S",Pampanga 1st DEO,Region III,,,0305412000,Masantol,Pampanga,text,high,
 26CG0084,"15.042294, 120.794940",Pampanga 1st DEO,Region III,,,0305417000,San Luis,Pampanga,text,high,
 26CG0085,"15.0186, 120.8502",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
+26CG0086,"14.966319, 120.783528",Pampanga 1st DEO,Region III,,,0305402000,Apalit,Pampanga,text,high,
 26CG0087,"BULAON, CITY OF",Pampanga 1st DEO,Region III,,,,,,,,
 26CG0088,"15.142243, 120.729688",Pampanga 1st DEO,Region III,,,0305403000,Arayat,Pampanga,text,high,
 26CG0089,"15.0309, 120.8820",Pampanga 1st DEO,Region III,,,0305405000,Candaba,Pampanga,text,high,
 26CG0090,"15.061596, 120.785115",Pampanga 1st DEO,Region III,,,0305417000,San Luis,Pampanga,text,high,
+26CG0091,"14.990021, 120.705213",Pampanga 1st DEO,Region III,,,0305421000,Sto. Tomas,Pampanga,text,high,
+26CG0093,"MASANTOL, PAMPANGA",Pampanga 1st DEO,Region III,,,0305412000,Masantol,Pampanga,text,high,
 26CG0095,"MASANTOL, PAMPANGA",Pampanga 1st DEO,Region III,,,0305412000,Masantol,Pampanga,text,high,
 26CG0096,"15.154250, 120.771463",Pampanga 1st DEO,Region III,,,0305403000,Arayat,Pampanga,text,high,
+26CG0098,"PAMPANGA, STA. 0+000 - STA. 0+3",Pampanga 1st DEO,Region III,,,0305417000,San Luis,Pampanga,text,high,
+26CG0101,SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG): SIPAG - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD,Pampanga 1st DEO,Region III,,,,,,,,
 26CG0102,"14.964729, 120.834019",Pampanga 1st DEO,Region III,,,0305402000,Apalit,Pampanga,text,high,
 26CG0103,"CITY OF SAN FERNANDO, PAMPANGA",Pampanga 1st DEO,Region III,,,0305416000,City of San Fernando,Pampanga,text,high,
 26CG0104,"CITY OF SAN FERNANDO, PAMPANGA",Pampanga 1st DEO,Region III,,,0305416000,City of San Fernando,Pampanga,text,high,
@@ -253821,6 +253960,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CH0054,"GUAGUA, PAMPANGA",Pampanga 2nd DEO,Region III,,,0305407000,Guagua,Pampanga,text,high,
 26CH0056,"STA. RITA, PAMPANGA",Pampanga 2nd DEO,Region III,,,0305420000,Santa Rita,Pampanga,text,high,
 26CH0058,"PAMPANGA, STA. 4+618.19-STA. 5+620.19",Pampanga 2nd DEO,Region III,,,0305415000,Porac,Pampanga,text,high,
+26CH0060,CONSTRUCTION OF MULTI-PURPOSE BUILDING MACAPAGAL VILLAGE ELEMENTARY SCHOOL BARANGAY PABANLAG,Pampanga 2nd DEO,Region III,,,,,,,,
 26CI0001,"MABALACAT CITY,",Pampanga 3rd DEO,Region III,,,0305409000,Mabalacat City,Pampanga,text,high,
 26CI0002,"CONVERGENCE AND SPECIAL SUPPORT PROGRAM: CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO TRADES, INDUSTRIES AND ECON",Pampanga 3rd DEO,Region III,,,,,,,,
 26CI0003,SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG); SIPAG-ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROADS ,Pampanga 3rd DEO,Region III,,,,,,,,
@@ -254228,6 +254368,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CM0036,"ZAMBALES (14.86376864, 120.25706855)",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,medium,
 26CM0037,"ZAMBALES (14.83624, 120.28795)",Zambales 2nd DEO,Region III,,,,,,,,
 26CM0038,"ZAMBALES (14.88227, 120.22969)",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,medium,
+26CM0039,"ZAMBALES (14.901831, 120.232244)",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,medium,
 26CM0040,"ZAMBALES (14.92417645, 120.22210897)",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,medium,
 26CM0042,"ZAMBALES (14.86388044, 120.25723454)",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,medium,
 26CM0043,"ZAMBALES (14.8762, 120.2324)",Zambales 2nd DEO,Region III,,,,,,,,
@@ -254237,6 +254378,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26CM0047,"ZAMBALES (14.933128, 120.200506)",Zambales 2nd DEO,Region III,,,0307104000,Castillejos,Zambales,text,medium,
 26CM0048,"CASTILLEJOS, ZAMBALES",Zambales 2nd DEO,Region III,,,0307104000,Castillejos,Zambales,text,high,
 26CM0049,"OLONGAPO CITY, ZAMBALES",Zambales 2nd DEO,Region III,,,0331400000,City of Olongapo,Zambales,text,high,
+26CM0051,"SUBIC, ZAMBALES",Zambales 2nd DEO,Region III,,,0307114000,Subic,Zambales,text,high,
 26CN0002,"AURORA (16.158628,121.982233)",Aurora DEO,Region III,,,0307704000,Dinalungan,Aurora,text,medium,
 26CN0003,"DINALUNGAN, AURORA",Aurora DEO,Region III,,,0307704000,Dinalungan,Aurora,text,high,
 26CN0004,"CASIGURAN, AURORA",Aurora DEO,Region III,,,0307702000,Casiguran,Aurora,text,high,
@@ -254496,6 +254638,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26D00062,"LAGUNA (14.211988, 121.126507)",Region IV-A,Region IV-A,,,0403405000,City of Calamba,Laguna,text,high,
 26D00064,"LAGUNA (14.177592°, 121.281810°)",Region IV-A,Region IV-A,,,0403402000,Bay,Laguna,text,medium,
 26D00067,"TAGKAWAYAN, QUEZON (PHASE III)",Region IV-A,Region IV-A,,,0405646000,Tagkawayan,Quezon,text,high,
+26D00068,"SAN NARCISO, QUEZON",Region IV-A,Region IV-A,,,0405644000,San Narciso,Quezon,text,high,
 26D00070,REHABILITATION / RECONSTRUCTION / ASSET PRESERVATION OF MAHARLIKA HIGHWAY: ROAD AND BRIDGE WORKS ALONG VARIOUS SECTIONS ,Region IV-A,Region IV-A,,,,,,,,
 26D00071,REHABILITATION / RECONSTRUCTION / ASSET PRESERVATION OF MAHARLIKA HIGHWAY: ROAD AND BRIDGE WORKS ALONG VARIOUS SECTIONS ,Region IV-A,Region IV-A,,,,,,,,
 26D00072,"SARIAYA, CANDELARIA ROADS K0093 (PACKAGE 3)",Region IV-A,Region IV-A,,,0405645000,Sariaya,Quezon,text,medium,
@@ -254503,6 +254646,15 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26D00074,REHABILITATION / RECONSTRUCTION / ASSET PRESERVATION OF MAHARLIKA HIGHWAY: ROAD AND BRIDGE WORKS ALONG VARIOUS SECTIONS ,Region IV-A,Region IV-A,,,,,,,,
 26D00075,REHABILITATION / RECONSTRUCTION / ASSET PRESERVATION OF MAHARLIKA HIGHWAY: ROAD AND BRIDGE WORKS ALONG VARIOUS SECTIONS ,Region IV-A,Region IV-A,,,,,,,,
 26D00076,REHABILITATION / RECONSTRUCTION / ASSET PRESERVATION OF MAHARLIKA HIGHWAY: ROAD AND BRIDGE WORKS ALONG VARIOUS SECTIONS ,Region IV-A,Region IV-A,,,,,,,,
+26D00086,"TAAL, BATANGAS",Region IV-A,Region IV-A,,,0401029000,Taal,Batangas,text,high,
+26D00087,"CONSTRUCTION OF VARIOUS CLASSROOMS IN FY 2026 DEPED BEFF PROGRAM (BATCH 2) - CUENCA AND MALVAR, BATANGAS (PACKAGE 1)",Region IV-A,Region IV-A,,,0401017000,Malvar,Batangas,text,high,
+26D00088,"LAUREL, BATANGAS",Region IV-A,Region IV-A,,,0401011000,Laurel,Batangas,text,high,
+26D00089,"LIPA CITY, BATANGAS",Region IV-A,Region IV-A,,,0401014000,City of Lipa,Batangas,text,high,
+26D00090,"ROSARIO, CAVITE",Region IV-A,Region IV-A,,,0402117000,Rosario,Cavite,text,high,
+26D00091,"CABUYAO, LAGUNA",Region IV-A,Region IV-A,,,0403404000,City of Cabuyao,Laguna,text,high,
+26D00092,"CITY OF CALAMBA, LAGUNA",Region IV-A,Region IV-A,,,0403405000,City of Calamba,Laguna,text,high,
+26D00093,"SAN PABLO CITY, LAGUNA",Region IV-A,Region IV-A,,,0403424000,City of San Pablo,Laguna,text,high,
+26D00094,"CONSTRUCTION OF VARIOUS CLASSROOMS IN FY 2026 DEPED BEFF PROGRAM (BATCH 2) - LUCENA CITY AND SAN ANTONIO, QUEZON (PACKAG",Region IV-A,Region IV-A,,,0405641000,San Antonio,Quezon,text,high,
 26DB0001,"NASUGBU, BATANGAS",Batangas 1st DEO,Region IV-A,,,0401019000,Nasugbu,Batangas,text,high,
 26DB0002,"NASUGBU, BATANGAS",Batangas 1st DEO,Region IV-A,,,0401019000,Nasugbu,Batangas,text,high,
 26DB0003,"BATANGAS (13.8723094, 120.6650496)",Batangas 1st DEO,Region IV-A,,,0401008000,Calatagan,Batangas,text,medium,
@@ -254726,6 +254878,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DC0138,CONSTRUCTION OF RETAINING WALL WITH PARAPET AND REPAIR OF SIDEWALK ALONG TANAUAN-TALISAY-TAGAYTAY ROAD K0072+860 - K0072,Batangas 3rd DEO,Region IV-A,,,,,,,,
 26DC0139,"BATANGAS (14.084779, 121.15",Batangas 3rd DEO,Region IV-A,,,0401031000,City of Tanauan,Batangas,text,high,
 26DC0140,CONSTRUCTION/REHABILITATION OF WATER SUPPLY/SEPTAGE AND SEWERAGE/RAIN WATER COLLECTORS - RAINWATER COLLECTOR SYSTEM,Batangas 3rd DEO,Region IV-A,,,,,,,,
+26DC0141,"REHABILITATION/RECONSTRUCTION OF STONE MASONRY ALONG TANAUAN-TALISAY-TAGAYTAY ROAD (S05804LZ), K0084+100 - K0084+300 (IN",Batangas 3rd DEO,Region IV-A,,,,,,,,
 26DC0142,"REHABILITATION/ RECONSTRUCTION OF DRAINAGE ALONG MANILA-BATANGAS ROAD, (S01917LZ) K0068+070 - K0068+298 (RS)",Batangas 3rd DEO,Region IV-A,,,,,,,,
 26DC0143,REHABILITATION/ RECONSTRUCTION OF ROADS ALONG TALISAY-LAUREL-AGONCILLO ROAD (S00517LZ) K0114+100,Batangas 3rd DEO,Region IV-A,,,,,,,,
 26DD0001,"BATANGAS (13.954910°, 121.170031°)",Batangas 4th DEO,Region IV-A,,,0401014000,City of Lipa,Batangas,text,high,
@@ -254944,6 +255097,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DD0214,REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROAD-SECONDARY ROAD-BATANGAS-QUEZON RD-K0127+068.60-K0130+622.0,Batangas 4th DEO,Region IV-A,,,,,,,,
 26DD0215,REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROAD-SECONDARY ROAD-ROSARIO-SN JUAN RD - K0143+300-K0145+100 (I,Batangas 4th DEO,Region IV-A,,,,,,,,
 26DD0216,CONSTRUCTION/ REHABILITATION OF RAINWATER COLLECTION SYSTEM (RWCS) IN PUBLIC FACILITIES,Batangas 4th DEO,Region IV-A,,,,,,,,
+26DD0219,"LUMBANG- INUSLOBAN DIVERSION ROAD,",Batangas 4th DEO,Region IV-A,,,,,,,,
 26DE0001,"BATANGAS CITY, B",Batangas 2nd DEO,Region IV-A,,,0401005000,Batangas City,Batangas,text,high,
 26DE0002,"BATANGAS (13.799256, 1",Batangas 2nd DEO,Region IV-A,,,0401026000,San Pascual,Batangas,text,medium,
 26DE0003,"SAN PASCUAL, BATANGAS (13.8",Batangas 2nd DEO,Region IV-A,13.7834198,121.068498,0401026000,San Pascual,Batangas,text-geo-conflict,medium,0401005000
@@ -255238,6 +255392,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DF0177,"POBLACION IV, INDAN",Cavite 1st DEO,Region IV-A,,,,,,,,
 26DF0180,"INDANG, CAVITE",Cavite 1st DEO,Region IV-A,,,0402110000,Indang,Cavite,text,high,
 26DF0190,REPLACEMENT OF EXPANSION JOINTS ALONG MALABON BRIDGE PHASE 2 AND TEJERO BRIDGE IN DPWH CAVITE 1ST DISTRICT ENGINEERING O,Cavite 1st DEO,Region IV-A,,,0402122000,City of Trece Martires,Cavite,text,high,
+26DF0191,"CAVITE CITY, CAVITE",Cavite 1st DEO,Region IV-A,,,0402105000,City of Cavite,Cavite,text,high,
 26DF0256,"AMADEO, CAVITE",Cavite 1st DEO,Region IV-A,,,0402102000,Amadeo,Cavite,text,high,
 26DG0001,ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTENANCE - SECONDARY ROADS - TAGAYTAY- BATANGAS VIA TUY RD - K0067 + 000 - K0,Cavite 2nd DEO,Region IV-A,,,,,,,,
 26DG0002,ASSET PRESERVATION PROGRAM - PREVENTIVE MAINTENANCE - SECONDARY ROADS - ISAAC O. TOLENTINO AVE. - K0057 + (-762) - K0057,Cavite 2nd DEO,Region IV-A,,,,,,,,
@@ -255339,6 +255494,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DH0051,"SLOPE COLLAPSE, AND LANDSLIDE-SECONDARY ROADS-PAGSANJAN-LUCBAN RD-(S01672LZ) K0104+840-K0104+855",Laguna 1st DEO,Region IV-A,,,,,,,,
 26DH0052,"SLOPE COLLAPSE, AND LANDSLIDE-TERTIARY ROADS-MAJAYJAY-LUCBAN RD-(S01679LZ) K0118+840-K0118+855",Laguna 1st DEO,Region IV-A,,,,,,,,
 26DH0055,"PAGSANJAN, LAGUNA",Laguna 1st DEO,Region IV-A,,,0403419000,Pagsanjan,Laguna,text,high,
+26DH0056,"SANTA CRUZ, LAGUNA",Laguna 1st DEO,Region IV-A,,,0403426000,Santa Cruz,Laguna,text,high,
+26DH0057,"MAJAYJAY, LAGUNA",Laguna 1st DEO,Region IV-A,,,0403416000,Majayjay,Laguna,text,high,
 26DH0087,"CEBU 10.238074, 123.823029",Cebu 1st DEO,Region VII,,,,,,,,
 26DI0001,"SAN PEDRO CITY, LAGUNA",Laguna 2nd DEO,Region IV-A,,,0403425000,City of San Pedro,Laguna,text,high,
 26DI0002,"CABUYAO CITY, LAGUNA",Laguna 2nd DEO,Region IV-A,,,0403404000,City of Cabuyao,Laguna,text,high,
@@ -255537,6 +255694,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DJ0080,"BARANGAY JANAGDONG I, STA. 0 + 000 - STA. 0",Quezon 2nd DEO,Region IV-A,,,,,,,,
 26DJ0081,"CONSTRUCTION OF ROAD, BRIDGE APP",Quezon 2nd DEO,Region IV-A,,,,,,,,
 26DJ0082,"CONSTRUCTION/REHABILITATION OF WATER SUPPLY/ SEPTAGE AND SEWERAGE/ RAIN WATER COLLECTORS - RAINWATER COLLECTOR SYSTEM, R",Quezon 2nd DEO,Region IV-A,,,,,,,,
+26DJ0083,"LUCENA CITY, QUEZON",Quezon 2nd DEO,Region IV-A,,,0431200000,City of Lucena,Quezon,text,high,
 26DK0001,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - BRIDGE PROGRAM - RETROFITTING/ STRENGTHENING O,Quezon 1st DEO,Region IV-A,,,,,,,,
 26DK0002,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - BRIDGE PROGRAM - RETROFITTING/ STRENGTHENING O,Quezon 1st DEO,Region IV-A,,,,,,,,
 26DK0003,ORGANIZATIONAL OUTCOME 1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - BRIDGE PROGRAM - RETROFITTING/ STRENGTHENING ,Quezon 1st DEO,Region IV-A,,,,,,,,
@@ -255816,6 +255974,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DL0160,"ROAD WIDENING - PRIMARY ROADS, QUIRINO H-WAY - K0267 + 548 - K0268 + 325",Quezon 4th DEO,Region IV-A,,,,,,,,
 26DL0161,"ROAD WIDENING - PRIMARY ROADS, QUIRINO H-WAY - K0268 + 325 - K0268 + 658",Quezon 4th DEO,Region IV-A,,,,,,,,
 26DL0162,"ROAD WIDENING - PRIMARY ROADS, QUIRINO H-WAY - K0268 + 658 - K0268 + 1019",Quezon 4th DEO,Region IV-A,,,,,,,,
+26DL0164,"QUEZON (13.973490°, 121.945126°)",Quezon 4th DEO,Region IV-A,,,0405603000,Atimonan,Quezon,text,medium,
 26DM0002,"K0167 + 000 - K0167 + 656, K0173 + 648 - K0175 + 000",Quezon 3rd DEO,Region IV-A,,,,,,,,
 26DM0003,"K0276 + 000 - K0276 + 120, K0277",Quezon 3rd DEO,Region IV-A,13.5387492,122.4064904,0405628000,Mulanay,Quezon,geo,medium,0405628000
 26DM0004,"QUEZON (13.844087°,122.059326°)",Quezon 3rd DEO,Region IV-A,,,0405634000,Pitogo,Quezon,text,medium,
@@ -256137,6 +256296,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DO0117,"REHABILITATION OF DRAINAGE STRUCTURE ALONG SAN MATEO - RODRIGUEZ ROAD, K0025+600 TO K0025+900 INVOLVING THE REPLACEMENT ",Rizal 2nd DEO,Region IV-A,,,,,,,,
 26DO0118,CONSTRUCTION/REHABILITATION OF WATER SUPPLY/SEPTAGE AND SEWERAGE/RAINWATER COLLECTOR SYSTEM ALONG VARIOUS SITES OF TERES,Rizal 2nd DEO,Region IV-A,,,0405814000,Teresa,Rizal,text,high,
 26DO0119,"TANAY, RIZAL",Rizal 2nd DEO,Region IV-A,,,0405812000,Tanay,Rizal,text,high,
+26DO0120,"BARAS, RIZAL",Rizal 2nd DEO,Region IV-A,,,0405803000,Baras,Rizal,text,high,
 26DP0004,"LAGUNA (14.178596°, 121.409291°)",Laguna 3rd DEO,Region IV-A,14.1786117,121.4092,0403417000,Nagcarlan,Laguna,text+geo,high,0403417000
 26DP0005,"LAGUNA (14.135968°, 121.402162°)",Laguna 3rd DEO,Region IV-A,14.1357552,121.4022137,0403417000,Nagcarlan,Laguna,text+geo,high,0403417000
 26DP0006,"LAGUNA (14.129409°, 121.413162°)",Laguna 3rd DEO,Region IV-A,14.1292267,121.4130867,0403417000,Nagcarlan,Laguna,text+geo,high,0403417000
@@ -256268,6 +256428,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26DQ0058,"CAVITE (14.342168°, 120.954258°)",Cavite 3rd DEO,Region IV-A,,,0402106000,City of Dasmariñas,Cavite,text,high,
 26DQ0059,NETWORK DEVELOPMENT PROGRAM - OFF-CARRIAGEWAY IMPROVEMENT - TERTIARY ROADS - BACOOR-DASMARIÑAS NATIONAL RD - K0028 + 670,Cavite 3rd DEO,Region IV-A,,,,,,,,
 26DQ0060,"DASMARIÑAS CITY, CAVITE",Cavite 3rd DEO,Region IV-A,,,0402106000,City of Dasmariñas,Cavite,text,high,
+26DQ0061,"K0029 + 343 - K0029 + 358, K0030 + 475 + K0031 + 177.50",Cavite 3rd DEO,Region IV-A,,,,,,,,
 26DQ0062,"CAVITE (14.322556°, 120.954058°)",Cavite 3rd DEO,Region IV-A,,,0402106000,City of Dasmariñas,Cavite,text,high,
 26DQ0063,"CAVITE (14.310698°, 120.968651°)",Cavite 3rd DEO,Region IV-A,,,0402106000,City of Dasmariñas,Cavite,text,high,
 26DQ0064,"CAVITE (14.318949°, 121.029252°)",Cavite 3rd DEO,Region IV-A,,,0402123000,Gen. Mariano Alvarez,Cavite,text,medium,
@@ -256420,6 +256581,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26EB0066,"SAN JOSE, OCCI",Mindoro Occidental DEO,MIMAROPA Region,,,,,,,,
 26EB0070,"TALUSUNGAN BRIDGE III (B00196MR), TALUSUNGAN BRID",Mindoro Occidental DEO,Region IV-B,,,,,,,,
 26EB0072,SELECTIVE REPLACEMENT OF CONCRETE PAVEMENT ALONG BULALACAO-SAN JOSE JCT. MAPAYA ROAD - K0224+214-K0224+377 (INTERMITTENT,Mindoro Occidental DEO,Region IV-B,,,,,,,,
+26EB0076,"C. SABLAYAN ALS COMMUNITY LEARNING CENTER, BRGY. STO. N",Mindoro Occidental DEO,Region IV-B,,,1705109000,Sablayan,Occidental Mindoro,text,medium,
 26ED0001,"CALAPAN CITY, ORIENTAL MINDORO",Mindoro Oriental DEO,MIMAROPA Region,,,1705205000,City of Calapan,Oriental Mindoro,text,high,
 26ED0003,"VICTORIA, ORIENTAL MINDORO",Mindoro Oriental DEO,MIMAROPA Region,13.1356293,121.2853789,1705215000,Victoria,Oriental Mindoro,text+geo,high,1705215000
 26ED0004,"VICTORIA, ORIENTAL MINDORO",Mindoro Oriental DEO,MIMAROPA Region,,,1705215000,Victoria,Oriental Mindoro,text,high,
@@ -256591,6 +256753,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26EE0110,"ROXAS, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705318000,Roxas,Palawan,text,high,
 26EE0111,"K0176 + 770 - K0176 + 795 TAYTAY, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705320000,Taytay,Palawan,text,high,
 26EE0112,"K0172+145 - K0172+276 TAYTAY, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705320000,Taytay,Palawan,text,high,
+26EE0117,"AND LANDSLIDE ALONG PUERTO PRINCESA NORTH RD - K0157 + 530 - K0157 + 630 ROXAS, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705318000,Roxas,Palawan,text,high,
+26EE0118,"ROAD WIDENING ALONG CORON - BUSUANGA RD - K0017+113 - K0018+208 CORON, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705309000,Coron,Palawan,text,high,
+26EE0119,"K0272+455 - K0272+579 EL NIDO, PALAWAN",Palawan 1st DEO,Region IV-B,,,1705312000,El Nido,Palawan,text,high,
 26EF0001,"NARRA, PALAWAN",Palawan 2nd DEO,MIMAROPA Region,,,1705315000,Narra,Palawan,text,high,
 26EF0002,"QUEZON, PALAWAN",Palawan 2nd DEO,Region IV-B,,,,,,,,
 26EF0003,"BATARAZA, PALAWAN",Palawan 2nd DEO,MIMAROPA Region,,,1705305000,Bataraza,Palawan,text,high,
@@ -256992,6 +257157,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26F00223,"MALILIPOT, ALBAY (1ST LEGISLATIVE DISTRICT)",Region V,Region V,,,0500509000,Malilipot,Albay,text,high,
 26F00224,"BARANGAY MALABOG, ALBAY",Region V,Region V,,,,,,,,
 26F00501,"TALISAY, CAM NORTE (2ND LD)",Region V,Region V,,,0501611000,Talisay,Camarines Norte,text,medium,
+26F00503,"MERCEDES, CAMARINES NORTE (2ND LD)",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
 26F00504,"DAET, CAMARINES NORTE (2ND LD)",Region V,Region V,,,0501603000,Daet,Camarines Norte,text,high,
 26F00505,OO1 : ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - ASSET PRESERVATION PROGRAM - CONSTRUCTION/ UPGRADING/ REHABILITATI,Region V,Region V,,,0501603000,Daet,Camarines Norte,text,high,
 26F00506,"MERCEDES, CAMARINES NORTE (2ND LD)",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
@@ -257020,11 +257186,13 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26F00538,"DAET, CAMARINES NORTE (2ND LD)",Region V,Region V,,,0501603000,Daet,Camarines Norte,text,high,
 26F00539,"MERCEDES, CAMARINES NORTE",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
 26F00540,"MERCEDES, CAMARINES NORTE (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,high,
+26F00541,"CAM NORTE (LOT TITLE NO. 079-T-11899,",Region V,Region V,,,0501603000,Daet,Camarines Norte,text,medium,
 26F00542,"MERCEDES, CAMAR",Region V,Region V,,,0501607000,Mercedes,Camarines Norte,text,medium,
 26F00543,"MOUNTAIN RANGE & MAMPUROG RIVER, SITE 1:STA. 8+260.83 - STA. 8+309.83; SITE 2: STA. 8+698.93",Region V,Region V,,,,,,,,
 26F00544,"CAMARINES NORTE, CAMARINES NORTE (2ND LD)",Region V,Region V,,,0501612000,Vinzons,Camarines Norte,text,high,
 26F00545,"CAMARINES NORTE,",Region V,Region V,,,0501612000,Vinzons,Camarines Norte,text,high,
 26F00547,"DAET, CAM NORTE (2ND LD)",Region V,Region V,,,0501603000,Daet,Camarines Norte,text,medium,
+26F00551,"DAET, CAMARINES NORTE (2ND LEGISLATIVE DISTRICT)",Region V,Region V,,,0501603000,Daet,Camarines Norte,text,high,
 26F00552,"REPAIR/REHABILITATION/RECONSTRUCTION OF DAMAGED ROAD PAVEMENTS ALONG NATIONAL ROADS, PROVINCE OF CAMARINES NORTE (2ND LE",Region V,Region V,,,,,,,,
 26FA0001,"13.350138,123.674905",Albay 1st DEO,Region V,,,0500517000,City of Tabaco,Albay,text,high,
 26FA0002,"13.35889274,123.72917375",Albay 1st DEO,Region V,,,0500517000,City of Tabaco,Albay,text,high,
@@ -257262,6 +257430,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FF0051,"CALABANGA, CAMARINES SUR",Camarines Sur 3rd DEO,Region V,,,0501708000,Calabanga,Camarines Sur,text,high,
 26FF0052,"PILI, CAMARINES SUR",Camarines Sur 3rd DEO,Region V,,,0501728000,Pili,Camarines Sur,text,high,
 26FF0053,"CAMARINES SUR (13.6975, 123.185278)",Camarines Sur 3rd DEO,Region V,,,0501708000,Calabanga,Camarines Sur,text,medium,
+26FF0054,"NAGA CITY, CAMARINES SUR",Camarines Sur 3rd DEO,Region V,,,0501724000,City of Naga,Camarines Sur,text,high,
 26FG0001,REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROADS ALONG JCT. BALAYNAN-TABGON-LAMON-PINAMIHAGAN ROAD K0498+6,Camarines Sur 4th DEO,Region V,,,0501715000,Goa,Camarines Sur,text,high,
 26FG0002,REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROADS ALONG LAGONOY-PRESENTACION ROAD K0509+772 - K0510+420; K0,Camarines Sur 4th DEO,Region V,,,0501729000,Presentacion,Camarines Sur,text,high,
 26FG0003,"BALABGA BR. (B02379LZ) ALONG PILI-TIGAON-ALBAY BDRY RD. TIGAON, CAMARINES SUR",Camarines Sur 4th DEO,Region V,,,0501736000,Tigaon,Camarines Sur,text,high,
@@ -257605,6 +257774,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FK0090,"SORSOGON, STA. 0+000 - STA. 1+524",Sorsogon DEO,Region V,,,0506206000,Castilla,Sorsogon,text,high,
 26FK0091,"SORSOGON, SCHOOL ID: 114387 12.958295°N 123.726929°E",Sorsogon DEO,Region V,,,0506213000,Pilar,Sorsogon,text,high,
 26FK0092,"SCHOOL ID: 114367, 13.000488N 123.719834E",Sorsogon DEO,Region V,,,0506213000,Pilar,Sorsogon,text,high,
+26FK0093,"SORSOGON, STA. 0+000 - STA. 0+609",Sorsogon DEO,Region V,,,0506207000,Donsol,Sorsogon,text,high,
+26FK0094,"SCHOOL ID: 302231, 12.823637N 123.915020E",Sorsogon DEO,Region V,,,0506211000,Magallanes,Sorsogon,text,high,
 26FK0095,"SCHOOL ID: 114534, 13.022164N 124.028738E",Sorsogon DEO,Region V,,,0506216000,City of Sorsogon,Sorsogon,text,high,
 26FK0096,"SCHOOL ID: 114106, 12.989506N 123.872390E",Sorsogon DEO,Region V,,,0506206000,Castilla,Sorsogon,text,high,
 26FK0097,"DONSOL, S",Sorsogon DEO,Region V,,,0506207000,Donsol,Sorsogon,text,medium,
@@ -257613,6 +257784,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FK0100,"SCHOOL ID: 114283, 12.833486N 123.891140E",Sorsogon DEO,Region V,,,0506211000,Magallanes,Sorsogon,text,high,
 26FK0101,"SCHOOL ID: 302241, 12.971666N 123.817875E",Sorsogon DEO,Region V,,,0506206000,Castilla,Sorsogon,text,high,
 26FK0102,"SCHOOL ID: 302228, 12.929742N 123.831761E",Sorsogon DEO,Region V,,,0506206000,Castilla,Sorsogon,text,high,
+26FK0103,"SORSOGON, STA. 0+000 - STA. 0+952",Sorsogon DEO,Region V,,,0506207000,Donsol,Sorsogon,text,high,
+26FK0104,"SORSOGON, 12.869906N 123.784027E",Sorsogon DEO,Region V,,,0506206000,Castilla,Sorsogon,text,high,
+26FK0105,"K0588 + 089 - K0588 + 130, K0588 + 500 - K0588 + 629",Sorsogon DEO,Region V,,,,,,,,
+26FK0106,"SCHOOL ID: 114374, 13.004167N 123.730513E",Sorsogon DEO,Region V,,,0506213000,Pilar,Sorsogon,text,high,
+26FK0107,"K0621 + 400 - K0621 + 490, K0623 + 215 - K0623 + 579",Sorsogon DEO,Region V,,,,,,,,
 26FL0001,"BULAN, SORSOGON",Sorsogon 2nd DEO,Region V,12.6656333,123.8848809,0506203000,Bulan,Sorsogon,text+geo,high,0506203000
 26FL0003,"SLOPE COLLAPSE, AND LANDSLIDE - TERTIARY ROADS",Sorsogon 2nd DEO,Region V,12.8202196,123.9510706,0506210000,Juban,Sorsogon,geo,medium,0506210000
 26FL0005,"BULUSAN, SORSOGON",Sorsogon 2nd DEO,Region V,12.7396323,124.0975982,0506204000,Bulusan,Sorsogon,text+geo,high,0506204000
@@ -257646,6 +257822,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FL0064,"PRIETO DIAZ, SORSOGON",Sorsogon 2nd DEO,Region V,13.0443622,124.152295,0506214000,Prieto Diaz,Sorsogon,text+geo,high,0506214000
 26FL0067,"BARCELONA, SORSOGON",Sorsogon 2nd DEO,Region V,12.8577082,124.1403273,0506202000,Barcelona,Sorsogon,text+geo,high,0506202000
 26FL0068,"SANTA MAGDALENA, SORSOGON",Sorsogon 2nd DEO,Region V,12.6865321,124.1281016,0506215000,Santa Magdalena,Sorsogon,text+geo,high,0506215000
+26FL0073,"BARCELONA, SORSOGON; ALEGRIA",Sorsogon 2nd DEO,Region V,,,0506202000,Barcelona,Sorsogon,text,high,
 26FM0001,"MASBATE, STA. 0+000 - STA. 0+300",Masbate 1st DEO,Region V,12.5006514,123.7568722,0504104000,Batuan,Masbate,text-geo-conflict,medium,0504118000
 26FM0002,"MASBATE, STA. 0+052 - STA. 0+820",Masbate 1st DEO,Region V,12.5703883,123.7196725,0504118000,San Fernando,Masbate,text-geo-conflict,medium,0504119000
 26FM0003,"MASBATE, STA. 0+000 - STA. 1+200",Masbate 1st DEO,Region V,12.4969999,123.6863553,0504118000,San Fernando,Masbate,text+geo,high,0504118000
@@ -257671,6 +257848,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FM0023,"MASBATE (COORDINATES 12.632222,123.665833)",Masbate 1st DEO,Region V,,,0504114000,Monreal,Masbate,text,medium,
 26FM0024,NETWORK DEVELOPMENT PROGRAM - CONSTRUCTION OF MISSING LINKS/ NEW ROADS - CLAVERIA - SAN ISIDRO - PEÑAFRANCIA ROAD - STA.,Masbate 1st DEO,Region V,,,,,,,,
 26FM0025,NETWORK DEVELOPMENT PROGRAM - CONSTRUCTION OF MISSING LINKS/ NEW ROADS - POBLACION MOROCBOROCAN-GUINHADAP ROAD - STA. 5+,Masbate 1st DEO,Region V,,,,,,,,
+26FM0026,"MASBATE, STA. 0+366 - STA. 0+384",Masbate 1st DEO,Region V,,,0504119000,San Jacinto,Masbate,text,high,
+26FM0027,"K0054+454 - K0054+520, K0054+720 - K0054+960",Masbate 1st DEO,Region V,,,,,,,,
+26FM0029,CONVERGENCE PROGRAM -CONSTRUCTION/REHABILITATION OF RAINWATER COLLECTORS IN PUBLIC FACILITIES - CONSTRUCTION/REHABILITAT,Masbate 1st DEO,Region V,,,,,,,,
 26FN0001,OO1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - NETWORK DEVELOPMENT PROGRAM - CONSTRUCTION OF MISSING LINKS/ NEW RO,Camarines Sur 5th DEO,Region V,,,,,,,,
 26FN0002,"CAMARINES SUR, STA. 4+178.70-STA. 6+218.80",Camarines Sur 5th DEO,Region V,13.4206117,123.4319967,0501716000,City of Iriga,Camarines Sur,text+geo,high,0501716000
 26FN0003,OO1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - BRIDGE PROGRAM - WIDENING OF PERMANENT BRIDGES - SAN ROQUE BR. (B04,Camarines Sur 5th DEO,Region V,13.3686991,123.3098865,0501723000,Nabua,Camarines Sur,geo,medium,0501723000
@@ -257759,6 +257939,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26FO0037,"ALBAY, STA.",Albay 3rd DEO,Region V,,,0500512000,Oas,Albay,text,high,
 26FO0038,ORGANIZATIONAL OUTCOME 1: ENSURE SAFE AND RELIABLE NATIONAL ROAD SYSTEM - NETWORK DEVELOPMENT PROGRAM - ROAD WIDENING - ,Albay 3rd DEO,Region V,,,,,,,,
 26FO0039,"CONVERGENCE AND SPECIAL SUPPORT PROGRAM - CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO TRADES, INDUSTRIES AND ECO",Albay 3rd DEO,Region V,,,,,,,,
+26FO0041,CONVERGENCE AND SPECIAL SUPPORT PROGRAM - CONSTRUCTION/ REHABILITATION OF WATER SUPPLY/ SEPTAGE AND SEWERAGE/ RAIN WATER,Albay 3rd DEO,Region V,,,,,,,,
 26G00016,"LEZO, AKLAN- K0273+127- K0273+307",Region VI,Region VI,,,0600408000,Lezo,Aklan,text,medium,
 26G00017,"SABANG WEST ROAD (TURTLE BEACH NESTING BOULEVARD AND SUNSET VIEWING), BUGASONG ANTIQUE STA. 0+670- STA. 0+770",Region VI,Region VI,,,,,,,,
 26G00018,"SANTA BARBARA, ILOILO- STA. 2+942- STA. 3+576; STA. 5+103.00- STA. 5+632.00; STA. 2+363- STA. 2+563",Region VI,Region VI,,,0603043000,Santa Barbara,Iloilo,text,medium,
@@ -257803,6 +257984,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26G00057,CONSTRUCTION OF GENDER-RESPONSIVE FACILITIES,Region VI,Region VI,,,,,,,,
 26G00058,CONSTRUCTION OF FACILITIES FOR ELDERLIES/SENIOR CITIZEN,Region VI,Region VI,,,,,,,,
 26G00059,"CONSTRUCTION OF 7 SCHOOL BUILDING PROJECTS, 21 CLASSROOMS IN THE PROVINCES OF ILOILO (BATCH 3)",Region VI,Region VI,,,,,,,,
+26G00060,"CONSTRUCTION OF 6 SCHOOL BUILDING PROJECTS, 27 CLASSROOMS IN THE PROVINCE OF CAPIZ (BATCH 4)",Region VI,Region VI,,,,,,,,
+26G00061,"CONSTRUCTION OF 5 SCHOOL BUILDING PROJECTS, 28 CLASSROOMS IN THE PROVINCE OF ILOILO AND ILOILO CITY (BATCH 4)",Region VI,Region VI,,,,,,,,
+26G00062,"27 CLASSROOMS IN THE MUNICIPALITIES OF MIAG-AO AND SAN JOAQUIN, ILOILO (BATCH 4)",Region VI,Region VI,,,0603040000,San Joaquin,Iloilo,text,high,
 26GA0002,"AKLAN EAST RD - K0294 + 800 - K0294 + 900, K0295 + 900 - K0296 + 561",Aklan DEO,Region VI,,,,,,,,
 26GA0005,AKLAN WEST RD (KALIBO-NABAS) (S00324PN) - K0270+585 - K0272+196.67,Aklan DEO,Region VI,,,,,,,,
 26GA0007,"AKLAN EAST RD - K0316 + 697 - K0317 + 218, K0317 + 258 - K0317 + 927",Aklan DEO,Region VI,,,,,,,,
@@ -258316,6 +258500,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26GD0077,"PANAY, CAPIZ 11.562788 122.794239",Capiz 1st DEO,Region VI,,,0601909000,Panay,Capiz,text,medium,
 26GD0079,"CAPIZ, STA.000 + 000 - STA.000 + 700",Capiz 1st DEO,Region VI,,,0601914000,City of Roxas,Capiz,text,high,
 26GD0090,"PANAY, CAPIZ",Capiz 1st DEO,Region VI,,,0601909000,Panay,Capiz,text,high,
+26GD0098,"ROXAS CITY, CAPIZ",Capiz 1st DEO,Region VI,,,0601914000,City of Roxas,Capiz,text,high,
 26GE0004,"JORDAN, GUIMARAS - STA. 0+495-STA. 0+930",Guimaras DEO,Region VI,,,0607902000,Jordan,Guimaras,text,medium,
 26GE0005,"GUIMARAS-STA. 0+479-STA. 0+697, STA. 0+703-STA. 1+355",Guimaras DEO,Region VI,,,0607902000,Jordan,Guimaras,text,medium,
 26GE0006,"(10.491440, 122.485109)",Guimaras DEO,Region VI,,,0607903000,Nueva Valencia,Guimaras,text,high,
@@ -258494,6 +258679,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26GG0113,"PASSI CITY, ILOILO",Iloilo 2nd DEO,Region VI,,,0603035000,City of Passi,Iloilo,text,high,
 26GG0114,"DUMANGAS, ILOILO",Iloilo 2nd DEO,Region VI,,,0603018000,Dumangas,Iloilo,text,high,
 26GG0115,"DUMANGAS, ILOILO",Iloilo 2nd DEO,Region VI,,,0603018000,Dumangas,Iloilo,text,high,
+26GG0119,"PASSI CITY, ILOILO",Iloilo 2nd DEO,Region VI,,,0603035000,City of Passi,Iloilo,text,high,
 26GH0022,"ILOILO (11.197702, 122.949781)",Iloilo 3rd DEO,Region VI,,,0603027000,Lemery,Iloilo,text,medium,
 26GH0023,"ILOILO (11.189206, 123.119973)",Iloilo 3rd DEO,Region VI,,,0603015000,Concepcion,Iloilo,text,medium,
 26GH0024,"ILOILO (11.445736, 123.130776)",Iloilo 3rd DEO,Region VI,,,0603019000,Estancia,Iloilo,text,medium,
@@ -258620,6 +258806,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26GH0149,"ILOILO, STA. 0 + 000 - STA. 0 + 200",Iloilo 3rd DEO,Region VI,,,0603014000,Carles,Iloilo,text,high,
 26GH0150,"ILOILO (11.200984, 123.117115)",Iloilo 3rd DEO,Region VI,,,0603015000,Concepcion,Iloilo,text,medium,
 26GH0151,CONSTRUCTION OF DRAINAGE STRUCTURE ALONG ROAD - ILOILO EAST COAST - CAPIZ RD - K0222+000-K0223+096,Iloilo 3rd DEO,Region VI,,,,,,,,
+26GH0153,"ILOILO (11.499849, 123.168278)",Iloilo 3rd DEO,Region VI,,,0603014000,Carles,Iloilo,text,medium,
+26GH0154,"ILOILO (11.308454, 123.165189)",Iloilo 3rd DEO,Region VI,,,0603015000,Concepcion,Iloilo,text,medium,
 26GI0002,"10.810097, 122.531831",Iloilo 4th DEO,Region VI,,,0603043000,Santa Barbara,Iloilo,text,high,
 26GI0003,"10.798691, 122.530600",Iloilo 4th DEO,Region VI,,,0603043000,Santa Barbara,Iloilo,text,high,
 26GI0004,"SAN MIGUEL, ILOILO",Iloilo 4th DEO,Region VI,10.78068,122.4707467,0603041000,San Miguel,Iloilo,text+geo,high,0603041000
@@ -259059,6 +259247,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26HA0106,CONSTRUCTION OF PEDESTRIAN OVERPASS AT THE PRESIDENT CARLOS P. GARCIA CIRCUMFERENTIAL RD - K0002 + 308,Bohol 1st DEO,Region VII,,,,,,,,
 26HA0107,"MARIBOJOC, BOHOL",Bohol 1st DEO,Region VII,,,0701232000,Maribojoc,Bohol,text,high,
 26HA0108,REHABILITATION / RECONSTRUCTION / UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS - THE PRESIDENT CARLOS P. GARCIA CI,Bohol 1st DEO,Region VII,,,,,,,,
+26HA0109,CONSTRUCTION/ REHABILITATION OF WATER SUPPLY/ SEPTAGE AND SEWERAGE/ RAIN WATER COLLECTORS - RAINWATER COLLECTOR SYSTEM,Bohol 1st DEO,Region VII,,,,,,,,
 26HB0001,"BOHOL, STA. 0+514 - STA. 0+689",Bohol 3rd DEO,Region VII,,,0701211000,Candijay,Bohol,text,high,
 26HB0002,"BOHOL, S",Bohol 3rd DEO,Region VII,,,0701221000,Duero,Bohol,text,high,
 26HB0003,CONVERGENCE AND SPECIAL SUPPORT PROGRAM - CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO DECLARED TOURISM DESTINATI,Bohol 3rd DEO,Region VII,,,,,,,,
@@ -259825,6 +260014,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26HH0089,"BARANGAY TINAGO, 2 CEBU NORMAL UNIVERSI",Cebu City DEO,Region VII,,,0730600000,City of Cebu,Cebu,deo,low,
 26HH0090,"INSTALLATION OF ROAD SAFETY DEVICES (BOUNDARY LIMITS AND INFORMATIVE SIGN) ALONG NATIONAL ROADS WITHIN CEBU CITY DEO, CE",Cebu City DEO,Region VII,,,0730600000,City of Cebu,Cebu,text,high,
 26HH0091,"BARANGAY BUOT-TAUP, CEBU CITY",Cebu City DEO,Region VII,,,0730600000,City of Cebu,Cebu,text,high,
+26HH0093,LOCAL PROGRAM - BUILDINGS AND OTHER STRUCTURES - MULTIPURPOSE / FACILITIES - NATIONAL BUILDING PROGRAM - CONSTRUCTION (C,Cebu City DEO,Region VII,,,0730600000,City of Cebu,Cebu,text,high,
 26HI0001,"LILOAN, CEBU",Cebu 5th DEO,Region VII,,,0702227000,Liloan,Cebu,text,high,
 26HI0002,"CEBU (10.493128, 123.",Cebu 5th DEO,Region VII,,,0702218000,Compostela,Cebu,text,medium,
 26HI0003,"CEBU (10.452519, 124.01339",Cebu 5th DEO,Region VII,,,0702218000,Compostela,Cebu,text,medium,
@@ -260453,6 +260643,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26IB0211,"MASLOG, EASTERN SAMAR",Eastern Samar DEO,Region VIII,,,0802614000,Maslog,Eastern Samar,text,high,
 26IB0212,"11.476232, 125.512764",Eastern Samar DEO,Region VIII,,,0802603000,Balangkayan,Eastern Samar,text,high,
 26IB0213,CONVERGENCE AND SPECIAL SUPPORT PROGRAM SUSTAINABLE INFRASTRUCTURE PROJECTS ALLEVIATING GAPS (SIPAG) - SIPAG - ACCESS RO,Eastern Samar DEO,Region VIII,,,,,,,,
+26IB0214,"EASTERN SAMAR STATE UNIVERSITY, B",Eastern Samar DEO,Region VIII,,,,,,,,
+26IB0215,"EASTERN SAMAR (125.484375, 12.036252)",Eastern Samar DEO,Region VIII,,,0802606000,Dolores,Eastern Samar,text,medium,
+26IB0216,"11.108953, 125.3",Eastern Samar DEO,Region VIII,,,0802602000,Balangiga,Eastern Samar,text,high,
+26IB0217,"12.033439, 125.461811",Eastern Samar DEO,Region VIII,,,0802606000,Dolores,Eastern Samar,text,high,
 26IC0001,"LEYTE (124.880190°, 11.211686°)",Leyte 1st DEO,Region VIII,,,0803702000,Alangalang,Leyte,text,medium,
 26IC0002,"LEYTE (124.9949°, 11.06263°)",Leyte 1st DEO,Region VIII,,,0803748000,Tanauan,Leyte,text,medium,
 26IC0003,"LEYTE (124.885162°, 11.169139°)",Leyte 1st DEO,Region VIII,,,0803702000,Alangalang,Leyte,text,medium,
@@ -260555,6 +260749,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26ID0050,"LEYTE (124.896726,11.136812)",Leyte 2nd DEO,Region VIII,,,0803741000,Pastrana,Leyte,text,medium,
 26ID0051,"LA PAZ, LEYTE",Leyte 2nd DEO,Region VIII,,,0803728000,La Paz,Leyte,text,high,
 26ID0052,"BURAUEN, LEYTE",Leyte 2nd DEO,Region VIII,,,0803710000,Burauen,Leyte,text,high,
+26ID0053,"CAPOOCAN AND DAGAMI,LEYTE",Leyte 2nd DEO,Region VIII,,,0803717000,Dagami,Leyte,text,high,
 26IE0001,"TABANGO, LEYTE",Leyte 3rd DEO,Region VIII,,,0803745000,Tabango,Leyte,text,high,
 26IE0002,"LEYTE, LEYTE",Leyte 3rd DEO,Region VIII,,,,,,,,
 26IE0003,"VILLABA, LEYTE",Leyte 3rd DEO,Region VIII,,,0803751000,Villaba,Leyte,text,high,
@@ -260754,6 +260949,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26IG0074,WIDENING OF PERMANENT BRIDGES - TAGANAS BR. (B00282LT) ALONG ORMOC BAYBAY SOUTHERN LEYTE BDRY RD,Leyte 5th DEO,Region VIII,,,,,,,,
 26IG0075,"BATO, LEYTE",Leyte 5th DEO,Region VIII,,,0803707000,Bato,Leyte,text,high,
 26IG0076,"REHABILITATION OF MULTI-PURPOSE BUILDING (SPORT VENUE AND BILLETING AREAS) IN BAYBAY CITY, LEYTE",Leyte 5th DEO,Region VIII,,,0803708000,City of Baybay,Leyte,text,high,
+26IG0078,"BATO, LEYTE",Leyte 5th DEO,Region VIII,,,0803707000,Bato,Leyte,text,high,
+26IG0079,"K0971 + 228 - K0971 + 238 (L), K0971 + 402 - K0971 + 43",Leyte 5th DEO,Region VIII,,,,,,,,
 26IH0001,"NORTHERN SAMAR (12.370488, 124.338236)",Northern Samar 1st DEO,Region VIII,12.3355323,124.3387695,0804818000,San Isidro,Northern Samar,geo,medium,0804818000
 26IH0002,"NORTHERN SAMAR (12.463796, 124.150421)",Northern Samar 1st DEO,Region VIII,,,0804804000,Capul,Northern Samar,text,medium,
 26IH0003,"NORTHERN SAMAR (12.479315, 124.748083",Northern Samar 1st DEO,Region VIII,,,0804813000,Mondragon,Northern Samar,text,medium,
@@ -261053,6 +261250,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26IM0021,"BARANGAY 39, TACLOBAN CITY N=11.244471° E=124.995720°",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,deo,low,
 26IM0022,"TACLOBAN CITY, LEYTE",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
 26IM0023,"NATIONAL MARITIME POLYTECHNIC, TACLOBAN CITY",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,text,high,
+26IM0027,"CABALAWAN, TACLOBAN CITY N=11.302936° E=124.945333°",Tacloban City DEO,Region VIII,,,0831600000,City of Tacloban,Leyte,deo,low,
 26IN0001,"SOUTHERN LEYTE (10.1609°, 125.12989°)",Southern Leyte 2nd DEO,Region VIII,,,0806406000,Liloan,Southern Leyte,text,medium,
 26IN0002,"SOUTHERN LEYTE (10.130278°, 125.117645°)",Southern Leyte 2nd DEO,Region VIII,,,0806406000,Liloan,Southern Leyte,text,medium,
 26IN0003,"SOUTHERN LEYTE (10.194104°, 125.106",Southern Leyte 2nd DEO,Region VIII,,,0806406000,Liloan,Southern Leyte,text,medium,
@@ -261104,6 +261302,14 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26IN0050,"SOGOD, SOUTHERN LEYTE (STA 0+000 - STA 1+000)",Southern Leyte 2nd DEO,Region VIII,,,0803743000,San Miguel,Leyte,text,high,
 26IN0051,"SOUTHERN LEYTE (125.00302°E, 10.39739°N)",Southern Leyte 2nd DEO,Region VIII,,,0806417000,Sogod,Southern Leyte,text,medium,
 26IN0052,"K1209 + 447 - K1210 + 203, K1212 + 000 - K1213 + 000",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0055,"HINUNANGAN, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0056,"SAN FRANCISCO, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0057,"HINUNANGAN, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0058,"SAN FRANCISCO, SOUTHERN LEYTE (STA 0+485.3 - STA 1+108.3)",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0059,"HINUNANGAN, SOUTHERN LEYTE (STA 0+693.0 - STA 0+868.0)",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0060,"LILOAN, SOUTHERN LEYTE 2. CONVERGENCE AND S",Southern Leyte 2nd DEO,Region VIII,,,0806406000,Liloan,Southern Leyte,text,medium,
+26IN0061,"HINUNDAYAN, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
+26IN0062,"SOGOD, SOUTHERN LEYTE",Southern Leyte 2nd DEO,Region VIII,,,,,,,,
 26J00001,"SUMISIP, BASILAN",Region IX,Region IX,,,,,,,,
 26J00002,"K1923 + 699 - K1924 + 000, K1927 + 000",Region IX,Region IX,,,,,,,,
 26J00003,ROAD WIDENING- PRIMARY ROADS- DIPOLOG- SINDANGAN- LILOY RD (S01057 MN) - K1921+592.00 - K1922+321.00; K1922+402.00 - K19,Region IX,Region IX,,,,,,,,
@@ -261137,10 +261343,12 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26J00038,"STA. 8+510.00 - STA. 9+500.00, STA. 9+791.84",Region IX,Region IX,,,,,,,,
 26J00039,"BARANGAY STA. CATALINA - BARANGAY ZAMBOWOOD SECTION STA. 8+460.00 - STA. 8+641.80, ZAMBOANGA CITY",Region IX,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,text,high,
 26J00040,WIDENING OF PERMANENT BRIDGES - BINALUY BR. (B00562MN) ALONG MAHARLIKA HIGHWAY (PAGADIAN CITY-ZAMBOANGA CITY RD) (S01315,Region IX,Region IX,,,,,,,,
+26J00043,REHABILITATION/RECONSTRUCTION/UPGRADING OF DAMAGED PAVED ROADS - PRIMARY ROADS -MAHARLIKA HIGHWAY - (LANAO-PAGADIAN-ZAMB,Region IX,Region IX,,,,,,,,
 26J00048,"AND LANDSLIDE- SECONDARY ROADS - SINDANGAN- SIAYAN- DUMINGAG- MAHAYAG RD (SINDANGAN- SIAYAN SECT), K1929+940 - K1930+220",Region IX,Region IX,,,,,,,,
 26J00049,ROAD WIDENING- PRIMARY ROADS- DIPOLOG- SINDANGAN- LILOY RD (S01057 MN) - K1926+040.00 - K1928+201.00,Region IX,Region IX,,,,,,,,
 26J00051,ROAD WIDENING - PRIMARY ROADS - DIPOLOG-SINDANGAN-LILOY RD - K1866+000.00 - K1866+820.00; K1866+940.00 - K1867+599.00; K,Region IX,Region IX,,,,,,,,
 26J00052,"ZAMBOANGA DEL NORTE, STA. 23+156 - STA. 23+200; STA. 23+350 - STA. 23+400; STA. 23+940 - STA. 24+200",Region IX,Region IX,,,,,,,,
+26J00053,"K2167+704 -K2167+727, K2",Region IX,Region IX,,,,,,,,
 26J00054,ROAD WIDENING - PRIMARY ROADS - MAHARLIKA HIGHWAY (PAGADIAN CITY - ZAMBOANGA CITY RD) - (S01328MN) - K1656 + 240 - K1658,Region IX,Region IX,7.8696983,123.5238467,0907312000,Labangan,Zamboanga del Sur,geo,medium,0907312000
 26J00055,REPLACEMENT OF PERMANENT WEAK BRIDGES - BAYAO BR. (B01201MN) ALONG MAHARLIKA HIGHWAY (LANAO-PAGADIAN-ZAMBOANGA CITY RD),Region IX,Region IX,,,,,,,,
 26J00056,"SLOPE COLLAPSE, AND LANDSLIDE - PRIMARY ROADS - MAHARLIKA HIGHWAY (PAGADIAN CITY-ZAMBOANGA CITY RD) (S01453MN)- K1703 + ",Region IX,Region IX,,,,,,,,
@@ -261180,6 +261388,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26J00094,"TAWI-TAWI (5.262964, 120.077423)",Region IX,Region IX,,,,,,,,
 26J00095,"TAWI-TAWI (5.023591, 119.768102)",Region IX,Region IX,,,,,,,,
 26J00096,"TAWI-TAWI (5.023483, 119.76752)",Region IX,Region IX,,,,,,,,
+26J00097,"IMPROVEMENT OF INTERSECTION (ROUNDABOUT) ALONG GOV. CAMINS ROAD, ZAMBOANGA CITY",Region IX,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,text,high,
 26J00098,"STA. 5+739.00 - 5+781.90, ZAMBOANGA CITY",Region IX,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,text,high,
 26J00099,"BARANGAY TURNO SECTION, ZAMBOANGA DEL NORTE",Region IX,Region IX,8.5805918,123.3629165,0907202000,City of Dipolog,Zamboanga del Norte,geo,medium,0907202000
 26J00100,REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS - JOLO PORT-BUD DAHO-ROMADIER RD - (S,Region IX,Region IX,,,,,,,,
@@ -261198,6 +261407,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26J00114,"BRGY. KULASI, MAIMBUNG SULU STA. 8+000 - STA. 9+600",Region IX,Region IX,,,,,,,,
 26J00115,"BRGY. KULASI, MAIMBUNG SULU STA. 4+000 - STA. 5+600",Region IX,Region IX,,,,,,,,
 26J00116,BIP - ACCESS ROADS AND/OR BRIDGES FROM THE NATIONAL ROAD/S LEADING TO MAJOR/ STRATEGIC PUBLIC BUILDINGS/ FACILITIES - RE,Region IX,Region IX,,,,,,,,
+26J00117,"MAIMBUNG, PROVINCE OF SULU STA. 0+000 - STA. 1+600",Region IX,Region IX,,,,,,,,
 26J00118,"SULU (5.930912, 121.026055)",Region IX,Region IX,,,,,,,,
 26J00119,"SULU (6.04842, 121.01858)",Region IX,Region IX,,,,,,,,
 26J00120,"SULU (6.04800, 121.01839)",Region IX,Region IX,,,,,,,,
@@ -261447,6 +261657,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26JD0008,"LILOY,",Zamboanga del Norte 3rd DEO,Region IX,,,0907206000,Liloy,Zamboanga del Norte,text,medium,
 26JD0009,"INDUSTRIES AND ECONOMIC ZONES (ROADS LEVERAGING LINKAGES FOR INDUSTRY AND TRADE INFRASTRUCTURE PROGRAM - ROLL-IT), LIPAK",Zamboanga del Norte 3rd DEO,Region IX,,,,,,,,
 26JD0011,"SALUG, ZAMBOANGA DEL NORTE (STA. 0+000 - STA. 0+420)",Zamboanga del Norte 3rd DEO,Region IX,,,0907213000,Salug,Zamboanga del Norte,text,high,
+26JD0013,"GODOD, ZAMBOANGA DEL NORTE (STA. 0+000 - STA.0+240)",Zamboanga del Norte 3rd DEO,Region IX,,,0907225000,Godod,Zamboanga del Norte,text,high,
+26JD0015,"LABASON, ZAMBOANGA DEL NORTE (STA. 0+000 - STA.0+480)",Zamboanga del Norte 3rd DEO,Region IX,,,0907205000,Labason,Zamboanga del Norte,text,high,
 26JD0016,"LABASON, ZAMBOANGA DEL NORTE",Zamboanga del Norte 3rd DEO,Region IX,,,0907205000,Labason,Zamboanga del Norte,text,high,
 26JD0017,"TAMPILISAN, ZAMBOANGA DEL NORTE",Zamboanga del Norte 3rd DEO,Region IX,,,0907221000,Tampilisan,Zamboanga del Norte,text,high,
 26JD0018,"SALUG, ZAMBOANGA DEL NORTE",Zamboanga del Norte 3rd DEO,Region IX,,,0907213000,Salug,Zamboanga del Norte,text,high,
@@ -261483,6 +261695,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26JD0052,"LILOY, ZAMBOANGA DEL NORTE",Zamboanga del Norte 3rd DEO,Region IX,,,0907206000,Liloy,Zamboanga del Norte,text,high,
 26JD0053,"LILOY, ZAMBOANGA DEL NORTE",Zamboanga del Norte 3rd DEO,Region IX,,,0907206000,Liloy,Zamboanga del Norte,text,high,
 26JD0054,"K1954 + 134 - K1956 + 040, Z",Zamboanga del Norte 3rd DEO,Region IX,,,,,,,,
+26JD0058,"SALUG, ZAMBOANGA DEL NORTE ( STA. 0+000- STA. 0+460)",Zamboanga del Norte 3rd DEO,Region IX,,,0907213000,Salug,Zamboanga del Norte,text,medium,
+26JD0062,"LABASON, ZAMBOANGA DEL NORTE (STA.0+000- STA. 0+179)",Zamboanga del Norte 3rd DEO,Region IX,,,0907205000,Labason,Zamboanga del Norte,text,high,
 26JD0066,"ZAMBOANGA DEL NORTE (7.954997, 122.363046)",Zamboanga del Norte 3rd DEO,Region IX,,,0907223000,Gutalac,Zamboanga del Norte,text,medium,
 26JD0067,"ZAMBOANGA DEL NORTE (7.920939, 122.396713)",Zamboanga del Norte 3rd DEO,Region IX,,,0907223000,Gutalac,Zamboanga del Norte,text,medium,
 26JD0071,"LABASON, ZAMBOANGA DEL NORTE (STA. 0+000 - STA. 0+280)",Zamboanga del Norte 3rd DEO,Region IX,,,0907205000,Labason,Zamboanga del Norte,text,high,
@@ -261736,6 +261950,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26JG0071,"KUMALARANG, ZAMBOANGA DEL SUR",Zamboanga del Sur 2nd DEO,Region IX,,,0907311000,Kumalarang,Zamboanga del Sur,text,high,
 26JG0072,"BAYOG, ZAMBOANGA DEL SUR",Zamboanga del Sur 2nd DEO,Region IX,,,0907303000,Bayog,Zamboanga del Sur,text,high,
 26JG0078,"KUMALARANG, ZDS",Zamboanga del Sur 2nd DEO,Region IX,,,0907311000,Kumalarang,Zamboanga del Sur,text,medium,
+26JG0079,"DIMATALING, ZAMBOANGA DEL SUR (PHASE 1)",Zamboanga del Sur 2nd DEO,Region IX,,,0907305000,Dimataling,Zamboanga del Sur,text,high,
 26JH0001,"ROAD WIDENING ALONG BASILAN CIRCUMFERENTIAL RD (MALUSO-ISABELA RD) - (S00016BL) CHAINAGE 5651 - CHAINAGE 7948, CHAINAGE ",Isabela City DEO,Region IX,,,0990101000,City of Isabela,Region IX,deo,low,
 26JH0002,ROAD WIDENING ALONG BASILAN CIRCUMFERENTIAL RD (S00012BL) - K0031 + 156 - K0033 + 616,Isabela City DEO,Region IX,,,0990101000,City of Isabela,Region IX,deo,low,
 26JH0003,ROAD WIDENING ALONG BASILAN CIRCUMFERENTIAL RD (MALUSO-ISABELA RD) K0101+400 - K0102+690,Isabela City DEO,Region IX,,,0990101000,City of Isabela,Region IX,deo,low,
@@ -261934,6 +262149,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26JK0021,WIDENING OF PERMANENT BRIDGES - CONSTRUCTION (COMPLETION) OF SAN JOSE GUSU BR. (B01153MN) ALONG ZAMBOANGA CITY-LABUAN-LI,Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0025,"K1973+840 - K1975+074, K1975+193 - K1976+080",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0026,SPECIAL ROAD FUND - MOTOR VEHICLE USER'S CHARGE (MVUC) AS PER R.A. 11239 - INSTALLATION OF ROADWAY LIGHTING ALONG ZAMBOA,Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
+26JK0027,"K1945+788 - K1946+000, K1952+000 - K1955+280",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0033,"ZAMBOANGA DEL SUR (7.127185, 121.917420)",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,text,high,
 26JK0034,"ZAMBOANGA CITY, ZAMBOANGA DEL SUR",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,text,high,
 26JK0037,"ZAMBOANGA CITY 6.948098°, 122.073089°",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
@@ -261942,6 +262158,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26JK0040,"ZAMBOANGA CITY 6.915286, 122.068683",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0041,"ZAMBOANGA CITY 7.023139, 121.920271",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0042,"ZAMBOANGA CITY 6.997819, 121.952247",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
+26JK0043,"ZAMBOANGA CITY 7.022819°, 121.988303°",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0046,"ZAMBOANGA CITY 6.976592, 121.988286",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0047,"ZAMBOANGA CITY 6.972297, 121. 960727",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
 26JK0048,"ZAMBOANGA CITY 6.944725N, 122.082678E",Zamboanga City 1st DEO,Region IX,,,0931700000,City of Zamboanga,Zamboanga del Sur,deo,low,
@@ -262908,6 +263125,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26KH0102,"CAGAYAN DE ORO CITY (124.58273°, 8.48722°)",Cagayan de Oro City 1st DEO,Region X,,,1030500000,City of Cagayan De Oro,Misamis Oriental,deo,low,
 26KH0103,"CAGAYAN DE ORO CITY (124.615553°, 8.459997°)",Cagayan de Oro City 1st DEO,Region X,,,1030500000,City of Cagayan De Oro,Misamis Oriental,deo,low,
 26KH0107,"CAGAYAN DE ORO CITY, MISAMIS ORIENTAL",Cagayan de Oro City 1st DEO,Region X,,,1030500000,City of Cagayan De Oro,Misamis Oriental,text,high,
+26KH0108,"BRGY. DANSOLIHON, CAGAYAN DE ORO CITY",Cagayan de Oro City 1st DEO,Region X,,,1030500000,City of Cagayan De Oro,Misamis Oriental,text,high,
 26KI0001,BRIDGE PROGRAM - WIDENING OF PERMANENT BRIDGES - TIPAN DIUT BR. (B00379MN) ALONG OROQUIETA CITY - CALAMBA MT. RD.,Misamis Occidental 1st DEO,Region X,8.4672714,123.7160658,1004209000,City of Oroquieta,Misamis Occidental,geo,medium,1004209000
 26KI0002,BRIDGE PROGRAM - CONSTRUCTION OF NEW BRIDGES - MAKAWA BRIDGE ALONG OZAMIZ CITY-OROQUIETA CITY RD K1730+643,Misamis Occidental 1st DEO,Region X,8.3911983,123.83022,1004201000,Aloran,Misamis Occidental,geo,medium,1004201000
 26KI0003,"ASSET PRESERVATION PROGRAM - REHABILITATION / RECONSTRUCTION OF ROADS WITH SLIPS, SLOPE COLLAPSE AND LANDSLIDE - SECONDA",Misamis Occidental 1st DEO,Region X,,,,,,,,
@@ -263058,6 +263276,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26KJ0097,"MISAMIS OCCIDENTAL (123.845323°, 8.268395°)",Misamis Occidental 2nd DEO,Region X,,,1004214000,Sinacaban,Misamis Occidental,text,medium,
 26KJ0098,"MISAMIS OCCIDENTAL (123.845498°, 8.268399°)",Misamis Occidental 2nd DEO,Region X,,,1004214000,Sinacaban,Misamis Occidental,text,medium,
 26KJ0099,"OZAMIZ CITY, MISAMIS OCCIDENTAL",Misamis Occidental 2nd DEO,Region X,,,1004210000,City of Ozamiz,Misamis Occidental,text,high,
+26KJ0100,"OZAMIS CITY, MISAMIS OCCIDENTAL",Misamis Occidental 2nd DEO,Region X,,,,,,,,
 26KK0001,"MISAMIS ORIENTAL (124.791195°, 8.983982°)",Misamis Oriental 1st DEO,Region X,8.983742,124.7912416,1004312000,Kinoguitan,Misamis Oriental,text+geo,high,1004312000
 26KK0002,RETROFITTING/ STRENGTHENING OF PERMANENT BRIDGES - BOLISONG BR. (B01300MN) ALONG BUTUAN CITY-CAGAYAN DE ORO CITY-ILIGAN ,Misamis Oriental 1st DEO,Region X,9.002464,124.8358401,1004303000,Balingoan,Misamis Oriental,geo,medium,1004303000
 26KK0003,RETROFITTING/ STRENGTHENING OF PERMANENT BRIDGES - MINLAGAS BR. (B01352MN) ALONG BUTUAN CITY-CAGAYAN DE ORO CITY-ILIGAN ,Misamis Oriental 1st DEO,Region X,8.8712688,125.0447119,1004308000,City of Gingoog,Misamis Oriental,geo,medium,1004308000
@@ -263377,6 +263596,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26L00007,REHABILITATION/MAJOR REPAIR OF BRIDGE - GOV. GENEROSO BR. 1 (B00007MN) ALONG MAHARLIKA HIGHWAY (DAVAO CITY - JCT DIGOS S,Region XI,Region XI,7.066687,125.6018799,1130700000,City of Davao,Davao del Sur,text+geo,high,1130700000
 26L00008,REHABILITATION/MAJOR REPAIR OF BRIDGE - GOV. GENEROSO BR. 2 (B01467MN) ALONG MAHARLIKA HIGHWAY (DAVAO CITY - JCT. DIGOS ,Region XI,Region XI,7.066342,125.6019423,1130700000,City of Davao,Davao del Sur,text+geo,high,1130700000
 26L00009,REHABILITATION/MAJOR REPAIR OF BRIDGE - TALOMO BRIDGE 2 (B01468MN) ALONG MAHARLIKA HIGHWAY (DAVAO CITY - JCT DIGOS SECTI,Region XI,Region XI,7.0597804,125.5839926,1130700000,City of Davao,Davao del Sur,text+geo,high,1130700000
+26L00012,"STA. 1517+650.000 - STA. 1519+800.000, DAVAO CITY",Region XI,Region XI,,,1130700000,City of Davao,Davao del Sur,text,high,
 26L00015,"K1532 + 445 - K1532 + 811.65, DAVAO CITY",Region XI,Region XI,6.9977827,125.4816853,1130700000,City of Davao,Davao del Sur,text+geo,high,1130700000
 26L00021,"BARANGAY SUMIMAO SECTION, STA. 1514+140.296 - STA. 15",Region XI,Region XI,,,,,,,,
 26L00022,"RETROFITTING/STRENGTHENING OF BRIDGE - BUNAWAN BR. 1 (B01689MN) ALONG MAHARLIKA HIGHWAY (MN), DAVAO CITY",Region XI,Region XI,7.2373858,125.6438874,1130700000,City of Davao,Davao del Sur,text+geo,high,1130700000
@@ -263391,6 +263611,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26L00045,"REHABILITATION / MAJOR REPAIR OF BRIDGE - TAGUM CITY FLYOVER (B02211MN) ALONG MAHARLIKA HIGHWAY (MN), DAVAO DEL NORTE",Region XI,Region XI,,,,,,,,
 26L00046,"K1450+715 - K1451+423.50, DAVAO DEL NORTE",Region XI,Region XI,,,,,,,,
 26L00047,"PREVENTIVE MAINTENANCE - PRIMARY ROADS - MAHARLIKA HIGHWAY (MN) - K1460 + 812 - K1463 + 300, DAVAO DEL NORTE",Region XI,Region XI,7.4134474,125.7828563,1102319000,City of Tagum,Davao del Norte,geo,medium,1102319000
+26L00048,"KAPALONG, DAVAO DEL NORTE",Region XI,Region XI,,,1102305000,Kapalong,Davao del Norte,text,high,
 26L00049,"K1525+602 - K1525+817, DAVAO DEL NORTE",Region XI,Region XI,,,,,,,,
 26L00051,"(S01390MN) K1482 + 927 - K1481 + 264, DAVAO DEL NORTE",Region XI,Region XI,,,,,,,,
 26L00056,"(S01364MN) K1475+430 - K1475+665, DAVAO DEL NORTE",Region XI,Region XI,,,,,,,,
@@ -263399,6 +263620,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26L00059,"K1567 + 590 - K1567 + 732, DAVAO DEL SUR",Region XI,Region XI,6.7387391,125.3548553,1102403000,City of Digos,Davao del Sur,geo,medium,1102403000
 26L00060,"PADADA, DAVAO DEL SUR",Region XI,Region XI,,,1102411000,Padada,Davao del Sur,text,high,
 26L00071,"DIGOS CITY, DAVAO",Region XI,Region XI,,,1130700000,City of Davao,Davao del Sur,text,high,
+26L00074,CONSTRUCTION OF RAINWATER COLLECTOR SYSTEM - REGION XI (10 SITES IN DAVAO DEL SUR AND 10 SITES IN DAVAO DEL NORTE),Region XI,Region XI,,,,,,,,
 26L00165,"POBLACION LAAK, DAVAO DE ORO",Region XI,Region XI,,,1108202000,Laak,Davao de Oro,text,high,
 26LA0003,"NABUNTURAN, DAVAO DE ORO",Davao de Oro 1st DEO,Region XI,7.60344,126.006245,1108209000,Nabunturan,Davao de Oro,text+geo,high,1108209000
 26LA0004,"LANGGAM BR. (B00206MN) ALONG SURIGAO-DAVAO COASTAL RD., MACO DAVAO DE ORO",Davao de Oro 1st DEO,Region XI,7.3531367,125.8569833,1108204000,Maco,Davao de Oro,text+geo,high,1108204000
@@ -263454,6 +263676,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26LA0063,"125 55 50.74 E END: 7 6 19.06 N, 125 55 9.67 E",Davao de Oro 1st DEO,Region XI,7.1022467,125.9193883,1108211000,Pantukan,Davao de Oro,text+geo,high,1108211000
 26LA0064,"MACO, DAVAO DE ORO",Davao de Oro 1st DEO,Region XI,,,1108204000,Maco,Davao de Oro,text,high,
 26LA0065,"PANTUKAN, DAVAO DE ORO",Davao de Oro 1st DEO,Region XI,,,1108211000,Pantukan,Davao de Oro,text,high,
+26LA0066,"DAVAO DE ORO (125.810600°, 7.860700°)",Davao de Oro 1st DEO,Region XI,,,1108202000,Laak,Davao de Oro,text,medium,
 26LA0067,"DAVAO DE ORO (125.856300°, 7.346000°)",Davao de Oro 1st DEO,Region XI,,,1108204000,Maco,Davao de Oro,text,medium,
 26LA0068,"DAVAO DE ORO (125.693900°, 7.950800°)",Davao de Oro 1st DEO,Region XI,,,1108202000,Laak,Davao de Oro,text,medium,
 26LA0069,"DAVAO DE ORO (125.805652°, 7.723991°)",Davao de Oro 1st DEO,Region XI,7.7238941,125.8058694,1108202000,Laak,Davao de Oro,text+geo,high,1108202000
@@ -263558,6 +263781,15 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26LA0172,"DAVAO DE ORO (125.844262°, 7.455260°)",Davao de Oro 1st DEO,Region XI,,,1108204000,Maco,Davao de Oro,text,medium,
 26LA0173,NABUNTURAN-MAINIT PARK RD K1427 + 245 - K1429 + 719,Davao de Oro 1st DEO,Region XI,,,,,,,,
 26LA0175,NABUNTURAN-MAINIT PARK RD K1429 + 719 - K1431 + 199,Davao de Oro 1st DEO,Region XI,,,,,,,,
+26LA0176,"DAVAO DE ORO (125.856667°, 7.264444°)",Davao de Oro 1st DEO,Region XI,,,1108203000,Mabini,Davao de Oro,text,medium,
+26LA0182,"DAVAO DE ORO (125.939791°, 7.094873°)",Davao de Oro 1st DEO,Region XI,,,1108211000,Pantukan,Davao de Oro,text,medium,
+26LA0183,BOLLUKAN BR. (B01837MN) ALONG ASUNCION-SAN ISIDRO-LAAK-VERUELA RD,Davao de Oro 1st DEO,Region XI,,,,,,,,
+26LA0185,"MABINI, DAVAO DE ORO START: 7°19'19""N 125°58'41""E END: 7°18'01""N 125°58'23""E",Davao de Oro 1st DEO,Region XI,,,1108203000,Mabini,Davao de Oro,text,medium,
+26LA0186,"MACO, DAVAO DE ORO START: 7°25'41""N 125°58'05""E END: 7°24'39""N 125°56'55""E",Davao de Oro 1st DEO,Region XI,,,1108204000,Maco,Davao de Oro,text,medium,
+26LA0187,"125.795278 END: 7.942222, 125.807222",Davao de Oro 1st DEO,Region XI,,,1108202000,Laak,Davao de Oro,text,medium,
+26LA0188,"125.689195 END: 7.950503, 125.692259",Davao de Oro 1st DEO,Region XI,,,1108202000,Laak,Davao de Oro,text,medium,
+26LA0189,"125.797424 END: 7.704826, 125.827318",Davao de Oro 1st DEO,Region XI,,,1108202000,Laak,Davao de Oro,text,medium,
+26LA0190,"125.967222 END: 7.504444, 125.983889",Davao de Oro 1st DEO,Region XI,,,1108206000,Mawab,Davao de Oro,text,medium,
 26LB0001,PREVENTIVE MAINTENANCE - ASPHALT OVERLAY - ABS-CBN - QUIMPO BLVD DIV. RD - K1511+(-211) - K1511+(-092),Davao City DEO,Region XI,,,1130700000,City of Davao,Davao del Sur,deo,low,
 26LB0011,"CONSTRUCTION OF DRAINAGE STRUCTURE - DAVAO-COTABATO OLD RD - K1524+855, K1525+110",Davao City DEO,Region XI,,,1130700000,City of Davao,Davao del Sur,deo,low,
 26LB0012,CONSTRUCTION OF DRAINAGE STRUCTURE - ROXAS AVENUE (S01574MN) - CHAINAGE 358 - CHAINAGE 463,Davao City DEO,Region XI,,,1130700000,City of Davao,Davao del Sur,deo,low,
@@ -264045,6 +264277,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26LI0091,"STA. 0+607.000 - STA. 1+420.000, DAVAO DE ORO",Davao de Oro 2nd DEO,Region XI,,,1108201000,Compostela,Davao de Oro,text,high,
 26LI0095,"DAVAO DE ORO (125.990880, 7.725604)",Davao de Oro 2nd DEO,Region XI,,,1108208000,Montevista,Davao de Oro,text,medium,
 26LI0096,"DAVAO DE ORO (126.072890, 7.909752)",Davao de Oro 2nd DEO,Region XI,,,1108207000,Monkayo,Davao de Oro,text,medium,
+26LI0097,ROAD WIDENING - MONTEVISTA-COMPOSTELA-MATI BDRY RD - K1471+384 - K1474+358,Davao de Oro 2nd DEO,Region XI,,,,,,,,
+26LI0098,"MONTEVISTA, DAVAO DE ORO",Davao de Oro 2nd DEO,Region XI,,,1108208000,Montevista,Davao de Oro,text,high,
+26LI0099,"STA. 0+000 - STA. 1+200, DAVAO DE ORO",Davao de Oro 2nd DEO,Region XI,,,,,,,,
 26LJ0001,"K1492+699 - K1493+753, K1497+675 - K1499+000",Davao del Norte 2nd DEO,Region XI,,,,,,,,
 26LJ0002,"TAGUM-PANABO CIRCUM RD - K1499+000 - K1499+773, K1500+298 - K1501+460",Davao del Norte 2nd DEO,Region XI,,,,,,,,
 26LJ0003,"BABAK - SAMAL - KAPUTIAN RD - K1506 + 054 - K1506 + 894, K1510 + 000 - K1510 + 460",Davao del Norte 2nd DEO,Region XI,7.1421983,125.6686433,,,,,,
@@ -264134,6 +264369,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26M00068,"POLOMOLOK, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00071,"TUPI, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00072,"TUPI, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
+26M00073,"POLOMOLOK, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00074,"TUPI, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00075,"TUPI, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00076,"K1634+627 - K1634+801, GENERAL SANTOS CITY",Region XII,Region XII,,,1230800000,City of General Santos,South Cotabato,text,high,
@@ -264194,12 +264430,18 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26M00186,"T'BOLI, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00188,"NORALA, SOUTH COTABATO",Region XII,Region XII,,,,,,,,
 26M00196,"BAGUMBAYAN, SULTAN KUDARAT",Region XII,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,high,
+26M00198,"SLOPE COLLAPSE, AND LANDSLIDE - SNA-LEBAK-KALAMANSIG RD - K1900 + 380 - K1900 + 441 (RS); K1900 + 557 - K1900 +670 (LS);",Region XII,Region XII,,,,,,,,
 26M00199,"SEN. NINOY AQUINO, SULTAN KUDARAT",Region XII,Region XII,,,1206512000,Sen. Ninoy Aquino,Sultan Kudarat,text,high,
 26M00200,"LEBAK, SULTAN KUDARAT",Region XII,Region XII,,,1206506000,Lebak,Sultan Kudarat,text,high,
 26M00201,"LEBAK, SULTAN KUDARAT",Region XII,Region XII,,,1206506000,Lebak,Sultan Kudarat,text,high,
 26M00202,"ESPERANZA, SULTAN KUDARAT",Region XII,Region XII,,,1206503000,Esperanza,Sultan Kudarat,text,high,
 26M00203,"ESPERANZA, SULTAN KUDARAT",Region XII,Region XII,,,1206503000,Esperanza,Sultan Kudarat,text,high,
 26M00210,"BRGY. CARPENTER HILL, KORONADAL CITY",Region XII,Region XII,,,1206306000,City of Koronadal,South Cotabato,text,high,
+26M00219,"6 CLASSROOMS IN THE PROVINCE OF NORTH COTABATO - BATCH 1, PROVINCE OF NORTH COTABATO",Region XII,Region XII,,,,,,,,
+26M00220,"18 CLASSROOMS IN THE PROVINCE OF SOUTH COTABATO - BATCH 1, PROVINCE OF SOUTH COTABATO",Region XII,Region XII,,,,,,,,
+26M00221,"6 CLASSROOMS IN THE PROVINCE OF SULTAN KUDARAT - BATCH 1, PROVINCE OF SULTAN KUDARAT",Region XII,Region XII,,,,,,,,
+26M00225,"6 CLASSROOM IN THE PROVINCE OF NORTH COTABATO - BATCH 3, PROVINCE OF NORTH COTABATO",Region XII,Region XII,,,,,,,,
+26M00227,"8 CLASSROOM IN THE PROVINCE OF SULTAN KUDARAT - BATCH 3, PROVINCE OF SULTAN KUDARAT",Region XII,Region XII,,,,,,,,
 26MB0001,PREVENTIVE MAINTENANCE - SECONDARY ROADS - BUAYAN-GLAN RD - (S00366MN) CHAINAGE 000 - CHAINAGE 167,South Cotabato 1st DEO,Region XII,6.1227576,125.2194023,1230800000,City of General Santos,South Cotabato,geo,medium,1230800000
 26MB0002,PREVENTIVE MAINTENANCE - SECONDARY ROADS - MAKAR-KIAMBA RD - K1662 + 000 - K1663 + 000,South Cotabato 1st DEO,Region XII,6.0511436,125.1409365,1230800000,City of General Santos,South Cotabato,geo,medium,1230800000
 26MB0003,PREVENTIVE MAINTENANCE - SECONDARY ROADS - MAKAR-KIAMBA RD - K1665 + 366 - K1665 + 743.70.,South Cotabato 1st DEO,Region XII,,,,,,,,
@@ -264249,6 +264491,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MB0066,"SOUTH COTABATO (6.22733N, 125.06629E)",South Cotabato 1st DEO,Region XII,,,1206312000,Polomolok,South Cotabato,text,medium,
 26MB0074,REVENTIVE MAINTENANCE - SECONDARY ROADS - FILIPINO-AMERICAN FRIENDSHIP AVE. - K1666 + 399 - K1667 + 650,South Cotabato 1st DEO,Region XII,,,,,,,,
 26MB0079,"STA. 22 + 030 - STA. 22 + 150, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
+26MB0080,REPLACEMENT OF PERMANENT WEAK BRIDGES- LOWER APOPONG BR. (B01885MN) ALONG ALBERT MORROW BLVD,South Cotabato 1st DEO,Region XII,,,,,,,,
 26MB0081,"CONSTRUCTION/ IMPROVEMENT OF ACCESS ROADS LEADING TO TRADES, INDUSTRIES AND ECONOMIC ZONES (ROADS LEVERAGING LINKAGES FO",South Cotabato 1st DEO,Region XII,,,,,,,,
 26MB0082,"CONSTRUCTION/ IMPROVEMENT OF ACCESS ROADS LEADING TO TRADES, INDUSTRIES AND ECONOMIC ZONES (ROADS LEVERAGING LINKAGES FO",South Cotabato 1st DEO,Region XII,,,,,,,,
 26MB0084,"TUPI, SOUTH COTABATO",South Cotabato 1st DEO,Region XII,,,,,,,,
@@ -264256,6 +264499,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MB0094,CAT. 10 ACT. 41X EMERGENCY PROJECTS - REPAIR OF DAMAGED PCCP AND PAVED SHOULDER AT K1669+220 - K1683+037 (INTERMITTENT S,South Cotabato 1st DEO,Region XII,,,,,,,,
 26MB0095,"BRGY. TINAGACAN, GENERAL SANTOS CITY",South Cotabato 1st DEO,Region XII,,,1230800000,City of General Santos,South Cotabato,text,high,
 26MB0101,"K1634+522.5 - K1634+531.5, K1634+522.5 - K1",South Cotabato 1st DEO,Region XII,,,,,,,,
+26MB0103,"125.120659 END: 6.216046, 125.113466",South Cotabato 1st DEO,Region XII,,,1206312000,Polomolok,South Cotabato,text,medium,
+26MB0106,CONSTRUCTION/REHABILITATION OF RAINWATER COLLECTION SYSTEM (RWCS) IN PUBLIC FACILITIES,South Cotabato 1st DEO,Region XII,,,,,,,,
 26MC0001,PREVENTIVE MAINTENANCE OF ROAD: ASPHALT OVERLAY ALONG DAVAO-COTABATO RD (JCT DIGOS-COTABATO SECT) K1618+028-K1618+474,Cotabato 2nd DEO,Region XII,,,,,,,,
 26MC0002,PREVENTIVE MAINTENANCE OF ROAD: ASPHALT OVERLAY ALONG DAVAO-COTABATO RD (JCT DIGOS-COTABATO SECTION) K1623+793-K1624+702,Cotabato 2nd DEO,Region XII,,,,,,,,
 26MC0003,PREVENTIVE MAINTENANCE OF ROAD: ASPHALT OVERLAY ALONG PACO-ROXAS-ARAKAN VALLEY-JCT DAVAO-BUKIDNON RD - K1628 + 026 - K16,Cotabato 2nd DEO,Region XII,7.05906,125.0310017,1204704000,City of Kidapawan,Cotabato,geo,medium,1204704000
@@ -264336,6 +264581,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MC0099,R/M OF KILOMETER POSTS ALONG DAVAO-COTABATO ROAD AND MAKILALA-ALA VALLEY ROAD,Cotabato 2nd DEO,Region XII,,,,,,,,
 26MC0104,"ANTIPAS, COTABATO",Cotabato 2nd DEO,Region XII,,,1204715000,Antipas,Cotabato,text,high,
 26MC0105,"BRGY. KATIPUNAN AND BRGY. MALINAN, KIDAPAWAN CITY",Cotabato 2nd DEO,Region XII,,,1204704000,City of Kidapawan,Cotabato,text,high,
+26MC0107,INSTALLATION OF CHEVRON AND GUARDRAIL ALONG MAGPET- NOWA- DOROLUMAN- GREENFIELD ROAD; K1648+700- K1648+800 AND DAVAO- CO,Cotabato 2nd DEO,Region XII,,,,,,,,
 26MD0001,"MIDSAYAP, COTABATO",Cotabato 1st DEO,Region XII,,,1204709000,Midsayap,Cotabato,text,high,
 26MD0002,"PIGCAWAYAN, COTABATO",Cotabato 1st DEO,Region XII,7.2704887,124.3974271,1204711000,Pigkawayan,Cotabato,geo,medium,1204711000
 26MD0003,"ALEOSAN, COTABATO",Cotabato 1st DEO,Region XII,7.1649988,124.5702885,1204717000,Aleosan,Cotabato,text+geo,high,1204717000
@@ -264351,7 +264597,9 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MD0014,"LIBUNGAN, COTABATO - K1698+100 - K1703+000",Cotabato 1st DEO,Region XII,7.2429435,124.5174549,1204705000,Libungan,Cotabato,text+geo,high,1204705000
 26MD0015,"MIDSAYAP, COTABATO",Cotabato 1st DEO,Region XII,,,1204709000,Midsayap,Cotabato,text,high,
 26MD0016,"ALEOSAN, COTABATO",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,high,
+26MD0017,"LIBUNGAN, NORTH COTABATO",Cotabato 1st DEO,Region XII,,,1204705000,Libungan,Cotabato,text,high,
 26MD0018,"LIBUNGAN, NORTH COTABATO",Cotabato 1st DEO,Region XII,,,1204705000,Libungan,Cotabato,text,high,
+26MD0019,"ALAMADA, NORTH COTABATO",Cotabato 1st DEO,Region XII,,,1204701000,Alamada,Cotabato,text,high,
 26MD0020,"ALEOSAN, COTABATO STA. 5+578.8 - 5+752.19",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,medium,
 26MD0021,"COTABATO, STA. 5+953 - STA. 6+153",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,high,
 26MD0022,"COTABATO, STA. 4+696 - STA. 5+389.08",Cotabato 1st DEO,Region XII,7.1399645,124.5639782,1204717000,Aleosan,Cotabato,text+geo,high,1204717000
@@ -264392,6 +264640,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MD0060,"ALEOSAN, COTABATO",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,high,
 26MD0061,"ALEOSAN, COTABATO",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,high,
 26MD0062,"NORTH COTABATO, 3. ERNESTO AGUSTIN REYES",Cotabato 1st DEO,Region XII,,,1204717000,Aleosan,Cotabato,text,high,
+26MD0063,"ALAMADA, COTABATO",Cotabato 1st DEO,Region XII,,,1204701000,Alamada,Cotabato,text,high,
 26ME0001,"SARANGANI (125.303862, 6.289552)",Sarangani DEO,Region XII,,,1208007000,Malungon,Sarangani,text,medium,
 26ME0002,"SARANGANI (125.300856, 6.106151)",Sarangani DEO,Region XII,,,1208001000,Alabel,Sarangani,text,medium,
 26ME0003,"MAASIM, SARANGANI",Sarangani DEO,Region XII,,,1208004000,Maasim,Sarangani,text,high,
@@ -264511,6 +264760,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MF0017,"TACURONG CITY, SULTAN KUDARA",Sultan Kudarat 1st DEO,Region XII,,,1206511000,City of Tacurong,Sultan Kudarat,text,high,
 26MF0018,"TACURONG CITY, SULTAN KUDARAT",Sultan Kudarat 1st DEO,Region XII,,,1206511000,City of Tacurong,Sultan Kudarat,text,high,
 26MF0019,CONSTRUCTION OF PEDESTRIAN OVERPASS AT KIDAPAWAN-ALLAH JUNCTION RD - K1682 + 703,Sultan Kudarat 1st DEO,Region XII,,,,,,,,
+26MF0020,"TACURONG CITY, SULTAN KUDARAT",Sultan Kudarat 1st DEO,Region XII,,,1206511000,City of Tacurong,Sultan Kudarat,text,high,
 26MF0021,"ISULAN, SULTAN KUDARAT",Sultan Kudarat 1st DEO,Region XII,,,1206504000,Isulan,Sultan Kudarat,text,high,
 26MF0022,"ISULAN, SULTAN KUDARAT",Sultan Kudarat 1st DEO,Region XII,,,1206504000,Isulan,Sultan Kudarat,text,high,
 26MF0023,"COLUMBIO, SULTAN KUDARAT",Sultan Kudarat 1st DEO,Region XII,,,1206502000,Columbio,Sultan Kudarat,text,high,
@@ -264852,6 +265102,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MH0075,"PALIMBANG, SULTAN KUDARAT",Sultan Kudarat 2nd DEO,Region XII,6.3978386,124.3591981,1206509000,Palimbang,Sultan Kudarat,text-geo-conflict,medium,1206512000
 26MH0076,"SULTAN KUDARAT (6.422023,124.29371)",Sultan Kudarat 2nd DEO,Region XII,6.4452114,124.3113712,1206512000,Sen. Ninoy Aquino,Sultan Kudarat,geo,medium,1206512000
 26MH0077,"SULTAN KUDARAT (6.740342, 124.580597)",Sultan Kudarat 2nd DEO,Region XII,6.7184333,124.520165,1206503000,Esperanza,Sultan Kudarat,text+geo,high,1206503000
+26MH0078,"SULTAN KUDARAT (6.532518,124.127415)",Sultan Kudarat 2nd DEO,Region XII,,,1206505000,Kalamansig,Sultan Kudarat,text,medium,
 26MH0080,"SULTAN KUDARAT (6.459243,124.328982)",Sultan Kudarat 2nd DEO,Region XII,6.4427803,124.3090331,1206512000,Sen. Ninoy Aquino,Sultan Kudarat,text+geo,high,1206512000
 26MH0081,"SULTAN KUDARAT (6.405137,124.481924",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0082,"SULTAN KUDARAT (6.743057,124.559362)",Sultan Kudarat 2nd DEO,Region XII,6.7428717,124.559435,1206503000,Esperanza,Sultan Kudarat,text+geo,high,1206503000
@@ -264866,8 +265117,10 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MH0094,"SULTAN KUDARAT (6.344320,124.122574)",Sultan Kudarat 2nd DEO,Region XII,6.3443953,124.1221394,1206509000,Palimbang,Sultan Kudarat,text+geo,high,1206509000
 26MH0095,"SULTAN KUDARAT (6.48843,124.598117)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0096,"SULTAN KUDARAT (6.584135,124.54685)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
+26MH0097,"SULTAN KUDARAT (6.402968,124.468238)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0098,"SULTAN KUDARAT (6.148856,124.358156)",Sultan Kudarat 2nd DEO,Region XII,,,1206509000,Palimbang,Sultan Kudarat,text,medium,
 26MH0099,"SULTAN KUDARAT (6.681711,124.55763)",Sultan Kudarat 2nd DEO,Region XII,6.6818983,124.5574717,1206503000,Esperanza,Sultan Kudarat,text+geo,high,1206503000
+26MH0100,"SULTAN KUDARAT (6.51557,124.43765)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0101,"SULTAN KUDARAT (6.49992,124.45147)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0102,"SULTAN KUDARAT(6.56865,124.56434)",Sultan Kudarat 2nd DEO,Region XII,,,1206501000,Bagumbayan,Sultan Kudarat,text,medium,
 26MH0103,"SULTAN KUDARAT(6.331737,124.105694)",Sultan Kudarat 2nd DEO,Region XII,,,1206509000,Palimbang,Sultan Kudarat,text,medium,
@@ -264895,6 +265148,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26MH0132,"LEBAK, SULTAN KUDARAT",Sultan Kudarat 2nd DEO,Region XII,,,1206506000,Lebak,Sultan Kudarat,text,high,
 26MH0133,"LEBAK, SULTAN KUDARAT",Sultan Kudarat 2nd DEO,Region XII,,,1206506000,Lebak,Sultan Kudarat,text,high,
 26MH0134,"LEBAK, SULTAN KUDARAT",Sultan Kudarat 2nd DEO,Region XII,,,1206506000,Lebak,Sultan Kudarat,text,high,
+26MH0135,"SULTAN KUDARAT DISTRICT HOSPITAL, SULTAN KUDARAT",Sultan Kudarat 2nd DEO,Region XII,,,,,,,,
 26MI0001,(RE-BID) ASPHALT OVERLAY ALONG DAVAO-COTABATO RD (JCT DIGOS-COTABATO SECT) - K1649 + 670 - K1649 + 1000,Cotabato 3rd DEO,Region XII,7.1077677,124.8244787,1204703000,Kabacan,Cotabato,geo,medium,1204703000
 26MI0002,"BANISILAN, NORTH COTABATO",Cotabato 3rd DEO,Region XII,7.3724003,124.6527075,1204716000,Banisilan,Cotabato,text+geo,high,1204716000
 26MI0003,"TULUNAN, COTABATO",Cotabato 3rd DEO,Region XII,,,1204714000,Tulunan,Cotabato,text,high,
@@ -265080,6 +265334,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26N00158,CY 2026 BASIC EDUCATION FACILITIES FUND-NEW CONSTRUCTION OF VARIOUS CLASSROOMS IN REGION XIII-CLUSTER I - PROVINCE OF AG,Region XIII,Region XIII,,,,,,,,
 26N00159,CY 2026 BASIC EDUCATION FACILITIES FUND-NEW CONSTRUCTION OF VARIOUS CLASSROOMS IN REGION XIII-CLUSTER 2 - PROVINCE OF SU,Region XIII,Region XIII,,,,,,,,
 26N00160,CY 2026 BASIC EDUCATION FACILITIES FUND-NEW CONSTRUCTION OF VARIOUS CLASSROOMS IN REGION XIII-CLUSTER 3 - PROVINCE OF SU,Region XIII,Region XIII,,,,,,,,
+26N00161,REHABILITATION OF WEIGHBRIDGE PLATFORM AND APPROACHES,Region XIII,Region XIII,,,,,,,,
 26N00162,"BRGY. AMBACON - BRGY. MALICATO SECTION, AGUSAN DEL NORTE",Region XIII,Region XIII,,,,,,,,
 26N00163,ASSET PRESERVATION/ REHABILITATION/ RECONSTRUCTION/ NETWORK DEVELOPMENT OF MAHARLIKA HIGHWAY (DESIGN AND BUILD),Region XIII,Region XIII,,,,,,,,
 26N00164,"BRGY. CABANTAO - BRGY. MARFIL SECTION, AGUSAN DEL SUR",Region XIII,Region XIII,,,,,,,,
@@ -265781,11 +266036,13 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26OB0006,"14.584454, 121.034931",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0007,"14.577822, 121.034607",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0008,"14.585798, 121.036365",Metro Manila 1st DEO,National Capital Region,14.589377,121.0734521,1380500000,City of Mandaluyong,Metro Manila,text-geo-conflict,medium,1381200000
+26OB0009,"14.591224, 121.030174",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0010,"14.578350, 121.033824",Metro Manila 1st DEO,National Capital Region,,,,,,,,
 26OB0012,"BRGY. MABINI J. RIZAL, MANDALUYONG CITY",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0013,"14.580154, 121.019284",Metro Manila 1st DEO,National Capital Region,14.58017,121.0193637,1380500000,City of Mandaluyong,Metro Manila,text+geo,high,1380500000
 26OB0014,"14.569212, 121.044819",Metro Manila 1st DEO,National Capital Region,14.5691255,121.0448496,1380500000,City of Mandaluyong,Metro Manila,text+geo,high,1380500000
 26OB0015,"14.581935, 121.049289",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
+26OB0016,"14.580419, 121.038252",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0019,"14.585639, 121.049063",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0020,"14.578028, 121.034173",Metro Manila 1st DEO,National Capital Region,,,1380500000,City of Mandaluyong,Metro Manila,text,high,
 26OB0021,"BRGY. HULO, MANDALUYONG CITY",Metro Manila 1st DEO,National Capital Region,14.5688631,121.035501,1380500000,City of Mandaluyong,Metro Manila,text+geo,high,1380500000
@@ -265836,6 +266093,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26OB0101,"BARANGAY SAN PERFECTO (CHAINAGE 000 TO CHAINAGE 380), SAN JUAN CITY",Metro Manila 1st DEO,National Capital Region,14.6019566,121.0223403,1381400000,City of San Juan,Metro Manila,text+geo,high,1381400000
 26OB0102,"REHABILITATION OF ROAD AT BARANGAY BATIS (CHAINAGE 000 TO CHAINAGE 400), SAN JUAN CITY",Metro Manila 1st DEO,National Capital Region,14.5982784,121.0266646,1381400000,City of San Juan,Metro Manila,text+geo,high,1381400000
 26OB0103,"14.604919245322588, 121.03262182572126",Metro Manila 1st DEO,National Capital Region,,,1381400000,City of San Juan,Metro Manila,text,high,
+26OB0104,"14.603405, 121.031677",Metro Manila 1st DEO,National Capital Region,,,1381400000,City of San Juan,Metro Manila,text,high,
 26OB0105,"SAN JUAN CITY 14.603889192951291, 121.0318612310408",Metro Manila 1st DEO,National Capital Region,,,,,,,,
 26OB0106,"14.605864974709442, 121.0215635292657",Metro Manila 1st DEO,National Capital Region,,,1381400000,City of San Juan,Metro Manila,text,high,
 26OB0114,"ROAD 4 (CHAINAGE 0+000 - CHAINAGE 0+160), C.P. TINGA ST. (PUROK 1",Metro Manila 1st DEO,National Capital Region,,,,,,,,
@@ -266455,6 +266713,17 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26P00021,CONSTRUCTION/ REHABILITATION OF WATER SUPPLY/ SEPTAGE AND SEWERAGE/ RAIN WATER COLLECTORS - RAINWATER COLLECTOR SYSTEM -,Cordillera Administrative Region,Cordillera Administrative Region,,,,,,,,
 26P00022,CONSTRUCTION OF VARIOUS CLASSROOMS UNDER BASIC EDUCATION FACILITIES FUND (BEFF) - BATCH 1 - PACKAGE 2,Cordillera Administrative Region,Cordillera Administrative Region,,,,,,,,
 26P00023,"TUBLAY, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401114000,Tublay,Benguet,text,high,
+26P00025,"ITOGON, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401106000,Itogon,Benguet,text,high,
+26P00026,"LA TRINIDAD, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401110000,La Trinidad,Benguet,text,high,
+26P00027,"LA TRINIDAD, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401110000,La Trinidad,Benguet,text,high,
+26P00028,"BUGUIAS, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401105000,Buguias,Benguet,text,high,
+26P00029,"ATOK, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401101000,Atok,Benguet,text,high,
+26P00030,"TABUK CITY, KALINGA",Cordillera Administrative Region,Cordillera Administrative Region,,,1403213000,City of Tabuk,Kalinga,text,high,
+26P00031,"TABUK CITY, KALINGA",Cordillera Administrative Region,Cordillera Administrative Region,,,1403213000,City of Tabuk,Kalinga,text,high,
+26P00032,"KIBUNGAN, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401109000,Kibungan,Benguet,text,high,
+26P00033,"TABUK CITY, KALINGA",Cordillera Administrative Region,Cordillera Administrative Region,,,1403213000,City of Tabuk,Kalinga,text,high,
+26P00034,"LA TRINIDAD, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1401110000,La Trinidad,Benguet,text,high,
+26P00035,"BAGUIO CITY, BENGUET",Cordillera Administrative Region,Cordillera Administrative Region,,,1430300000,City of Baguio,Benguet,text,high,
 26PA0001,"CABULOAN SECTION (PHASE II), STA. 3+680-STA",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0002,"PALAO SECTION (PHASE II), STA. 1+336-STA. 1",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0003,"SITIO PUDOK SECTION (PHASE II), STA. 2+480-",Abra DEO,Cordillera Administrative Region,,,,,,,,
@@ -266505,6 +266774,7 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26PA0067,"ABRA-KALINGA RD - K0465 + 648 - K0465 + 682, K0466",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0069,"ABRA-ILOCOS NORTE ROAD - K0423+500 - K0425+500, K042",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0070,"BOLINEY-PASIL, KA",Abra DEO,Cordillera Administrative Region,,,,,,,,
+26PA0071,"ABRA-KALINGA RD - K0435 + 830 - K0435 + 870, K0451 + 440 - K0451 + 47",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0074,"CONSTRUCTION OF MATARAGAN, MALIBCONG-CON",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0075,REPAIR/REHABILITATION OF CROSS DRAINAGE PIPE ALONG ABRA-ILOCOS SUR ROAD K0406+969-K0407+550 AND ABRA-CERVANTES ROAD K046,Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PA0077,"TAYUM, ABRA",Abra DEO,Cordillera Administrative Region,,,1400124000,Tayum,Abra,text,high,
@@ -266512,6 +266782,11 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26PA0079,"PIDIGAN, ABRA",Abra DEO,Cordillera Administrative Region,,,1400118000,Pidigan,Abra,text,high,
 26PA0080,"MANABO, ABRA",Abra DEO,Cordillera Administrative Region,,,1400116000,Manabo,Abra,text,high,
 26PA0081,"MANABO, ABRA; 4. ABAQ",Abra DEO,Cordillera Administrative Region,,,1400116000,Manabo,Abra,text,high,
+26PA0082,"ABRA-KALINGA ROAD - K0489+000 - K0489+395, K0489+590",Abra DEO,Cordillera Administrative Region,,,,,,,,
+26PA0083,"CONSTRUCTION/IMPROVEMENT OF ACCESS ROADS LEADING TO TRADES, INDUSTRIES AND ECONOMIC ZONES (ROADS LEVERAGING LINKAGES FOR",Abra DEO,Cordillera Administrative Region,,,,,,,,
+26PA0084,"AND LANDSLIDE - TERTIARY ROADS, ABRA-ILOCOS NORTE ROAD - K0450 + 874 - K0451 + 703",Abra DEO,Cordillera Administrative Region,,,,,,,,
+26PA0085,"ASSET PRESERVATION PROGRAM - CONSTRUCTION/ UPGRADING/ REHABILITATION OF DRAINAGE ALONG NATIONAL ROADS-SECONDARY ROADS, A",Abra DEO,Cordillera Administrative Region,,,,,,,,
+26PA0086,"ABRA-KALINGA RD - K0449 + 950 - K0449 + 970, K0450 +",Abra DEO,Cordillera Administrative Region,,,,,,,,
 26PB0001,"BARANGAY PUGUIN-MABIGA,",Apayao 1st DEO,Cordillera Administrative Region,17.7972545,121.3408202,1408102000,Conner,Apayao,geo,medium,1408102000
 26PB0002,"SLOPE COLLAPSE, AND LANDSLIDE- SECONDARY ROADS KABUGAO-PUDTOL-LUNA-CAGAYAN BDRY RD -K0591+699 -K0591+722",Apayao 1st DEO,Cordillera Administrative Region,17.9399737,121.2213553,1408104000,Kabugao,Apayao,geo,medium,1408104000
 26PB0003,"SLOPE COLLAPSE, AND LANDSLIDE - TERTIARY ROADS APAYAO-ILOCOS NORTE RD - K0609 + 687 - K0609 + 710",Apayao 1st DEO,Cordillera Administrative Region,18.0169878,121.1585742,1408104000,Kabugao,Apayao,geo,medium,1408104000
@@ -267232,6 +267507,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26R00024,"CONSTRUCTION OF 2 SCHOOL BUILDING PROJECTS, 8 CLASSROOMS IN VARIOUS SCHOOL SITES IN NEGROS ISLAND REGION -BATCH 1 (CLUST",Negros Island Region,Negros Island Region,,,,,,,,
 26R00025,"CONSTRUCTION OF 2 SCHOOL BUILDING PROJECTS, 8 CLASSROOMS IN VARIOUS SCHOOL SITES IN NEGROS ISLAND REGION-BATCH 1 (CLUSTE",Negros Island Region,Negros Island Region,,,,,,,,
 26R00026,"CONSTRUCTION OF 5 SCHOOL BUILDING PROJECTS, 12 CLASSROOMS IN VARIOUS SCHOOL SITES IN NEGROS ISLAND REGION-BATCH 2 (CLUST",Negros Island Region,Negros Island Region,,,,,,,,
+26R00027,"BACOLOD CITY, NEGROS OCCIDENTAL-BATCH 3 (CLUSTER 1)",Negros Island Region,Negros Island Region,,,1830200000,City of Bacolod,Negros Occidental,text,high,
+26R00028,REHABILITATION OF THE QUALITY ASSURANCE AND HYDROLOGY DIVISION MATERIAL TESTING LABORATORY OF THE DPWH - NEGROS ISLAND R,Negros Island Region,Negros Island Region,,,,,,,,
 26RA0001,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES - GUINDASCAN BR. (B00164NR) ALONG BACOLOD NORTH RD,Negros Occidental 1st DEO,Negros Island Region,,,,,,,,
 26RA0002,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES - MINABUNO BR. (B00171NR) ALONG BACOLOD NORTH RD,Negros Occidental 1st DEO,Negros Island Region,,,,,,,,
 26RA0003,REHABILITATION/MAJOR REPAIR OF PERMANENT BRIDGES - GUINHALARAN BR. (B00141NR) ALONG BACOLOD NORTH RD,Negros Occidental 1st DEO,Negros Island Region,,,,,,,,
@@ -267606,6 +267883,8 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26RD0087,NETWORK DEVELOPMENT - ROAD WIDENING - SECONDARY ROADS - JCT BAGONAWA-LA CASTELLANA-ISABELA RD - K0053 + 103 - K0054 + 56,Negros Occidental 4th DEO,Negros Island Region,,,,,,,,
 26RD0088,"PULUPANDAN, NEGROS OCCIDENTAL",Negros Occidental 4th DEO,Negros Island Region,,,1804522000,Pulupandan,Negros Occidental,text,high,
 26RD0089,"PULUPANDAN, NEGROS OCCIDENTAL",Negros Occidental 4th DEO,Negros Island Region,,,1804522000,Pulupandan,Negros Occidental,text,high,
+26RD0095,"NEGROS OCCIDENTAL 10.516534, 122.836002",Negros Occidental 4th DEO,Negros Island Region,,,1804502000,City of Bago,Negros Occidental,text,high,
+26RD0096,"BAGO CITY,",Negros Occidental 4th DEO,Negros Island Region,,,1804502000,City of Bago,Negros Occidental,text,high,
 26RE0001,"SALVADOR BENEDICTO, NEGROS OCCIDENTAL",Negros Occidental 5th DEO,Negros Island Region,10.5642256,123.177424,1804532000,Salvador Benedicto,Negros Occidental,text+geo,high,1804532000
 26RE0002,"TOBOSO, NEGROS OCCIDENTAL",Negros Occidental 5th DEO,Negros Island Region,10.715465,123.4661783,1804529000,Toboso,Negros Occidental,text+geo,high,1804529000
 26RE0003,"SALVADOR BENEDICTO, NEGROS OCCIDENTAL",Negros Occidental 5th DEO,Negros Island Region,10.5623226,123.2821803,1804532000,Salvador Benedicto,Negros Occidental,text+geo,high,1804532000
@@ -268066,3 +268345,4 @@ contract_id,location_text,dpwh_office,dpwh_region,lat,lng,psgc,lgu_name,province
 26RJ0057,"REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS, SIQUIJOR CIRCUMFERENTIAL RD - K0061 ",Siquijor DEO,Negros Island Region,9.1495428,123.5024752,1806105000,San Juan,Siquijor,geo,medium,1806105000
 26RJ0058,"CAPITAL OUTLAY - CSSP - CONSTRUCTION/REHABILITATION OF WATER SUPPLY/SEPTAGE AND SEWERAGE/RAINWATER COLLECTOR SYSTEM, SIQ",Siquijor DEO,Negros Island Region,,,,,,,,
 26Z00001,"QUIAPO PUMPING STATION AND PANDACAN PUMPING STATION (COMPLETION OF REMAINING WORKS FOR CONTRACT ID NOS. 23Z00038, 23Z000",Flood Control Management Cluster,Central Office,,,,,,,,
+26Z01111,TEST,Central Procurement Office,,,,,,,,,
