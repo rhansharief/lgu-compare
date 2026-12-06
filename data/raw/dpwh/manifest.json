@@ -1,8 +1,8 @@
 {
   "source": "https://api.dpwh.bettergov.ph/projects",
-  "fetchedAt": "2026-11-29T23:39:08.931Z",
-  "totalCountReported": 268347,
-  "rowsOnDisk": 268347,
+  "fetchedAt": "2026-12-06T23:51:46.919Z",
+  "totalCountReported": 268624,
+  "rowsOnDisk": 268625,
   "totalPages": 54,
   "limit": 5000
 }
